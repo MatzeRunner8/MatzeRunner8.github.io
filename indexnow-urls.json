@@ -1,0 +1,21 @@
+{
+  "host": "matzerunner8.github.io",
+  "key": "25c9a20b85893e72983282fbe978c850",
+  "keyLocation": "https://matzerunner8.github.io/25c9a20b85893e72983282fbe978c850.txt",
+  "urlList": [
+    "https://matzerunner8.github.io/",
+    "https://matzerunner8.github.io/de/",
+    "https://matzerunner8.github.io/snitchbox/",
+    "https://matzerunner8.github.io/de/snitchbox/",
+    "https://matzerunner8.github.io/ramdiskbox/",
+    "https://matzerunner8.github.io/de/ramdiskbox/",
+    "https://matzerunner8.github.io/diskbenchbox/",
+    "https://matzerunner8.github.io/de/diskbenchbox/",
+    "https://matzerunner8.github.io/timebackupbox/",
+    "https://matzerunner8.github.io/de/timebackupbox/",
+    "https://matzerunner8.github.io/gpufanbox/",
+    "https://matzerunner8.github.io/de/gpufanbox/",
+    "https://matzerunner8.github.io/totalkopierer/",
+    "https://matzerunner8.github.io/de/totalkopierer/"
+  ]
+}

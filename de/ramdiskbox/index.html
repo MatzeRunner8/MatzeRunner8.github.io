@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RamDiskBox – kostenlose RAM-Disk für Windows 10/11</title>
+<meta name="description" content="Kostenlose, quelloffene RAM-Disk für Windows 10/11 auf Basis von WinFsp: dynamischer Speicher, LZ4/zstd-Komprimierung, Abbild-Sicherung, verlagert TEMP und Browser-Caches, portabel oder als Windows-Dienst.">
+<link rel="canonical" href="https://matzerunner8.github.io/de/ramdiskbox/">
+<link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/ramdiskbox/">
+<link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/ramdiskbox/">
+<link rel="alternate" hreflang="x-default" href="https://matzerunner8.github.io/ramdiskbox/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="justbox">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="RamDiskBox – kostenlose RAM-Disk für Windows 10/11">
+<meta property="og:description" content="Kostenlose, quelloffene RAM-Disk für Windows 10/11 auf Basis von WinFsp: dynamischer Speicher, LZ4/zstd-Komprimierung, Abbild-Sicherung, verlagert TEMP und Browser-Caches, portabel oder als Windows-Dienst.">
+<meta property="og:url" content="https://matzerunner8.github.io/de/ramdiskbox/">
+<meta property="og:image" content="https://matzerunner8.github.io/og/ramdiskbox-de.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css?v=8bd0b408">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RamDiskBox", "description": "Kostenlose, quelloffene RAM-Disk für Windows 10/11 auf Basis von WinFsp: dynamischer Speicher, LZ4/zstd-Komprimierung, Abbild-Sicherung, verlagert TEMP und Browser-Caches, portabel oder als Windows-Dienst.", "url": "https://matzerunner8.github.io/de/ramdiskbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.7.1", "downloadUrl": "https://github.com/MatzeRunner8/RamDiskBox/releases/latest", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/ramdiskbox-de.png", "inLanguage": "de", "codeRepository": "https://github.com/MatzeRunner8/RamDiskBox", "screenshot": "https://matzerunner8.github.io/img/ramdiskbox/main-dark-de.webp"}</script>
+</head>
+<body style="--accent:#30a46c">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/de/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 28 9.5v13L16 29 4 22.5v-13Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M4 9.5 16 16l12-6.5M16 16v13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><span>justbox</span></a>
+    <nav aria-label="Main">
+      <a href="/de/#tools">Tools</a>
+      <a href="https://github.com/MatzeRunner8">GitHub</a>
+      <a class="lang" href="/ramdiskbox/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/de/">justbox</a> <span aria-hidden="true">›</span> RamDiskBox</nav>
+<section class="tool-hero wrap">
+  <div class="tool-title">
+    <img class="icon" src="/img/ramdiskbox/icon.png" alt="" width="72" height="72">
+    <div><h1>RamDiskBox</h1><p class="tagline">Ein Teil des Arbeitsspeichers wird zum sehr schnellen Laufwerk.</p></div>
+  </div>
+  <p class="intro">RamDiskBox macht aus einem Teil des Arbeitsspeichers ein Laufwerk – ideal für TEMP-Ordner, Browser-Caches, Build-Ausgaben und Arbeitsdateien. Auf Wunsch landet der Inhalt in einer Abbilddatei und ist beim nächsten Start wieder da.</p>
+  <ul class="badges"><li>Kostenlos</li><li>MIT-Lizenz</li><li>Windows 10/11 x64</li><li>Installer oder portabel</li><li>Deutsch / Englisch</li><li>Aktuelle Version 1.7.1</li></ul>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/MatzeRunner8/RamDiskBox/releases/latest">⬇ Herunterladen</a>
+    <a class="btn" href="https://github.com/MatzeRunner8/RamDiskBox">Quellcode</a>
+  </div>
+</section>
+<div class="wrap"><figure class="hero-shot"><a href="/img/ramdiskbox/main-dark-de.webp"><img src="/img/ramdiskbox/main-dark-de.webp" alt="RamDiskBox-Hauptfenster im dunklen Modus: drei RAM-Laufwerke, zwei davon komprimiert" width="1600" height="783" loading="eager"></a><figcaption>Mehrere RAM-Laufwerke, komprimiert mit zstd und LZ4</figcaption></figure></div>
+<section class="wrap split">
+  <div>
+    <h2>Funktionen</h2>
+    <ul class="features"><li><strong>Mehrere RAM-Laufwerke</strong> mit frei wählbarem Buchstaben, Größe und Bezeichnung; Größe im laufenden Betrieb änderbar.</li><li><strong>Dynamischer Speicher</strong>: RAM wird erst belegt, wenn Daten darauf liegen, und beim Löschen sofort freigegeben.</li><li><strong>Komprimierung im Speicher</strong>: LZ4, LZ4 HC oder zstd, im laufenden Betrieb umschaltbar – Text braucht 86 bis 95 % weniger RAM.</li><li><strong>Abbild-Sicherung</strong>: beim Einbinden laden, beim Trennen, beim Herunterfahren und alle paar Minuten speichern; komprimiert, mit Prüfsummen, atomar ersetzt.</li><li><strong>Caches verlagern</strong>: verschiebt Browser-Caches (Chrome, Edge, Firefox, Brave, Opera, Vivaldi u. a.) und Programme wie VS Code, Discord oder Steam auf das RAM-Laufwerk. Auch TEMP/TMP lässt sich umleiten.</li><li><strong>Portabel oder als Windows-Dienst</strong> – mit Dienst sind die Laufwerke schon vor der Anmeldung da, für alle Benutzer.</li><li><strong>NTFS-kompatibel</strong>: Berechtigungen, alternative Datenströme, Junctions und symbolische Links.</li><li>Statistik, Symbol im Infobereich, Autostart und das Befehlszeilenwerkzeug <code>rdbctl</code>.</li><li>Keine Telemetrie, keine Update-Prüfung, kein Netzwerkzugriff.</li></ul>
+  </div>
+  <aside class="box">
+    <h2>Voraussetzungen</h2>
+    <ul><li>Windows 10 oder 11, x64</li><li><a href="https://winfsp.dev">WinFsp</a> 2.x (kostenlos, quelloffen)</li></ul>
+    <a class="btn primary wide" href="https://github.com/MatzeRunner8/RamDiskBox/releases/latest">⬇ Herunterladen</a>
+  </aside>
+</section>
+<section class="wrap">
+  <h2>Bildschirmfotos</h2>
+  <div class="gallery"><figure class=""><a href="/img/ramdiskbox/main-light-de.webp"><img src="/img/ramdiskbox/main-light-de.webp" alt="RamDiskBox-Hauptfenster im hellen Modus" width="1600" height="783" loading="lazy"></a><figcaption>Der helle Modus folgt Windows</figcaption></figure><figure class=""><a href="/img/ramdiskbox/drive-dark-de.webp"><img src="/img/ramdiskbox/drive-dark-de.webp" alt="Laufwerkseinstellungen: Größe, Bezeichnung, Abbild, Optionen und Komprimierung" width="904" height="1329" loading="lazy"></a><figcaption>Laufwerkseinstellungen mit Abbild und Komprimierung</figcaption></figure><figure class=""><a href="/img/ramdiskbox/setup-de.webp"><img src="/img/ramdiskbox/setup-de.webp" alt="Setup: für alle Benutzer mit Windows-Dienst oder nur für mich" width="964" height="977" loading="lazy"></a><figcaption>Setup: mit Windows-Dienst oder nur für dich</figcaption></figure></div>
+</section>
+<section class="wrap">
+  <h2>Download und Installation</h2>
+  <ul class="plain"><li><strong><code>RamDiskBox-…-Setup.exe</code></strong> – für alle Benutzer mit Windows-Dienst (empfohlen, Administratorrechte) oder nur für dich ohne Dienst. Ohne Fenster: <code>/quiet</code>, nur für den aktuellen Benutzer <code>/quiet /user</code>.</li><li><strong><code>RamDiskBox-…-portable.zip</code></strong> – entpacken und starten; alles bleibt im Ordner.</li><li>Die Dateien sind nicht signiert, darum warnt Windows SmartScreen beim ersten Start („Weitere Informationen“ → „Trotzdem ausführen“).</li></ul>
+  <p><a class="btn primary" href="https://github.com/MatzeRunner8/RamDiskBox/releases/latest">⬇ Herunterladen</a></p>
+</section>
+<section class="wrap">
+  <h2>Gut zu wissen</h2>
+  <ul class="plain"><li>Etwa 1,2 GB/s schreibend und 2,5–3 GB/s lesend bei einer 256-MB-Datei, gleichauf mit der Referenz-RAM-Disk von WinFsp.</li><li>Ohne Abbilddatei ist der Inhalt nach Trennen, Abmelden oder Herunterfahren weg – so ist das bei einer RAM-Disk.</li></ul>
+  
+</section>
+<section class="wrap">
+  <h2>Weitere Tools</h2>
+  <ul class="others"><li><a href="/de/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="28" height="28"><span><strong>SnitchBox</strong><small>Anwendungs-Firewall nach dem Vorbild von Little Snitch</small></span></a></li><li><a href="/de/diskbenchbox/"><img src="/img/diskbenchbox/icon.png" alt="" width="28" height="28"><span><strong>DiskBenchBox</strong><small>Benchmark für SSDs, NVMe, Festplatten und USB</small></span></a></li><li><a href="/de/timebackupbox/"><img src="/img/timebackupbox/icon.png" alt="" width="28" height="28"><span><strong>TimeBackupBox</strong><small>Automatische Backups mit Zeitreise, wie Time Machine</small></span></a></li><li><a href="/de/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="28" height="28"><span><strong>GPUfanBox</strong><small>Lüftersteuerung für NVIDIA-GeForce-Karten</small></span></a></li><li><a href="/de/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="28" height="28"><span><strong>Total Kopierer</strong><small>Zweifenster-Dateimanager für die Tastatur</small></span></a></li></ul>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>justbox</strong> · <a href="https://github.com/MatzeRunner8">GitHub</a> · <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> · <a href="/" hreflang="en">English</a></p>
+    <p class="small">Alle Tools sind kostenlos und quelloffen (MIT). Diese Seite verwendet keine Cookies, kein Tracking und keine fremden Schriften.</p>
+  </div>
+</footer>
+</body>
+</html>

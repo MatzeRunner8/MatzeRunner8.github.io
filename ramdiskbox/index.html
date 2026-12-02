@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RamDiskBox – free RAM disk for Windows 10/11</title>
+<meta name="description" content="Free, open-source RAM disk for Windows 10/11 on WinFsp: dynamic memory, LZ4/zstd compression, image backup, moves TEMP and browser caches, portable or as a Windows service.">
+<link rel="canonical" href="https://matzerunner8.github.io/ramdiskbox/">
+<link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/ramdiskbox/">
+<link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/ramdiskbox/">
+<link rel="alternate" hreflang="x-default" href="https://matzerunner8.github.io/ramdiskbox/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="justbox">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="RamDiskBox – free RAM disk for Windows 10/11">
+<meta property="og:description" content="Free, open-source RAM disk for Windows 10/11 on WinFsp: dynamic memory, LZ4/zstd compression, image backup, moves TEMP and browser caches, portable or as a Windows service.">
+<meta property="og:url" content="https://matzerunner8.github.io/ramdiskbox/">
+<meta property="og:image" content="https://matzerunner8.github.io/og/ramdiskbox-en.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css?v=8bd0b408">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RamDiskBox", "description": "Free, open-source RAM disk for Windows 10/11 on WinFsp: dynamic memory, LZ4/zstd compression, image backup, moves TEMP and browser caches, portable or as a Windows service.", "url": "https://matzerunner8.github.io/ramdiskbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.7.1", "downloadUrl": "https://github.com/MatzeRunner8/RamDiskBox/releases/latest", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/ramdiskbox-en.png", "inLanguage": "en", "codeRepository": "https://github.com/MatzeRunner8/RamDiskBox", "screenshot": "https://matzerunner8.github.io/img/ramdiskbox/main-dark-en.webp"}</script>
+</head>
+<body style="--accent:#30a46c">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 28 9.5v13L16 29 4 22.5v-13Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M4 9.5 16 16l12-6.5M16 16v13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><span>justbox</span></a>
+    <nav aria-label="Main">
+      <a href="/#tools">Tools</a>
+      <a href="https://github.com/MatzeRunner8">GitHub</a>
+      <a class="lang" href="/de/ramdiskbox/" hreflang="de" lang="de">Deutsch</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/">justbox</a> <span aria-hidden="true">›</span> RamDiskBox</nav>
+<section class="tool-hero wrap">
+  <div class="tool-title">
+    <img class="icon" src="/img/ramdiskbox/icon.png" alt="" width="72" height="72">
+    <div><h1>RamDiskBox</h1><p class="tagline">Turn part of your memory into a very fast drive.</p></div>
+  </div>
+  <p class="intro">RamDiskBox turns part of your RAM into a drive – ideal for TEMP folders, browser caches, build output and scratch files. If you want, the contents are kept in an image file and come back at the next start.</p>
+  <ul class="badges"><li>Free</li><li>MIT license</li><li>Windows 10/11 x64</li><li>Installer or portable</li><li>German / English</li><li>Latest version 1.7.1</li></ul>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/MatzeRunner8/RamDiskBox/releases/latest">⬇ Download</a>
+    <a class="btn" href="https://github.com/MatzeRunner8/RamDiskBox">Source code</a>
+  </div>
+</section>
+<div class="wrap"><figure class="hero-shot"><a href="/img/ramdiskbox/main-dark-en.webp"><img src="/img/ramdiskbox/main-dark-en.webp" alt="RamDiskBox main window in dark mode: three RAM drives, two of them compressed" width="1600" height="783" loading="eager"></a><figcaption>Several RAM drives, compressed with zstd and LZ4</figcaption></figure></div>
+<section class="wrap split">
+  <div>
+    <h2>Features</h2>
+    <ul class="features"><li><strong>Several RAM drives</strong> with free choice of letter, size and label; resize while mounted.</li><li><strong>Dynamic memory</strong>: RAM is only used once data is stored and released immediately on delete.</li><li><strong>Compression in memory</strong>: LZ4, LZ4 HC or zstd, switchable while mounted – text needs 86 to 95 % less RAM.</li><li><strong>Image backup</strong>: load on mount, save on unmount, at shutdown and every few minutes; compressed, with checksums, replaced atomically.</li><li><strong>Relocate caches</strong>: moves browser caches (Chrome, Edge, Firefox, Brave, Opera, Vivaldi and more) and apps such as VS Code, Discord or Steam to the RAM drive. TEMP/TMP can be redirected too.</li><li><strong>Portable or as a Windows service</strong> – with the service, drives are there before sign-in and for all users.</li><li><strong>NTFS-compatible</strong>: permissions, alternate data streams, junctions and symbolic links.</li><li>Statistics, tray icon, autostart and the command line tool <code>rdbctl</code>.</li><li>No telemetry, no update checks, no network access.</li></ul>
+  </div>
+  <aside class="box">
+    <h2>Requirements</h2>
+    <ul><li>Windows 10 or 11, x64</li><li><a href="https://winfsp.dev">WinFsp</a> 2.x (free, open source)</li></ul>
+    <a class="btn primary wide" href="https://github.com/MatzeRunner8/RamDiskBox/releases/latest">⬇ Download</a>
+  </aside>
+</section>
+<section class="wrap">
+  <h2>Screenshots</h2>
+  <div class="gallery"><figure class=""><a href="/img/ramdiskbox/main-light-en.webp"><img src="/img/ramdiskbox/main-light-en.webp" alt="RamDiskBox main window in light mode" width="1600" height="783" loading="lazy"></a><figcaption>Light mode follows Windows</figcaption></figure><figure class=""><a href="/img/ramdiskbox/drive-dark-en.webp"><img src="/img/ramdiskbox/drive-dark-en.webp" alt="Drive settings: size, label, image backup, options and compression" width="904" height="1329" loading="lazy"></a><figcaption>Drive settings with image backup and compression</figcaption></figure><figure class=""><a href="/img/ramdiskbox/setup-en.webp"><img src="/img/ramdiskbox/setup-en.webp" alt="Setup: install for all users with Windows service, or just for me" width="964" height="977" loading="lazy"></a><figcaption>Setup: with Windows service or just for you</figcaption></figure></div>
+</section>
+<section class="wrap">
+  <h2>Download and installation</h2>
+  <ul class="plain"><li><strong><code>RamDiskBox-…-Setup.exe</code></strong> – for all users with Windows service (recommended, administrator rights) or just for you without service. Unattended: <code>/quiet</code>, for the current user only <code>/quiet /user</code>.</li><li><strong><code>RamDiskBox-…-portable.zip</code></strong> – unzip and run; everything stays in the folder.</li><li>The files are not signed, so Windows SmartScreen warns on first start (“More info” → “Run anyway”).</li></ul>
+  <p><a class="btn primary" href="https://github.com/MatzeRunner8/RamDiskBox/releases/latest">⬇ Download</a></p>
+</section>
+<section class="wrap">
+  <h2>Good to know</h2>
+  <ul class="plain"><li>About 1.2 GB/s write and 2.5–3 GB/s read for a 256 MB file, on par with WinFsp’s own reference RAM disk.</li><li>Without an image file the contents are gone after unmount, sign-out or shutdown – that is the nature of a RAM disk.</li></ul>
+  
+</section>
+<section class="wrap">
+  <h2>More tools</h2>
+  <ul class="others"><li><a href="/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="28" height="28"><span><strong>SnitchBox</strong><small>Application firewall in the spirit of Little Snitch</small></span></a></li><li><a href="/diskbenchbox/"><img src="/img/diskbenchbox/icon.png" alt="" width="28" height="28"><span><strong>DiskBenchBox</strong><small>Disk benchmark for SSDs, NVMe, hard disks and USB</small></span></a></li><li><a href="/timebackupbox/"><img src="/img/timebackupbox/icon.png" alt="" width="28" height="28"><span><strong>TimeBackupBox</strong><small>Automatic backups with time travel, like Time Machine</small></span></a></li><li><a href="/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="28" height="28"><span><strong>GPUfanBox</strong><small>Fan control for NVIDIA GeForce cards</small></span></a></li><li><a href="/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="28" height="28"><span><strong>Total Kopierer</strong><small>Two-pane file manager, keyboard first</small></span></a></li></ul>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>justbox</strong> · <a href="https://github.com/MatzeRunner8">GitHub</a> · <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> · <a href="/de/" hreflang="de">Deutsch</a></p>
+    <p class="small">All tools are free and open source (MIT). This site uses no cookies, no tracking and no external fonts.</p>
+  </div>
+</footer>
+</body>
+</html>
