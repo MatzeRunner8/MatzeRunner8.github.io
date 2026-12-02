@@ -416,7 +416,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ GPUfanBox
     {
-        "slug": "gpufanbox", "name": "GPUfanBox", "repo": "GPUfanBox", "version": "1.2.1",
+        "slug": "gpufanbox", "name": "GPUfanBox", "repo": "GPUfanBox", "version": "1.2.2",
         "accent": "#5a9e0f", "icon": "GPUfanBox/obj/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 10/11 x64", "Installer or portable, 140 KB", "German / English"],
                    "de": ["Windows 10/11 x64", "Installer oder portabel, 140 KB", "Deutsch / Englisch"]},
@@ -440,7 +440,7 @@ TOOLS = [
             "features": [
                 "<strong>Automatic (driver)</strong> – the card’s default behaviour, including fan stop.",
                 "<strong>Manual</strong> – a fixed speed (the driver minimum applies, e.g. 30 % on an RTX 3060).",
-                "<strong>Fan curve</strong> – drag points, double-click adds one, right-click deletes. Speeds up immediately, slows down gently with hysteresis.",
+                "<strong>Fan curve</strong> (default) – drag points, double-click adds one, right-click deletes. Speeds up immediately, slows down gently with hysteresis.",
                 "<strong>Tray icon with the GPU temperature</strong>; closing the window keeps the control running.",
                 "Starts at sign-in without a UAC prompt, minimized to the tray.",
                 "<strong>Safety</strong>: from 85 °C the fans always run at 100 %; on exit, shutdown or an error the driver takes over again.",
@@ -469,7 +469,7 @@ TOOLS = [
             "features": [
                 "<strong>Automatisch (Treiber)</strong> – das Standardverhalten der Karte, inklusive Lüfterstopp.",
                 "<strong>Manuell</strong> – feste Drehzahl (es gilt das Treiber-Minimum, z. B. 30 % bei einer RTX 3060).",
-                "<strong>Lüfterkurve</strong> – Punkte ziehen, Doppelklick fügt einen hinzu, Rechtsklick löscht. Wird sofort schneller und sanft mit Hysterese langsamer.",
+                "<strong>Lüfterkurve</strong> (Standard) – Punkte ziehen, Doppelklick fügt einen hinzu, Rechtsklick löscht. Wird sofort schneller und sanft mit Hysterese langsamer.",
                 "<strong>Symbol im Infobereich mit der GPU-Temperatur</strong>; Schließen des Fensters lässt die Steuerung weiterlaufen.",
                 "Start bei der Anmeldung ohne UAC-Abfrage, minimiert in den Infobereich.",
                 "<strong>Sicherheit</strong>: ab 85 °C laufen die Lüfter immer mit 100 %; beim Beenden, Herunterfahren oder einem Fehler übernimmt wieder der Treiber.",
