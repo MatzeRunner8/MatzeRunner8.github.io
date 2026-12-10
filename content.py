@@ -177,7 +177,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ RamDiskBox
     {
-        "slug": "ramdiskbox", "name": "RamDiskBox", "repo": "RamDiskBox", "version": "1.7.1",
+        "slug": "ramdiskbox", "name": "RamDiskBox", "repo": "RamDiskBox", "version": "1.7.2",
         "accent": "#30a46c", "icon": "RAMDiskBox/src/gui/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 10/11 x64", "Installer or portable", "German / English"],
                    "de": ["Windows 10/11 x64", "Installer oder portabel", "Deutsch / Englisch"]},
@@ -212,7 +212,7 @@ TOOLS = [
                 "<strong>Compression in memory</strong>: LZ4, LZ4 HC or zstd, switchable while mounted – text needs 86 to 95 % less RAM.",
                 "<strong>Image backup</strong>: load on mount, save on unmount, at shutdown and every few minutes; compressed, with checksums, replaced atomically.",
                 "<strong>Relocate caches</strong>: moves browser caches (Chrome, Edge, Firefox, Brave, Opera, Vivaldi and more) and apps such as VS Code, Discord or Steam to the RAM drive. TEMP/TMP can be redirected too.",
-                "<strong>Portable or as a Windows service</strong> – with the service, drives are there before sign-in and for all users.",
+                "<strong>Portable or as a Windows service</strong> – with the service, drives are there before sign-in and for all users, and network shares on them come back after a restart.",
                 "<strong>NTFS-compatible</strong>: permissions, alternate data streams, junctions and symbolic links.",
                 "Statistics, tray icon, autostart and the command line tool <code>rdbctl</code>.",
                 "No telemetry, no update checks, no network access.",
@@ -243,7 +243,7 @@ TOOLS = [
                 "<strong>Komprimierung im Speicher</strong>: LZ4, LZ4 HC oder zstd, im laufenden Betrieb umschaltbar – Text braucht 86 bis 95 % weniger RAM.",
                 "<strong>Abbild-Sicherung</strong>: beim Einbinden laden, beim Trennen, beim Herunterfahren und alle paar Minuten speichern; komprimiert, mit Prüfsummen, atomar ersetzt.",
                 "<strong>Caches verlagern</strong>: verschiebt Browser-Caches (Chrome, Edge, Firefox, Brave, Opera, Vivaldi u. a.) und Programme wie VS Code, Discord oder Steam auf das RAM-Laufwerk. Auch TEMP/TMP lässt sich umleiten.",
-                "<strong>Portabel oder als Windows-Dienst</strong> – mit Dienst sind die Laufwerke schon vor der Anmeldung da, für alle Benutzer.",
+                "<strong>Portabel oder als Windows-Dienst</strong> – mit Dienst sind die Laufwerke schon vor der Anmeldung da, für alle Benutzer, und Netzwerkfreigaben darauf sind nach einem Neustart wieder da.",
                 "<strong>NTFS-kompatibel</strong>: Berechtigungen, alternative Datenströme, Junctions und symbolische Links.",
                 "Statistik, Symbol im Infobereich, Autostart und das Befehlszeilenwerkzeug <code>rdbctl</code>.",
                 "Keine Telemetrie, keine Update-Prüfung, kein Netzwerkzugriff.",
