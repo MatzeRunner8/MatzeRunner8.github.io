@@ -23,6 +23,7 @@ PROJ = ROOT.parent
 BASE = "https://matzerunner8.github.io"
 GH = "https://github.com/MatzeRunner8"
 KOFI = "https://ko-fi.com/C5H12AP4UV"
+MIT = {"url": "https://opensource.org/licenses/MIT", "en": "MIT license", "de": "MIT-Lizenz"}
 TODAY = date.today().isoformat()
 LANGS = ("en", "de")
 FONT = Path("C:/Windows/Fonts")
@@ -195,11 +196,11 @@ def og_home(lang):
     for line in wrap_text(d, s["hero_h1"], font(False, 44), 1100)[:2]:
         d.text((72, y), line, font=font(False, 44), fill=(220, 225, 235))
         y += 58
-    x = 72
+    x, step = 72, min(186, (1280 - 2 * 72 - 96) // max(1, len(TOOLS) - 1))
     for tool in TOOLS:
         img.alpha_composite(load_icon(tool["icon"], 96), (x, 380))
-        d.text((x + 48, 500), tool["name"], font=font(False, 20), fill=(190, 196, 208), anchor="mm")
-        x += 186
+        d.text((x + 48, 500), tool.get("short_name", tool["name"]), font=font(False, 20), fill=(190, 196, 208), anchor="mm")
+        x += step
     d.text((72, 564), "matzerunner8.github.io", font=font(True, 24), fill=(120, 150, 255))
     out = ROOT / "og" / f"home-{lang}.png"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -356,13 +357,13 @@ def tool_page(tool, lang, icons):
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": tool["name"],
           "description": t["meta"], "url": url(lang, slug), "applicationCategory": tool["category"],
           "operatingSystem": "Windows 10, Windows 11", "softwareVersion": tool["version"].split(" ")[0],
-          "downloadUrl": rel, "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": True,
+          "downloadUrl": rel, "license": tool.get("license", MIT)["url"], "isAccessibleForFree": True,
           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
           "author": {"@type": "Person", "name": "justbox", "url": GH}, "image": og, "inLanguage": lang,
           "codeRepository": repo}
     if tool["images"]:
         ld["screenshot"] = BASE + web_image(tool["images"][0][lang], slug)[0]
-    badges = [s["free"], s["license"]] + tool["badges"][lang] + [f"{s['latest']} {tool['version']}"]
+    badges = [s["free"], tool.get("license", MIT)[lang]] + tool["badges"][lang] + [f"{s['latest']} {tool['version']}"]
     body = head(lang, t["title"], t["meta"], slug, og, ld, tool["accent"])
     body += f"""<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="{path(lang)}">justbox</a> <span aria-hidden="true">›</span> {esc(tool['name'])}</nav>
 <section class="tool-hero wrap">

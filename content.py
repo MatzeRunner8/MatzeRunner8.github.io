@@ -7,9 +7,9 @@ SITE = {
         "lang_name": "English",
         "site_title": "justbox – free portable Windows tools",
         "site_meta": "Small, free and open-source Windows tools: application firewall, RAM disk, disk benchmark, "
-                     "Time Machine-style backup, NVIDIA fan control and a two-pane file manager.",
+                     "Time Machine-style backup, NVIDIA fan control, a two-pane file manager and a portable 2FA code manager.",
         "hero_h1": "Small Windows tools that do one job well.",
-        "hero_p": "Free and open source under the MIT license. No telemetry, no ads, no account. "
+        "hero_p": "Free and open source. No telemetry, no ads, no account. "
                   "Most of them run portable – one file, settings right next to it. German and English.",
         "tools_h2": "The tools",
         "about_h2": "About",
@@ -31,7 +31,7 @@ SITE = {
         "license": "MIT license",
         "free": "Free",
         "other_tools": "More tools",
-        "footer": "All tools are free and open source (MIT). This site uses no cookies, no tracking and no external fonts.",
+        "footer": "All tools are free and open source (MIT; the portable 2FAuth build is AGPL-3.0 like the original). This site uses no cookies, no tracking and no external fonts.",
         "not_found": "Page not found",
         "not_found_p": "This page does not exist (any more).",
         "back_home": "To the overview",
@@ -42,9 +42,9 @@ SITE = {
         "lang_name": "Deutsch",
         "site_title": "justbox – kostenlose portable Windows-Tools",
         "site_meta": "Kleine, kostenlose und quelloffene Windows-Tools: Anwendungs-Firewall, RAM-Disk, Laufwerks-Benchmark, "
-                     "Backup wie Time Machine, NVIDIA-Lüftersteuerung und ein Zweifenster-Dateimanager.",
+                     "Backup wie Time Machine, NVIDIA-Lüftersteuerung, ein Zweifenster-Dateimanager und ein portabler 2FA-Code-Manager.",
         "hero_h1": "Kleine Windows-Tools, die eine Sache gut machen.",
-        "hero_p": "Kostenlos und quelloffen unter MIT-Lizenz. Keine Telemetrie, keine Werbung, kein Konto. "
+        "hero_p": "Kostenlos und quelloffen. Keine Telemetrie, keine Werbung, kein Konto. "
                   "Die meisten laufen portabel – eine Datei, die Einstellungen gleich daneben. Deutsch und Englisch.",
         "tools_h2": "Die Tools",
         "about_h2": "Über justbox",
@@ -66,7 +66,7 @@ SITE = {
         "license": "MIT-Lizenz",
         "free": "Kostenlos",
         "other_tools": "Weitere Tools",
-        "footer": "Alle Tools sind kostenlos und quelloffen (MIT). Diese Seite verwendet keine Cookies, kein Tracking und keine fremden Schriften.",
+        "footer": "Alle Tools sind kostenlos und quelloffen (MIT; die portable 2FAuth-Fassung steht wie das Original unter AGPL-3.0). Diese Seite verwendet keine Cookies, kein Tracking und keine fremden Schriften.",
         "not_found": "Seite nicht gefunden",
         "not_found_p": "Diese Seite gibt es nicht (mehr).",
         "back_home": "Zur Übersicht",
@@ -552,6 +552,101 @@ TOOLS = [
                 "Total Kopierer enthält keine Dateien oder Grafiken von Total Commander. Ist Total Commander installiert, werden dessen Buttonbar-Symbole zur Laufzeit aus dieser Installation geladen.",
             ],
             "disclaimer": "„Total Commander“ ist eine Marke von Christian Ghisler. Total Kopierer ist ein unabhängiges Projekt ohne Verbindung zu Christian Ghisler oder Total Commander.",
+        },
+    },
+    # ------------------------------------------------------------------ 2FAuth portabel (Fork, AGPL wie das Original)
+    {
+        "slug": "2fauth", "name": "2FAuth portable", "short_name": "2FAuth", "repo": "2FAuth-portable", "version": "9.1.0+de.2",
+        "accent": "#485fc7", "icon": "2FAuth-src/portable/docs/2fauth-icon.ico", "category": "SecurityApplication",
+        "license": {"url": "https://www.gnu.org/licenses/agpl-3.0.html", "en": "AGPL-3.0 license", "de": "AGPL-3.0-Lizenz"},
+        "badges": {"en": ["Windows 10/11 x64", "Portable ZIP, 49 MB", "German, English + 15 languages"],
+                   "de": ["Windows 10/11 x64", "Portables ZIP, 49 MB", "Deutsch, Englisch + 15 Sprachen"]},
+        "images": [
+            {"en": "2FAuth-src/portable/docs/screenshot-accounts-en-dark.png", "de": "2FAuth-src/portable/docs/screenshot-accounts-de-dark.png",
+             "alt": {"en": "2FAuth in dark mode: list of 2FA accounts with icons, search field, buttons New and Manage",
+                     "de": "2FAuth im dunklen Modus: Liste der 2FA-Konten mit Symbolen, Suchfeld, Knöpfe Neu und Verwalten"},
+             "cap": {"en": "Your 2FA accounts at a glance (example data)", "de": "Alle 2FA-Konten auf einen Blick (Beispieldaten)"}},
+            {"en": "2FAuth-src/portable/docs/screenshot-otp-en-dark.png", "de": "2FAuth-src/portable/docs/screenshot-otp-de-dark.png",
+             "alt": {"en": "One-time code of an account with countdown dots and the next code below",
+                     "de": "Einmalcode eines Kontos mit Countdown-Punkten und dem nächsten Code darunter"},
+             "cap": {"en": "One click shows the code – and the next one", "de": "Ein Klick zeigt den Code – und schon den nächsten"}},
+            {"en": "2FAuth-src/portable/docs/screenshot-accounts-en-light.png", "de": "2FAuth-src/portable/docs/screenshot-accounts-de-light.png",
+             "alt": {"en": "2FAuth in light mode with the same account list", "de": "2FAuth im hellen Modus mit derselben Kontenliste"},
+             "cap": {"en": "Light mode", "de": "Heller Modus"}},
+        ],
+        "en": {
+            "title": "2FAuth portable – 2FA code manager for Windows, local and portable",
+            "short": "Portable 2FA code manager (TOTP)",
+            "tagline": "Your two-factor codes on the PC – in the browser, but only on your own computer.",
+            "meta": "Unofficial portable Windows build of the open-source 2FAuth: manage TOTP, HOTP and Steam 2FA accounts and get their codes locally, "
+                    "encrypted, without outgoing connections. Unzip and start, no installation.",
+            "intro": "2FAuth by Bubka manages two-factor accounts and shows their one-time codes – an alternative to the authenticator app on your phone. "
+                     "This unofficial build turns it into a portable Windows program for one person: unzip, start <code>2FAuth.exe</code>, "
+                     "and it opens in your browser at <code>localhost</code>. Nothing is installed, nothing goes to the internet.",
+            "features": [
+                "<strong>TOTP, HOTP and Steam</strong> codes with a preview of the next code; groups, favourites and search.",
+                "<strong>Add accounts</strong> by scanning the QR code with the webcam, from an image file or by hand.",
+                "<strong>Import</strong> from Google Authenticator, Aegis, 2FAS, Bitwarden or a list of otpauth links; export as JSON or otpauth list.",
+                "<strong>Encrypted</strong>: the secrets are stored encrypted in the database; after the first account, registration is closed.",
+                "<strong>No outgoing connections</strong>: update check and icon download are off, the QR scanner works entirely locally.",
+                "<strong>Up to date</strong>: dependencies patched, no known vulnerabilities at release (the original lock file had 25).",
+                "Tray icon: open, open the data folder, quit – quitting also stops the built-in server.",
+                "Light or dark mode, German preset, 17 languages; the German translation was corrected in 110 places.",
+            ],
+            "install": [
+                "<strong><code>2FAuth-9.1.0+de.2-portable-win-x64.zip</code></strong> – unzip to any folder, also on a USB stick, and start <code>2FAuth.exe</code>. "
+                "The first start prepares the folder <code>Daten</code> (about 15 seconds), then your browser opens <code>http://localhost:8079</code>.",
+                "Register your account – it becomes the administrator; after that, registration is closed.",
+                "To update, replace everything except the folder <code>Daten</code>.",
+            ],
+            "req": ["Windows 10 or 11, x64", "A current browser (Edge, Chrome, Firefox)", ".NET Framework 4.8 (part of Windows)"],
+            "notes": [
+                "<strong>Back up the folder <code>Daten</code></strong>: it holds the database and the key <code>APP_KEY</code> that encrypts your secrets. "
+                "Keep it safe as well – whoever has the folder has your accounts.",
+                "Made for one person on one PC: the server only listens on 127.0.0.1, phones and other devices cannot reach it.",
+                "Without an SMTP server no e-mails are sent, so “forgot password” does not work – remember your password.",
+                "The passkey library used by 2FAuth is no longer maintained by its author – the same applies to the original.",
+                "Changes compared to the original and the source code: <a href=\"https://github.com/MatzeRunner8/2FAuth-portable#readme\">README of the fork</a>. "
+                "Please report problems with this build <a href=\"https://github.com/MatzeRunner8/2FAuth-portable/issues\">there</a>, not to the 2FAuth project.",
+            ],
+            "disclaimer": "2FAuth is a project by Bubka (github.com/Bubka/2FAuth) under the AGPL-3.0. This portable build is unofficial and not affiliated with the 2FAuth project.",
+        },
+        "de": {
+            "title": "2FAuth portabel – 2FA-Code-Manager für Windows, lokal und portabel",
+            "short": "Portabler 2FA-Code-Manager (TOTP)",
+            "tagline": "Deine Zwei-Faktor-Codes am PC – im Browser, aber nur auf dem eigenen Rechner.",
+            "meta": "Inoffizielle portable Windows-Fassung des quelloffenen 2FAuth: TOTP-, HOTP- und Steam-2FA-Konten verwalten und die Codes lokal erzeugen, "
+                    "verschlüsselt, ohne Verbindungen nach außen. Entpacken und starten, keine Installation.",
+            "intro": "2FAuth von Bubka verwaltet Zwei-Faktor-Konten und zeigt deren Einmalcodes an – eine Alternative zur Authenticator-App auf dem Handy. "
+                     "Diese inoffizielle Fassung macht daraus ein portables Windows-Programm für eine Person: entpacken, <code>2FAuth.exe</code> starten, "
+                     "und es öffnet sich im Browser unter <code>localhost</code>. Nichts wird installiert, nichts geht ins Internet.",
+            "features": [
+                "<strong>TOTP, HOTP und Steam</strong>: Codes mit Vorschau auf den nächsten Code; Gruppen, Favoriten und Suche.",
+                "<strong>Konten hinzufügen</strong> per QR-Code über die Webcam, aus einer Bilddatei oder von Hand.",
+                "<strong>Import</strong> aus Google Authenticator, Aegis, 2FAS, Bitwarden oder einer Liste von otpauth-Links; Export als JSON oder otpauth-Liste.",
+                "<strong>Verschlüsselt</strong>: Die Geheimnisse liegen verschlüsselt in der Datenbank; nach dem ersten Konto ist die Registrierung zu.",
+                "<strong>Keine Verbindungen nach außen</strong>: Update-Prüfung und Icon-Download sind aus, der QR-Scanner arbeitet komplett lokal.",
+                "<strong>Aktuell</strong>: Abhängigkeiten aktualisiert, keine bekannten Lücken bei Veröffentlichung (die Lockdatei des Originals hatte 25).",
+                "Symbol im Infobereich: öffnen, Datenordner öffnen, beenden – Beenden stoppt auch den eingebauten Server.",
+                "Heller oder dunkler Modus, Deutsch voreingestellt, 17 Sprachen; die deutsche Übersetzung ist an 110 Stellen korrigiert.",
+            ],
+            "install": [
+                "<strong><code>2FAuth-9.1.0+de.2-portable-win-x64.zip</code></strong> – in einen beliebigen Ordner entpacken, auch auf einen USB-Stick, und <code>2FAuth.exe</code> starten. "
+                "Der erste Start legt den Ordner <code>Daten</code> an (etwa 15 Sekunden), dann öffnet der Browser <code>http://localhost:8079</code>.",
+                "Eigenes Konto registrieren – es wird Administrator, danach ist die Registrierung geschlossen.",
+                "Zum Aktualisieren alles außer dem Ordner <code>Daten</code> ersetzen.",
+            ],
+            "req": ["Windows 10 oder 11, x64", "Ein aktueller Browser (Edge, Chrome, Firefox)", ".NET Framework 4.8 (gehört zu Windows)"],
+            "notes": [
+                "<strong>Den Ordner <code>Daten</code> sichern</strong>: Er enthält die Datenbank und den Schlüssel <code>APP_KEY</code>, mit dem die Geheimnisse verschlüsselt sind. "
+                "Ihn auch gut schützen – wer den Ordner hat, hat deine Konten.",
+                "Gedacht für eine Person an einem PC: Der Server lauscht nur auf 127.0.0.1, Handy und andere Geräte kommen nicht heran.",
+                "Ohne SMTP-Server gehen keine E-Mails raus, „Passwort vergessen“ funktioniert also nicht – das Passwort gut merken.",
+                "Die Passkey-Bibliothek, die 2FAuth verwendet, wird von ihrem Autor nicht mehr gepflegt – das gilt genauso für das Original.",
+                "Änderungen gegenüber dem Original und Quellcode: <a href=\"https://github.com/MatzeRunner8/2FAuth-portable/blob/jb-de/README.de.md\">README des Forks</a>. "
+                "Probleme mit dieser Fassung bitte <a href=\"https://github.com/MatzeRunner8/2FAuth-portable/issues\">dort</a> melden, nicht beim 2FAuth-Projekt.",
+            ],
+            "disclaimer": "2FAuth ist ein Projekt von Bubka (github.com/Bubka/2FAuth) unter der AGPL-3.0. Diese portable Fassung ist inoffiziell und gehört nicht zum 2FAuth-Projekt.",
         },
     },
 ]
