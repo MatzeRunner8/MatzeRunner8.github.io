@@ -337,7 +337,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ TimeBackupBox
     {
-        "slug": "timebackupbox", "name": "TimeBackupBox", "repo": "TimeBackupBox", "version": "1.5.0 (Build 23)",
+        "slug": "timebackupbox", "name": "TimeBackupBox", "repo": "TimeBackupBox", "version": "1.5.0 (Build 25)",
         "accent": "#8e4ec6", "icon": "TimeBackupBox/src/TimeBackupBox/app.ico", "category": "UtilitiesApplication", "thumb": 1,
         "badges": {"en": ["Windows 10/11 x64", "Installer or portable", "German / English"],
                    "de": ["Windows 10/11 x64", "Installer oder portabel", "Deutsch / Englisch"]},
