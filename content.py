@@ -181,7 +181,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ RamDiskBox
     {
-        "slug": "ramdiskbox", "name": "RamDiskBox", "repo": "RamDiskBox", "version": "1.7.2",
+        "slug": "ramdiskbox", "name": "RamDiskBox", "repo": "RamDiskBox", "version": "1.7.3",
         "accent": "#30a46c", "icon": "RAMDiskBox/src/gui/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 10/11 x64", "Installer or portable", "German / English"],
                    "de": ["Windows 10/11 x64", "Installer oder portabel", "Deutsch / Englisch"]},
@@ -218,7 +218,7 @@ TOOLS = [
                 "<strong>Relocate caches</strong>: moves browser caches (Chrome, Edge, Firefox, Brave, Opera, Vivaldi and more) and apps such as VS Code, Discord or Steam to the RAM drive. TEMP/TMP can be redirected too.",
                 "<strong>Portable or as a Windows service</strong> – with the service, drives are there before sign-in and for all users, and network shares on them come back after a restart.",
                 "<strong>NTFS-compatible</strong>: permissions, alternate data streams, junctions and symbolic links.",
-                "Statistics, tray icon, autostart and the command line tool <code>rdbctl</code>.",
+                "Statistics, tray icon with a warning when a drive is almost full, autostart and the command line tool <code>rdbctl</code>.",
                 "No telemetry, no update checks, no network access.",
             ],
             "install": [
@@ -249,7 +249,7 @@ TOOLS = [
                 "<strong>Caches verlagern</strong>: verschiebt Browser-Caches (Chrome, Edge, Firefox, Brave, Opera, Vivaldi u. a.) und Programme wie VS Code, Discord oder Steam auf das RAM-Laufwerk. Auch TEMP/TMP lässt sich umleiten.",
                 "<strong>Portabel oder als Windows-Dienst</strong> – mit Dienst sind die Laufwerke schon vor der Anmeldung da, für alle Benutzer, und Netzwerkfreigaben darauf sind nach einem Neustart wieder da.",
                 "<strong>NTFS-kompatibel</strong>: Berechtigungen, alternative Datenströme, Junctions und symbolische Links.",
-                "Statistik, Symbol im Infobereich, Autostart und das Befehlszeilenwerkzeug <code>rdbctl</code>.",
+                "Statistik, Symbol im Infobereich mit Warnung bei fast vollem Laufwerk, Autostart und das Befehlszeilenwerkzeug <code>rdbctl</code>.",
                 "Keine Telemetrie, keine Update-Prüfung, kein Netzwerkzugriff.",
             ],
             "install": [
