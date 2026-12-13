@@ -83,7 +83,7 @@ SMARTSCREEN = {
 TOOLS = [
     # ------------------------------------------------------------------ SnitchBox
     {
-        "slug": "snitchbox", "name": "SnitchBox", "repo": "SnitchBox", "version": "1.0.1 (Build 46)",
+        "slug": "snitchbox", "name": "SnitchBox", "repo": "SnitchBox", "version": "1.0.1 (Build 48)",
         "accent": "#e5484d", "icon": "SnitchBoxWin/src/SnitchBox/app.ico", "category": "SecurityApplication",
         "badges": {"en": ["Windows 10/11 x64", "Installer or single file", "12 languages"],
                    "de": ["Windows 10/11 x64", "Installer oder Einzeldatei", "12 Sprachen"]},
@@ -138,6 +138,7 @@ TOOLS = [
             "notes": [
                 "SnitchBox uses the open-source WinDivert driver. The filter works while SnitchBox runs; when it exits, traffic flows unfiltered.",
                 "Not filtered: ICMP, traffic on the local machine, incoming UDP and incoming connections to ports no program listens on – the Windows Firewall handles those.",
+                "Windows for ARM is not supported – for example UTM, Parallels or VMware Fusion on a Mac with Apple silicon, or Snapdragon PCs: the WinDivert driver exists only for x64.",
             ],
             "disclaimer": "Little Snitch is a trademark of Objective Development Software GmbH. SnitchBox is an independent project and not affiliated with it.",
         },
@@ -171,6 +172,7 @@ TOOLS = [
             "notes": [
                 "SnitchBox nutzt den quelloffenen Treiber WinDivert. Der Filter wirkt, solange SnitchBox läuft; ist es beendet, fließt der Verkehr ungefiltert.",
                 "Nicht gefiltert werden ICMP, Verkehr auf dem eigenen Rechner, eingehendes UDP und eingehende Verbindungen zu Ports, an denen kein Programm lauscht – darum kümmert sich die Windows-Firewall.",
+                "Windows für ARM wird nicht unterstützt – etwa UTM, Parallels oder VMware Fusion auf einem Mac mit Apple-Chip oder PCs mit Snapdragon: Den Treiber WinDivert gibt es nur für x64.",
             ],
             "disclaimer": "Little Snitch ist eine Marke der Objective Development Software GmbH. SnitchBox ist ein unabhängiges Projekt ohne Verbindung dazu.",
         },
