@@ -83,7 +83,7 @@ SMARTSCREEN = {
 TOOLS = [
     # ------------------------------------------------------------------ SnitchBox
     {
-        "slug": "snitchbox", "name": "SnitchBox", "repo": "SnitchBox", "version": "1.0.1 (Build 48)",
+        "slug": "snitchbox", "name": "SnitchBox", "repo": "SnitchBox", "version": "1.0.1 (Build 50)",
         "accent": "#e5484d", "icon": "SnitchBoxWin/src/SnitchBox/app.ico", "category": "SecurityApplication",
         "badges": {"en": ["Windows 10/11 x64", "Installer or single file", "12 languages"],
                    "de": ["Windows 10/11 x64", "Installer oder Einzeldatei", "12 Sprachen"]},
@@ -126,6 +126,7 @@ TOOLS = [
                 "<strong>“Where does this program send to?”</strong> – traces all destinations of a program at once and draws the routes on the world map.",
                 "<strong>Blocklists</strong> (.lsrules, hosts files, domain lists) with daily updates; import and export of .lsrules.",
                 "<strong>Denying works at once</strong>: established connections that a new rule denies are cut (IPv4 and IPv6).",
+                "<strong>“Block Internet” mode</strong>: one click cuts every program off the internet – even those with allow rules – while the local network (NAS, printer, smart home) keeps working.",
                 "Tray icon, starts at sign-in without a UAC prompt, user interface in 12 languages.",
             ],
             "install": [
@@ -160,6 +161,7 @@ TOOLS = [
                 "<strong>„Wohin sendet dieses Programm?“</strong> – verfolgt alle Ziele eines Programms auf einmal und zeichnet die Routen auf die Weltkarte.",
                 "<strong>Sperrlisten</strong> (.lsrules, hosts-Dateien, Domainlisten) mit täglicher Aktualisierung; Import und Export von .lsrules.",
                 "<strong>Verbieten wirkt sofort</strong>: Bestehende Verbindungen, die eine neue Regel verbietet, werden getrennt (IPv4 und IPv6).",
+                "<strong>Modus „Internet sperren“</strong>: Ein Klick trennt jedes Programm vom Internet – auch solche mit Erlauben-Regel –, das lokale Netz (NAS, Drucker, Smart Home) bleibt nutzbar.",
                 "Symbol im Infobereich, Start bei der Anmeldung ohne UAC-Abfrage, Oberfläche in 12 Sprachen.",
             ],
             "install": [
