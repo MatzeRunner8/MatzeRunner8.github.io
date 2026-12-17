@@ -558,6 +558,72 @@ TOOLS = [
             "disclaimer": "„Total Commander“ ist eine Marke von Christian Ghisler. Total Kopierer ist ein unabhängiges Projekt ohne Verbindung zu Christian Ghisler oder Total Commander.",
         },
     },
+    # ------------------------------------------------------------------ MBusConfBox (ohne Bildschirmfotos)
+    {
+        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.1.0 (Build 3)",
+        "accent": "#0f766e", "icon": "MBusConfBox/src/app.ico", "category": "UtilitiesApplication",
+        "badges": {"en": ["Windows 10/11 x64", "Portable, one file", "German / English"],
+                   "de": ["Windows 10/11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
+        "images": [],
+        "keys": {"en": [("F5", "Read"), ("0–250", "Address"), ("254", "One meter"), ("2400", "Baud"), ("SIM", "Simulator"), ("CSV", "Export")],
+                 "de": [("F5", "Lesen"), ("0–250", "Adresse"), ("254", "Ein Zähler"), ("2400", "Baud"), ("SIM", "Simulator"), ("CSV", "Export")]},
+        "en": {
+            "title": "MBusConfBox – read and configure M-Bus meters on Windows",
+            "short": "Read and configure M-Bus meters",
+            "tagline": "Heat, water, gas and electricity meters on the M-Bus – read, scan, configure.",
+            "meta": "Free, open-source M-Bus tool for Windows 10/11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, "
+                    "scan the bus, change primary address, ID and baud rate. Portable, German/English.",
+            "intro": "MBusConfBox talks to M-Bus meters through a level converter (M-Bus master) or an optical probe. It reads all records in plain text, "
+                     "finds the devices on the bus and changes their settings – one small portable program, no installation.",
+            "features": [
+                "<strong>Read</strong> all records: quantity, value, unit, function, storage, tariff and subunit, plus the raw bytes; multi-telegram replies; copy or save as CSV.",
+                "<strong>Scan the bus</strong> for primary addresses 0–250 or secondary addresses with wildcards, optionally one manufacturer only.",
+                "<strong>Change</strong> primary address, ID, manufacturer, version, medium and baud rate; SND_NKE, application reset, deselect.",
+                "<strong>Write records</strong>, e.g. counter values of pulse adapters, with a preview of the telegram bytes; send your own telegrams.",
+                "<strong>USB level converters</strong>: the port stays open, so Windows power saving does not switch off the bus voltage.",
+                "<strong>Adapters and drivers</strong>: shows COM ports and USB serial adapters (CP210x, FTDI, CH340, PL2303); a missing driver is installed via Windows Update after asking.",
+                "Built-in <strong>simulator</strong> to try everything without a meter; log of all bytes sent and received.",
+                "<strong>Portable</strong>: one <code>MBusConfBox.exe</code>, settings in an INI file next to it; no update check, no statistics.",
+            ],
+            "install": [
+                "<strong><code>MBusConfBox.exe</code></strong> – start it, choose the COM port of your level converter, done. The ZIP contains the same file plus readme and license.",
+            ],
+            "req": ["Windows 10 or 11, x64", "An M-Bus level converter (e.g. USB M-Bus master) or an optical probe"],
+            "notes": [
+                "Not yet tested with real meters – so far only against the built-in simulator. Read first and compare before writing to important meters.",
+                "Only the driver search goes online (via Windows Update), and only when you click it.",
+            ],
+            "disclaimer": "MBConf and Micro-Master are products of Relay GmbH. MBusConfBox is an independent project and not affiliated with Relay GmbH.",
+        },
+        "de": {
+            "title": "MBusConfBox – M-Bus-Zähler unter Windows auslesen und einstellen",
+            "short": "M-Bus-Zähler auslesen und einstellen",
+            "tagline": "Wärme-, Wasser-, Gas- und Stromzähler am M-Bus – auslesen, suchen, einstellen.",
+            "meta": "Kostenloses, quelloffenes M-Bus-Programm für Windows 10/11 (EN 13757): alle Datensätze von Wärme-, Wasser-, Gas- und Stromzählern im Klartext, "
+                    "Bus durchsuchen, Primäradresse, Kennnummer und Baudrate ändern. Portabel, Deutsch/Englisch.",
+            "intro": "MBusConfBox spricht mit M-Bus-Zählern über einen Pegelwandler (M-Bus-Master) oder einen optischen Auslesekopf. Es liest alle Datensätze im Klartext, "
+                     "findet die Geräte am Bus und ändert ihre Einstellungen – ein kleines portables Programm, keine Installation.",
+            "features": [
+                "<strong>Auslesen</strong>: alle Datensätze mit Größe, Wert, Einheit, Funktion, Speicher, Tarif und Untereinheit, dazu die Rohbytes; mehrteilige Antworten; kopieren oder als CSV speichern.",
+                "<strong>Bus durchsuchen</strong> über Primäradressen 0–250 oder Sekundäradressen mit Platzhaltern, wahlweise nur ein Hersteller.",
+                "<strong>Ändern</strong>: Primäradresse, Kennnummer, Hersteller, Version, Medium und Baudrate; SND_NKE, Application Reset, Auswahl aufheben.",
+                "<strong>Datensätze schreiben</strong>, z. B. Zählerstände von Impulsadaptern, mit Vorschau der Telegrammbytes; eigene Telegramme senden.",
+                "<strong>USB-Pegelwandler</strong>: Der Anschluss bleibt offen, damit der Windows-Energiesparmodus die Busspannung nicht abschaltet.",
+                "<strong>Adapter und Treiber</strong>: zeigt COM-Anschlüsse und USB-Seriell-Adapter (CP210x, FTDI, CH340, PL2303); ein fehlender Treiber wird nach Rückfrage über Windows Update installiert.",
+                "Eingebauter <strong>Simulator</strong> zum Ausprobieren ohne Zähler; Protokoll aller gesendeten und empfangenen Bytes.",
+                "<strong>Portabel</strong>: eine <code>MBusConfBox.exe</code>, Einstellungen in einer INI-Datei daneben; keine Update-Prüfung, keine Statistik.",
+            ],
+            "install": [
+                "<strong><code>MBusConfBox.exe</code></strong> – starten, COM-Anschluss des Pegelwandlers wählen, fertig. Die ZIP-Datei enthält dieselbe Datei mit Anleitung und Lizenz.",
+            ],
+            "req": ["Windows 10 oder 11, x64", "Ein M-Bus-Pegelwandler (z. B. USB-M-Bus-Master) oder ein optischer Auslesekopf"],
+            "notes": [
+                "Mit echten Zählern noch nicht getestet – bisher nur mit dem eingebauten Simulator. Vor dem Schreiben bei wichtigen Zählern erst lesen und vergleichen.",
+                "Ins Internet geht nur die Treibersuche (über Windows Update), und nur auf Knopfdruck.",
+            ],
+            "disclaimer": "MBConf und Micro-Master sind Produkte der Relay GmbH. MBusConfBox ist ein unabhängiges Projekt ohne Verbindung zur Relay GmbH.",
+        },
+    },
     # ------------------------------------------------------------------ 2FAuth portabel (Fork, AGPL wie das Original)
     {
         "slug": "2fauth", "name": "2FAuth portable", "short_name": "2FAuth", "repo": "2FAuth-portable", "version": "9.1.0+de.2",

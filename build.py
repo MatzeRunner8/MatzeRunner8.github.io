@@ -164,7 +164,7 @@ def og_image(tool, lang):
     else:
         fk, fl = font(True, 30), font(False, 22)
         x0, y0, kw, kh, gap = 720, 150, 160, 96, 22
-        for i, (k, lab) in enumerate(KEYS[lang]):
+        for i, (k, lab) in enumerate(tool.get("keys", KEYS)[lang]):
             cx, cy = x0 + (i % 3) * (kw + gap), y0 + (i // 3) * (kh + gap + 40)
             d.rounded_rectangle((cx, cy + 6, cx + kw, cy + kh + 6), 14, fill=(0, 0, 0))
             d.rounded_rectangle((cx, cy, cx + kw, cy + kh), 14, fill=(38, 42, 52), outline=(70, 76, 90), width=2)
@@ -285,8 +285,9 @@ def write(rel, text):
     out.write_text(text, encoding="utf-8", newline="\n")
 
 
-def keycaps(lang, cls="keys"):
-    caps = "".join(f'<span class="key"><b>{k}</b>{esc(lab)}</span>' for k, lab in KEYS[lang])
+def keycaps(tool, lang, cls="keys"):
+    # Tools ohne Bildschirmfotos: eigene Tasten aus content.py ("keys"), sonst die Funktionstasten
+    caps = "".join(f'<span class="key"><b>{k}</b>{esc(lab)}</span>' for k, lab in tool.get("keys", KEYS)[lang])
     return f'<div class="{cls}" aria-hidden="true">{caps}</div>'
 
 
@@ -296,7 +297,7 @@ def card(tool, lang, icons):
         src, w, h = web_image(tool["images"][tool.get("thumb", 0)][lang], tool["slug"], 760, "-thumb")
         shot = f'<div class="card-shot"><img src="{src}" alt="" width="{w}" height="{h}" loading="lazy"></div>'
     else:
-        shot = f'<div class="card-shot">{keycaps(lang)}</div>'
+        shot = f'<div class="card-shot">{keycaps(tool, lang)}</div>'
     return f"""      <a class="card" href="{path(lang, tool['slug'])}" style="--accent:{tool['accent']}">
         {shot}
         <div class="card-body">
@@ -382,7 +383,7 @@ def tool_page(tool, lang, icons):
     if tool["images"]:
         body += '<div class="wrap">' + figure(tool["images"][0], lang, slug, "hero-shot") + "</div>\n"
     else:
-        body += f'<div class="wrap">{keycaps(lang, "keys big")}</div>\n'
+        body += f'<div class="wrap">{keycaps(tool, lang, "keys big")}</div>\n'
     req = "".join(f"<li>{r}</li>" for r in t["req"])
     body += f"""<section class="wrap split">
   <div>
