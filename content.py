@@ -560,10 +560,10 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ MBusConfBox (ohne Bildschirmfotos)
     {
-        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.4.0 (Build 6)",
+        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.4.1 (Build 7)",
         "accent": "#0f766e", "icon": "MBusConfBox/src/app.ico", "category": "UtilitiesApplication",
-        "badges": {"en": ["Windows 10/11 x64", "Portable, one file", "German / English"],
-                   "de": ["Windows 10/11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
+        "badges": {"en": ["Windows 7–11 x64", "Portable, one file", "German / English"],
+                   "de": ["Windows 7–11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
         "images": [],
         "keys": {"en": [("F5", "Read"), ("0–250", "Address"), ("254", "One meter"), ("2400", "Baud"), ("SIM", "Simulator"), ("CSV", "Excel")],
                  "de": [("F5", "Lesen"), ("0–250", "Adresse"), ("254", "Ein Zähler"), ("2400", "Baud"), ("SIM", "Simulator"), ("CSV", "Excel")]},
@@ -571,7 +571,7 @@ TOOLS = [
             "title": "MBusConfBox – read and configure M-Bus meters on Windows",
             "short": "Read and configure M-Bus meters",
             "tagline": "Heat, water, gas and electricity meters on the M-Bus – read, scan, configure.",
-            "meta": "Free, open-source M-Bus tool for Windows 10/11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, "
+            "meta": "Free, open-source M-Bus tool for Windows 7 to 11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, "
                     "scan the bus, read a whole meter list on the due date or cyclically into a history file for Excel, change primary address, ID and baud rate, "
                     "find out why a meter is not found. Portable, German/English.",
             "intro": "MBusConfBox talks to M-Bus meters through a level converter (M-Bus master) or an optical probe. It reads all records in plain text, "
@@ -592,7 +592,7 @@ TOOLS = [
             "install": [
                 "<strong><code>MBusConfBox.exe</code></strong> – start it, choose the COM port of your level converter, done. The ZIP contains the same file plus readme and license.",
             ],
-            "req": ["Windows 10 or 11, x64", "An M-Bus level converter (e.g. USB M-Bus master) or an optical probe"],
+            "req": ["Windows 7 SP1, 8.1, 10 or 11, x64 (dark mode from Windows 10 1809)", "An M-Bus level converter (e.g. USB M-Bus master) or an optical probe"],
             "notes": [
                 "Not yet tested with real meters – so far only against the built-in simulator. Read first and compare before writing to important meters.",
                 "Only the driver search goes online (via Windows Update), and only when you click it.",
@@ -603,7 +603,7 @@ TOOLS = [
             "title": "MBusConfBox – M-Bus-Zähler unter Windows auslesen und einstellen",
             "short": "M-Bus-Zähler auslesen und einstellen",
             "tagline": "Wärme-, Wasser-, Gas- und Stromzähler am M-Bus – auslesen, suchen, einstellen.",
-            "meta": "Kostenloses, quelloffenes M-Bus-Programm für Windows 10/11 (EN 13757): alle Datensätze von Wärme-, Wasser-, Gas- und Stromzählern im Klartext, "
+            "meta": "Kostenloses, quelloffenes M-Bus-Programm für Windows 7 bis 11 (EN 13757): alle Datensätze von Wärme-, Wasser-, Gas- und Stromzählern im Klartext, "
                     "Bus durchsuchen, eine ganze Zählerliste zum Stichtag oder zyklisch in eine Verlaufsdatei für Excel auslesen, Primäradresse, Kennnummer und Baudrate ändern, "
                     "herausfinden, warum ein Zähler nicht gefunden wird. Portabel, Deutsch/Englisch.",
             "intro": "MBusConfBox spricht mit M-Bus-Zählern über einen Pegelwandler (M-Bus-Master) oder einen optischen Auslesekopf. Es liest alle Datensätze im Klartext, "
@@ -624,7 +624,7 @@ TOOLS = [
             "install": [
                 "<strong><code>MBusConfBox.exe</code></strong> – starten, COM-Anschluss des Pegelwandlers wählen, fertig. Die ZIP-Datei enthält dieselbe Datei mit Anleitung und Lizenz.",
             ],
-            "req": ["Windows 10 oder 11, x64", "Ein M-Bus-Pegelwandler (z. B. USB-M-Bus-Master) oder ein optischer Auslesekopf"],
+            "req": ["Windows 7 SP1, 8.1, 10 oder 11, x64 (dunkle Darstellung ab Windows 10 1809)", "Ein M-Bus-Pegelwandler (z. B. USB-M-Bus-Master) oder ein optischer Auslesekopf"],
             "notes": [
                 "Mit echten Zählern noch nicht getestet – bisher nur mit dem eingebauten Simulator. Vor dem Schreiben bei wichtigen Zählern erst lesen und vergleichen.",
                 "Ins Internet geht nur die Treibersuche (über Windows Update), und nur auf Knopfdruck.",
