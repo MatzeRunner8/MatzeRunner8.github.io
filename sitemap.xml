@@ -112,18 +112,4 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/mbusconfbox/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matzerunner8.github.io/mbusconfbox/"/>
   </url>
-  <url>
-    <loc>https://matzerunner8.github.io/2fauth/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/2fauth/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/2fauth/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matzerunner8.github.io/2fauth/"/>
-  </url>
-  <url>
-    <loc>https://matzerunner8.github.io/de/2fauth/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/2fauth/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/2fauth/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matzerunner8.github.io/2fauth/"/>
-  </url>
 </urlset>
