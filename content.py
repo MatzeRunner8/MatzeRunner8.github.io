@@ -560,7 +560,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ MBusConfBox (ohne Bildschirmfotos)
     {
-        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.3.0 (Build 5)",
+        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.4.0 (Build 6)",
         "accent": "#0f766e", "icon": "MBusConfBox/src/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 10/11 x64", "Portable, one file", "German / English"],
                    "de": ["Windows 10/11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
@@ -572,7 +572,8 @@ TOOLS = [
             "short": "Read and configure M-Bus meters",
             "tagline": "Heat, water, gas and electricity meters on the M-Bus – read, scan, configure.",
             "meta": "Free, open-source M-Bus tool for Windows 10/11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, "
-                    "scan the bus, read a whole meter list on the due date or cyclically into a history file for Excel, change primary address, ID and baud rate. Portable, German/English.",
+                    "scan the bus, read a whole meter list on the due date or cyclically into a history file for Excel, change primary address, ID and baud rate, "
+                    "find out why a meter is not found. Portable, German/English.",
             "intro": "MBusConfBox talks to M-Bus meters through a level converter (M-Bus master) or an optical probe. It reads all records in plain text, "
                      "finds the devices on the bus and changes their settings – one small portable program, no installation.",
             "features": [
@@ -584,7 +585,8 @@ TOOLS = [
                 "<strong>Write records</strong>, e.g. counter values of pulse adapters, with a preview of the telegram bytes; send your own telegrams.",
                 "<strong>USB level converters</strong>: the port stays open, so Windows power saving does not switch off the bus voltage; one click (with administrator rights) turns off the adapter’s power saving for good.",
                 "<strong>Adapters and drivers</strong>: shows COM ports and USB serial adapters (CP210x, FTDI, CH340, PL2303); a missing driver is installed via Windows Update after asking.",
-                "Built-in <strong>simulator</strong> to try everything without a meter; log of all bytes sent and received.",
+                "<strong>Troubleshooting</strong> when the central unit does not find a meter: an assistant asks like the central unit and looks for the cause step by step – wrong baud rate, wrong or duplicate address, wrong manufacturer or medium in the secondary address, slow replies. Plus a line test without sending (interference, short circuit, overload), a connection test with error types and reply times, the baud rates on the bus, a remedy button and a diagnosis report.",
+                "Built-in <strong>simulator</strong> with switchable faults to try everything without a meter; log of all bytes sent and received.",
                 "<strong>Portable</strong>: one <code>MBusConfBox.exe</code>, settings, meter list and history in files next to it; no update check, no statistics.",
             ],
             "install": [
@@ -602,7 +604,8 @@ TOOLS = [
             "short": "M-Bus-Zähler auslesen und einstellen",
             "tagline": "Wärme-, Wasser-, Gas- und Stromzähler am M-Bus – auslesen, suchen, einstellen.",
             "meta": "Kostenloses, quelloffenes M-Bus-Programm für Windows 10/11 (EN 13757): alle Datensätze von Wärme-, Wasser-, Gas- und Stromzählern im Klartext, "
-                    "Bus durchsuchen, eine ganze Zählerliste zum Stichtag oder zyklisch in eine Verlaufsdatei für Excel auslesen, Primäradresse, Kennnummer und Baudrate ändern. Portabel, Deutsch/Englisch.",
+                    "Bus durchsuchen, eine ganze Zählerliste zum Stichtag oder zyklisch in eine Verlaufsdatei für Excel auslesen, Primäradresse, Kennnummer und Baudrate ändern, "
+                    "herausfinden, warum ein Zähler nicht gefunden wird. Portabel, Deutsch/Englisch.",
             "intro": "MBusConfBox spricht mit M-Bus-Zählern über einen Pegelwandler (M-Bus-Master) oder einen optischen Auslesekopf. Es liest alle Datensätze im Klartext, "
                      "findet die Geräte am Bus und ändert ihre Einstellungen – ein kleines portables Programm, keine Installation.",
             "features": [
@@ -614,7 +617,8 @@ TOOLS = [
                 "<strong>Datensätze schreiben</strong>, z. B. Zählerstände von Impulsadaptern, mit Vorschau der Telegrammbytes; eigene Telegramme senden.",
                 "<strong>USB-Pegelwandler</strong>: Der Anschluss bleibt offen, damit der Windows-Energiesparmodus die Busspannung nicht abschaltet; ein Klick (mit Administratorrechten) schaltet das Energiesparen des Adapters dauerhaft ab.",
                 "<strong>Adapter und Treiber</strong>: zeigt COM-Anschlüsse und USB-Seriell-Adapter (CP210x, FTDI, CH340, PL2303); ein fehlender Treiber wird nach Rückfrage über Windows Update installiert.",
-                "Eingebauter <strong>Simulator</strong> zum Ausprobieren ohne Zähler; Protokoll aller gesendeten und empfangenen Bytes.",
+                "<strong>Fehlersuche</strong>, wenn die Zentrale einen Zähler nicht findet: Ein Assistent fragt wie die Zentrale und sucht Schritt für Schritt die Ursache – falsche Baudrate, falsche oder doppelte Adresse, falscher Hersteller oder falsches Medium in der Sekundäradresse, langsame Antworten. Dazu ein Leitungstest ohne Senden (Störungen, Kurzschluss, Überlast), ein Verbindungstest mit Fehlerarten und Antwortzeiten, die Baudraten am Bus, ein Abhilfe-Knopf und ein Diagnosebericht.",
+                "Eingebauter <strong>Simulator</strong> mit zuschaltbaren Fehlerbildern zum Ausprobieren ohne Zähler; Protokoll aller gesendeten und empfangenen Bytes.",
                 "<strong>Portabel</strong>: eine <code>MBusConfBox.exe</code>, Einstellungen, Zählerliste und Verlauf in Dateien daneben; keine Update-Prüfung, keine Statistik.",
             ],
             "install": [
