@@ -560,7 +560,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ MBusConfBox (ohne Bildschirmfotos)
     {
-        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.4.1 (Build 7)",
+        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.5.0 (Build 8)",
         "accent": "#0f766e", "icon": "MBusConfBox/src/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 7–11 x64", "Portable, one file", "German / English"],
                    "de": ["Windows 7–11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
@@ -573,9 +573,9 @@ TOOLS = [
             "tagline": "Heat, water, gas and electricity meters on the M-Bus – read, scan, configure.",
             "meta": "Free, open-source M-Bus tool for Windows 7 to 11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, "
                     "scan the bus, read a whole meter list on the due date or cyclically into a history file for Excel, change primary address, ID and baud rate, "
-                    "find out why a meter is not found. Portable, German/English.",
-            "intro": "MBusConfBox talks to M-Bus meters through a level converter (M-Bus master) or an optical probe. It reads all records in plain text, "
-                     "finds the devices on the bus and changes their settings – one small portable program, no installation.",
+                    "find out why a meter is not found; M-Bus gateways over TCP/IP (RFC 2217), Relay PadPuls pulse adapters and wireless M-Bus meters with AES keys. Portable, German/English.",
+            "intro": "MBusConfBox talks to M-Bus meters through a level converter (M-Bus master), a network gateway or an optical probe, and receives wireless M-Bus meters "
+                     "through a USB radio stick. It reads all records in plain text, finds the devices on the bus and changes their settings – one small portable program, no installation.",
             "features": [
                 "<strong>Read</strong> all records: quantity, value, unit, function, storage, tariff and subunit, plus the raw bytes; multi-telegram replies; copy or save as CSV.",
                 "<strong>Scan the bus</strong> for primary addresses 0–250 or secondary addresses with wildcards, optionally one manufacturer only; find the baud rate of a meter (300 to 38400 baud).",
@@ -583,21 +583,25 @@ TOOLS = [
                 "<strong>Read cyclically</strong> every 1 minute to 24 hours, on the full minute, quarter hour or hour: every reading is appended to a history file for Excel – e.g. to watch consumption or flow temperature over days. Rows wait while the file is open in Excel; nothing is lost.",
                 "<strong>Change</strong> primary address, ID, manufacturer, version, medium and baud rate; SND_NKE, application reset, deselect.",
                 "<strong>Write records</strong>, e.g. counter values of pulse adapters, with a preview of the telegram bytes; send your own telegrams.",
+                "<strong>Network gateways</strong>: M-Bus level converters with a network port appear in the port list like a COM port – transparent TCP or RFC 2217 (then MBusConfBox sets baud rate and parity itself), with a connection test.",
+                "<strong>Relay pulse adapters</strong>: read and configure PadPuls M1, M2 and M4 – pulse value as a fraction, counter reading, unit, tariff, pulse sampling, device clock and due date; freeze, short/long telegram, erase monthly values, write protection.",
+                "<strong>Radio meters (wireless M-Bus)</strong> via an IMST iM871A, Amber AMB8465 or CUL stick in mode C1, T1 or S1: meter reading, signal strength and all records; AES-128 decryption (OMS modes 5 and 7, ELL) with one key per meter, compact telegrams, decode a pasted telegram, save the list as CSV.",
                 "<strong>USB level converters</strong>: the port stays open, so Windows power saving does not switch off the bus voltage; one click (with administrator rights) turns off the adapter’s power saving for good.",
                 "<strong>Adapters and drivers</strong>: shows COM ports and USB serial adapters (CP210x, FTDI, CH340, PL2303); a missing driver is installed via Windows Update after asking.",
                 "<strong>Troubleshooting</strong> when the central unit does not find a meter: an assistant asks like the central unit and looks for the cause step by step – wrong baud rate, wrong or duplicate address, wrong manufacturer or medium in the secondary address, slow replies. Plus a line test without sending (interference, short circuit, overload), a connection test with error types and reply times, the baud rates on the bus, a remedy button and a diagnosis report.",
-                "Built-in <strong>simulator</strong> with switchable faults to try everything without a meter; log of all bytes sent and received.",
-                "<strong>Portable</strong>: one <code>MBusConfBox.exe</code>, settings, meter list and history in files next to it; no update check, no statistics.",
+                "Built-in <strong>simulators</strong> – M-Bus with switchable faults, Relay pulse adapters and radio meters – to try everything without hardware; log of all bytes sent and received.",
+                "<strong>Portable</strong>: one <code>MBusConfBox.exe</code>, settings, gateways, meter list, history and radio keys in files next to it; no update check, no statistics.",
             ],
             "install": [
                 "<strong><code>MBusConfBox.exe</code></strong> – start it, choose the COM port of your level converter, done. The ZIP contains the same file plus readme and license.",
             ],
-            "req": ["Windows 7 SP1, 8.1, 10 or 11, x64 (dark mode from Windows 10 1809)", "An M-Bus level converter (e.g. USB M-Bus master) or an optical probe"],
+            "req": ["Windows 7 SP1, 8.1, 10 or 11, x64 (dark mode from Windows 10 1809)", "An M-Bus level converter (e.g. USB M-Bus master), an M-Bus gateway in the network or an optical probe", "For radio meters: a wireless M-Bus USB stick (iM871A, AMB8465 or CUL with culfw)"],
             "notes": [
-                "Not yet tested with real meters – so far only against the built-in simulator. Read first and compare before writing to important meters.",
-                "Only the driver search goes online (via Windows Update), and only when you click it.",
+                "Not yet tested with real meters – so far only against the built-in simulators; this also applies to gateways, PadPuls and radio sticks. Read first and compare before writing to important meters.",
+                "The AES keys of radio meters are stored in plain text next to the EXE – keep the file safe.",
+                "Network connections go only to the gateways you enter; the driver search goes online (via Windows Update) only when you click it.",
             ],
-            "disclaimer": "MBConf and Micro-Master are products of Relay GmbH. MBusConfBox is an independent project and not affiliated with Relay GmbH.",
+            "disclaimer": "MBConf, Micro-Master and PadPuls are products of Relay GmbH. MBusConfBox is an independent project and not affiliated with Relay GmbH.",
         },
         "de": {
             "title": "MBusConfBox – M-Bus-Zähler unter Windows auslesen und einstellen",
@@ -605,9 +609,9 @@ TOOLS = [
             "tagline": "Wärme-, Wasser-, Gas- und Stromzähler am M-Bus – auslesen, suchen, einstellen.",
             "meta": "Kostenloses, quelloffenes M-Bus-Programm für Windows 7 bis 11 (EN 13757): alle Datensätze von Wärme-, Wasser-, Gas- und Stromzählern im Klartext, "
                     "Bus durchsuchen, eine ganze Zählerliste zum Stichtag oder zyklisch in eine Verlaufsdatei für Excel auslesen, Primäradresse, Kennnummer und Baudrate ändern, "
-                    "herausfinden, warum ein Zähler nicht gefunden wird. Portabel, Deutsch/Englisch.",
-            "intro": "MBusConfBox spricht mit M-Bus-Zählern über einen Pegelwandler (M-Bus-Master) oder einen optischen Auslesekopf. Es liest alle Datensätze im Klartext, "
-                     "findet die Geräte am Bus und ändert ihre Einstellungen – ein kleines portables Programm, keine Installation.",
+                    "herausfinden, warum ein Zähler nicht gefunden wird; M-Bus-Gateways über TCP/IP (RFC 2217), Relay-PadPuls-Impulsadapter und Funkzähler (wM-Bus) mit AES-Schlüssel. Portabel, Deutsch/Englisch.",
+            "intro": "MBusConfBox spricht mit M-Bus-Zählern über einen Pegelwandler (M-Bus-Master), ein Netzwerk-Gateway oder einen optischen Auslesekopf und empfängt Funkzähler "
+                     "über einen USB-Funkstick. Es liest alle Datensätze im Klartext, findet die Geräte am Bus und ändert ihre Einstellungen – ein kleines portables Programm, keine Installation.",
             "features": [
                 "<strong>Auslesen</strong>: alle Datensätze mit Größe, Wert, Einheit, Funktion, Speicher, Tarif und Untereinheit, dazu die Rohbytes; mehrteilige Antworten; kopieren oder als CSV speichern.",
                 "<strong>Bus durchsuchen</strong> über Primäradressen 0–250 oder Sekundäradressen mit Platzhaltern, wahlweise nur ein Hersteller; die Baudrate eines Zählers finden (300 bis 38400 Baud).",
@@ -615,21 +619,25 @@ TOOLS = [
                 "<strong>Zyklisch auslesen</strong> alle 1 Minute bis 24 Stunden, zur vollen Minute, Viertelstunde oder Stunde: jede Ablesung kommt in eine Verlaufsdatei für Excel – z. B. um Verbrauch oder Vorlauftemperatur über Tage zu beobachten. Ist die Datei in Excel geöffnet, warten die Zeilen; es geht nichts verloren.",
                 "<strong>Ändern</strong>: Primäradresse, Kennnummer, Hersteller, Version, Medium und Baudrate; SND_NKE, Application Reset, Auswahl aufheben.",
                 "<strong>Datensätze schreiben</strong>, z. B. Zählerstände von Impulsadaptern, mit Vorschau der Telegrammbytes; eigene Telegramme senden.",
+                "<strong>Netzwerk-Gateways</strong>: M-Bus-Pegelwandler mit Netzwerkanschluss stehen in der Anschlussliste wie ein COM-Anschluss – transparent (TCP) oder RFC 2217 (dann stellt MBusConfBox Baudrate und Parität selbst ein), mit Verbindungstest.",
+                "<strong>Relay-Impulsadapter</strong>: PadPuls M1, M2 und M4 lesen und einstellen – Impulswert als Bruch, Zählerstand, Einheit, Tarif, Pulsabtastung, Uhrzeit und Stichtag; Einfrieren, kurzes/langes Telegramm, Monatswerte löschen, Schreibschutz.",
+                "<strong>Funkzähler (wM-Bus)</strong> über einen Stick IMST iM871A, Amber AMB8465 oder CUL im Modus C1, T1 oder S1: Zählerstand, Empfangsstärke und alle Datensätze; AES-128-Entschlüsselung (OMS-Modus 5 und 7, ELL) mit einem Schlüssel je Zähler, Kompakttelegramme, eingefügtes Telegramm auswerten, Liste als CSV.",
                 "<strong>USB-Pegelwandler</strong>: Der Anschluss bleibt offen, damit der Windows-Energiesparmodus die Busspannung nicht abschaltet; ein Klick (mit Administratorrechten) schaltet das Energiesparen des Adapters dauerhaft ab.",
                 "<strong>Adapter und Treiber</strong>: zeigt COM-Anschlüsse und USB-Seriell-Adapter (CP210x, FTDI, CH340, PL2303); ein fehlender Treiber wird nach Rückfrage über Windows Update installiert.",
                 "<strong>Fehlersuche</strong>, wenn die Zentrale einen Zähler nicht findet: Ein Assistent fragt wie die Zentrale und sucht Schritt für Schritt die Ursache – falsche Baudrate, falsche oder doppelte Adresse, falscher Hersteller oder falsches Medium in der Sekundäradresse, langsame Antworten. Dazu ein Leitungstest ohne Senden (Störungen, Kurzschluss, Überlast), ein Verbindungstest mit Fehlerarten und Antwortzeiten, die Baudraten am Bus, ein Abhilfe-Knopf und ein Diagnosebericht.",
-                "Eingebauter <strong>Simulator</strong> mit zuschaltbaren Fehlerbildern zum Ausprobieren ohne Zähler; Protokoll aller gesendeten und empfangenen Bytes.",
-                "<strong>Portabel</strong>: eine <code>MBusConfBox.exe</code>, Einstellungen, Zählerliste und Verlauf in Dateien daneben; keine Update-Prüfung, keine Statistik.",
+                "Eingebaute <strong>Simulatoren</strong> – M-Bus mit zuschaltbaren Fehlerbildern, Relay-Impulsadapter und Funkzähler – zum Ausprobieren ohne Hardware; Protokoll aller gesendeten und empfangenen Bytes.",
+                "<strong>Portabel</strong>: eine <code>MBusConfBox.exe</code>, Einstellungen, Gateways, Zählerliste, Verlauf und Funkschlüssel in Dateien daneben; keine Update-Prüfung, keine Statistik.",
             ],
             "install": [
                 "<strong><code>MBusConfBox.exe</code></strong> – starten, COM-Anschluss des Pegelwandlers wählen, fertig. Die ZIP-Datei enthält dieselbe Datei mit Anleitung und Lizenz.",
             ],
-            "req": ["Windows 7 SP1, 8.1, 10 oder 11, x64 (dunkle Darstellung ab Windows 10 1809)", "Ein M-Bus-Pegelwandler (z. B. USB-M-Bus-Master) oder ein optischer Auslesekopf"],
+            "req": ["Windows 7 SP1, 8.1, 10 oder 11, x64 (dunkle Darstellung ab Windows 10 1809)", "Ein M-Bus-Pegelwandler (z. B. USB-M-Bus-Master), ein M-Bus-Gateway im Netzwerk oder ein optischer Auslesekopf", "Für Funkzähler: ein wM-Bus-USB-Stick (iM871A, AMB8465 oder CUL mit culfw)"],
             "notes": [
-                "Mit echten Zählern noch nicht getestet – bisher nur mit dem eingebauten Simulator. Vor dem Schreiben bei wichtigen Zählern erst lesen und vergleichen.",
-                "Ins Internet geht nur die Treibersuche (über Windows Update), und nur auf Knopfdruck.",
+                "Mit echten Zählern noch nicht getestet – bisher nur mit den eingebauten Simulatoren; das gilt auch für Gateways, PadPuls und Funksticks. Vor dem Schreiben bei wichtigen Zählern erst lesen und vergleichen.",
+                "Die AES-Schlüssel der Funkzähler stehen im Klartext neben der EXE – die Datei entsprechend aufbewahren.",
+                "Netzwerkverbindungen gehen nur zu den eingetragenen Gateways; ins Internet geht nur die Treibersuche (über Windows Update), und nur auf Knopfdruck.",
             ],
-            "disclaimer": "MBConf und Micro-Master sind Produkte der Relay GmbH. MBusConfBox ist ein unabhängiges Projekt ohne Verbindung zur Relay GmbH.",
+            "disclaimer": "MBConf, Micro-Master und PadPuls sind Produkte der Relay GmbH. MBusConfBox ist ein unabhängiges Projekt ohne Verbindung zur Relay GmbH.",
         },
     },
 ]
