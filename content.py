@@ -560,30 +560,31 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ MBusConfBox (ohne Bildschirmfotos)
     {
-        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.1.0 (Build 3)",
+        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.2.0 (Build 4)",
         "accent": "#0f766e", "icon": "MBusConfBox/src/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 10/11 x64", "Portable, one file", "German / English"],
                    "de": ["Windows 10/11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
         "images": [],
-        "keys": {"en": [("F5", "Read"), ("0–250", "Address"), ("254", "One meter"), ("2400", "Baud"), ("SIM", "Simulator"), ("CSV", "Export")],
-                 "de": [("F5", "Lesen"), ("0–250", "Adresse"), ("254", "Ein Zähler"), ("2400", "Baud"), ("SIM", "Simulator"), ("CSV", "Export")]},
+        "keys": {"en": [("F5", "Read"), ("0–250", "Address"), ("254", "One meter"), ("2400", "Baud"), ("SIM", "Simulator"), ("CSV", "Excel")],
+                 "de": [("F5", "Lesen"), ("0–250", "Adresse"), ("254", "Ein Zähler"), ("2400", "Baud"), ("SIM", "Simulator"), ("CSV", "Excel")]},
         "en": {
             "title": "MBusConfBox – read and configure M-Bus meters on Windows",
             "short": "Read and configure M-Bus meters",
             "tagline": "Heat, water, gas and electricity meters on the M-Bus – read, scan, configure.",
             "meta": "Free, open-source M-Bus tool for Windows 10/11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, "
-                    "scan the bus, change primary address, ID and baud rate. Portable, German/English.",
+                    "scan the bus, read a whole meter list on the due date and export it to Excel, change primary address, ID and baud rate. Portable, German/English.",
             "intro": "MBusConfBox talks to M-Bus meters through a level converter (M-Bus master) or an optical probe. It reads all records in plain text, "
                      "finds the devices on the bus and changes their settings – one small portable program, no installation.",
             "features": [
                 "<strong>Read</strong> all records: quantity, value, unit, function, storage, tariff and subunit, plus the raw bytes; multi-telegram replies; copy or save as CSV.",
-                "<strong>Scan the bus</strong> for primary addresses 0–250 or secondary addresses with wildcards, optionally one manufacturer only.",
+                "<strong>Scan the bus</strong> for primary addresses 0–250 or secondary addresses with wildcards, optionally one manufacturer only; find the baud rate of a meter (300 to 38400 baud).",
+                "<strong>Meter list</strong> for due-date readings: name, location, address and baud rate of your meters; <strong>Read all</strong> collects meter reading, due-date value, due date and status of every meter in one table, saved as CSV for Excel.",
                 "<strong>Change</strong> primary address, ID, manufacturer, version, medium and baud rate; SND_NKE, application reset, deselect.",
                 "<strong>Write records</strong>, e.g. counter values of pulse adapters, with a preview of the telegram bytes; send your own telegrams.",
                 "<strong>USB level converters</strong>: the port stays open, so Windows power saving does not switch off the bus voltage.",
                 "<strong>Adapters and drivers</strong>: shows COM ports and USB serial adapters (CP210x, FTDI, CH340, PL2303); a missing driver is installed via Windows Update after asking.",
                 "Built-in <strong>simulator</strong> to try everything without a meter; log of all bytes sent and received.",
-                "<strong>Portable</strong>: one <code>MBusConfBox.exe</code>, settings in an INI file next to it; no update check, no statistics.",
+                "<strong>Portable</strong>: one <code>MBusConfBox.exe</code>, settings and meter list in files next to it; no update check, no statistics.",
             ],
             "install": [
                 "<strong><code>MBusConfBox.exe</code></strong> – start it, choose the COM port of your level converter, done. The ZIP contains the same file plus readme and license.",
@@ -600,18 +601,19 @@ TOOLS = [
             "short": "M-Bus-Zähler auslesen und einstellen",
             "tagline": "Wärme-, Wasser-, Gas- und Stromzähler am M-Bus – auslesen, suchen, einstellen.",
             "meta": "Kostenloses, quelloffenes M-Bus-Programm für Windows 10/11 (EN 13757): alle Datensätze von Wärme-, Wasser-, Gas- und Stromzählern im Klartext, "
-                    "Bus durchsuchen, Primäradresse, Kennnummer und Baudrate ändern. Portabel, Deutsch/Englisch.",
+                    "Bus durchsuchen, eine ganze Zählerliste zum Stichtag auslesen und nach Excel übernehmen, Primäradresse, Kennnummer und Baudrate ändern. Portabel, Deutsch/Englisch.",
             "intro": "MBusConfBox spricht mit M-Bus-Zählern über einen Pegelwandler (M-Bus-Master) oder einen optischen Auslesekopf. Es liest alle Datensätze im Klartext, "
                      "findet die Geräte am Bus und ändert ihre Einstellungen – ein kleines portables Programm, keine Installation.",
             "features": [
                 "<strong>Auslesen</strong>: alle Datensätze mit Größe, Wert, Einheit, Funktion, Speicher, Tarif und Untereinheit, dazu die Rohbytes; mehrteilige Antworten; kopieren oder als CSV speichern.",
-                "<strong>Bus durchsuchen</strong> über Primäradressen 0–250 oder Sekundäradressen mit Platzhaltern, wahlweise nur ein Hersteller.",
+                "<strong>Bus durchsuchen</strong> über Primäradressen 0–250 oder Sekundäradressen mit Platzhaltern, wahlweise nur ein Hersteller; die Baudrate eines Zählers finden (300 bis 38400 Baud).",
+                "<strong>Zählerliste</strong> für die Stichtagsablesung: Name, Ort, Adresse und Baudrate der eigenen Zähler; <strong>Alle auslesen</strong> sammelt Zählerstand, Stichtagswert, Stichtag und Status aller Zähler in einer Tabelle, als CSV für Excel.",
                 "<strong>Ändern</strong>: Primäradresse, Kennnummer, Hersteller, Version, Medium und Baudrate; SND_NKE, Application Reset, Auswahl aufheben.",
                 "<strong>Datensätze schreiben</strong>, z. B. Zählerstände von Impulsadaptern, mit Vorschau der Telegrammbytes; eigene Telegramme senden.",
                 "<strong>USB-Pegelwandler</strong>: Der Anschluss bleibt offen, damit der Windows-Energiesparmodus die Busspannung nicht abschaltet.",
                 "<strong>Adapter und Treiber</strong>: zeigt COM-Anschlüsse und USB-Seriell-Adapter (CP210x, FTDI, CH340, PL2303); ein fehlender Treiber wird nach Rückfrage über Windows Update installiert.",
                 "Eingebauter <strong>Simulator</strong> zum Ausprobieren ohne Zähler; Protokoll aller gesendeten und empfangenen Bytes.",
-                "<strong>Portabel</strong>: eine <code>MBusConfBox.exe</code>, Einstellungen in einer INI-Datei daneben; keine Update-Prüfung, keine Statistik.",
+                "<strong>Portabel</strong>: eine <code>MBusConfBox.exe</code>, Einstellungen und Zählerliste in Dateien daneben; keine Update-Prüfung, keine Statistik.",
             ],
             "install": [
                 "<strong><code>MBusConfBox.exe</code></strong> – starten, COM-Anschluss des Pegelwandlers wählen, fertig. Die ZIP-Datei enthält dieselbe Datei mit Anleitung und Lizenz.",
