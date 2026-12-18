@@ -560,7 +560,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ MBusConfBox (ohne Bildschirmfotos)
     {
-        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.5.0 (Build 8)",
+        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.5.1 (Build 9)",
         "accent": "#0f766e", "icon": "MBusConfBox/src/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 7–11 x64", "Portable, one file", "German / English"],
                    "de": ["Windows 7–11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
@@ -588,7 +588,7 @@ TOOLS = [
                 "<strong>Radio meters (wireless M-Bus)</strong> via an IMST iM871A, Amber AMB8465 or CUL stick in mode C1, T1 or S1: meter reading, signal strength and all records; AES-128 decryption (OMS modes 5 and 7, ELL) with one key per meter, compact telegrams, decode a pasted telegram, save the list as CSV.",
                 "<strong>USB level converters</strong>: the port stays open, so Windows power saving does not switch off the bus voltage; one click (with administrator rights) turns off the adapter’s power saving for good.",
                 "<strong>Adapters and drivers</strong>: shows COM ports and USB serial adapters (CP210x, FTDI, CH340, PL2303); a missing driver is installed via Windows Update after asking.",
-                "<strong>Troubleshooting</strong> when the central unit does not find a meter: an assistant asks like the central unit and looks for the cause step by step – wrong baud rate, wrong or duplicate address, wrong manufacturer or medium in the secondary address, slow replies. Plus a line test without sending (interference, short circuit, overload), a connection test with error types and reply times, the baud rates on the bus, a remedy button and a diagnosis report.",
+                "<strong>Troubleshooting</strong> when the central unit does not find a meter: an assistant asks like the central unit and narrows the cause down step by step – wrong baud rate, wrong or duplicate address, wrong manufacturer or medium in the secondary address, slow replies. Plus a line test without sending (telegrams of another master, interference, level 0), a connection test with error types and reply times, the baud rates on the bus, a remedy button and a diagnosis report. Results state what was measured; where that is not enough, they name the test that decides.",
                 "Built-in <strong>simulators</strong> – M-Bus with switchable faults, Relay pulse adapters and radio meters – to try everything without hardware; log of all bytes sent and received.",
                 "<strong>Portable</strong>: one <code>MBusConfBox.exe</code>, settings, gateways, meter list, history and radio keys in files next to it; no update check, no statistics.",
             ],
@@ -624,7 +624,7 @@ TOOLS = [
                 "<strong>Funkzähler (wM-Bus)</strong> über einen Stick IMST iM871A, Amber AMB8465 oder CUL im Modus C1, T1 oder S1: Zählerstand, Empfangsstärke und alle Datensätze; AES-128-Entschlüsselung (OMS-Modus 5 und 7, ELL) mit einem Schlüssel je Zähler, Kompakttelegramme, eingefügtes Telegramm auswerten, Liste als CSV.",
                 "<strong>USB-Pegelwandler</strong>: Der Anschluss bleibt offen, damit der Windows-Energiesparmodus die Busspannung nicht abschaltet; ein Klick (mit Administratorrechten) schaltet das Energiesparen des Adapters dauerhaft ab.",
                 "<strong>Adapter und Treiber</strong>: zeigt COM-Anschlüsse und USB-Seriell-Adapter (CP210x, FTDI, CH340, PL2303); ein fehlender Treiber wird nach Rückfrage über Windows Update installiert.",
-                "<strong>Fehlersuche</strong>, wenn die Zentrale einen Zähler nicht findet: Ein Assistent fragt wie die Zentrale und sucht Schritt für Schritt die Ursache – falsche Baudrate, falsche oder doppelte Adresse, falscher Hersteller oder falsches Medium in der Sekundäradresse, langsame Antworten. Dazu ein Leitungstest ohne Senden (Störungen, Kurzschluss, Überlast), ein Verbindungstest mit Fehlerarten und Antwortzeiten, die Baudraten am Bus, ein Abhilfe-Knopf und ein Diagnosebericht.",
+                "<strong>Fehlersuche</strong>, wenn die Zentrale einen Zähler nicht findet: Ein Assistent fragt wie die Zentrale und grenzt die Ursache Schritt für Schritt ein – falsche Baudrate, falsche oder doppelte Adresse, falscher Hersteller oder falsches Medium in der Sekundäradresse, langsame Antworten. Dazu ein Leitungstest ohne Senden (Telegramme eines anderen Masters, Störungen, Pegel 0), ein Verbindungstest mit Fehlerarten und Antwortzeiten, die Baudraten am Bus, ein Abhilfe-Knopf und ein Diagnosebericht. Die Ergebnisse nennen, was gemessen wurde; reicht das nicht, nennen sie den Versuch, der entscheidet.",
                 "Eingebaute <strong>Simulatoren</strong> – M-Bus mit zuschaltbaren Fehlerbildern, Relay-Impulsadapter und Funkzähler – zum Ausprobieren ohne Hardware; Protokoll aller gesendeten und empfangenen Bytes.",
                 "<strong>Portabel</strong>: eine <code>MBusConfBox.exe</code>, Einstellungen, Gateways, Zählerliste, Verlauf und Funkschlüssel in Dateien daneben; keine Update-Prüfung, keine Statistik.",
             ],
