@@ -560,7 +560,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ MBusConfBox (ohne Bildschirmfotos)
     {
-        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.5.1 (Build 9)",
+        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.6.1 (Build 22)",
         "accent": "#0f766e", "icon": "MBusConfBox/src/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 7–11 x64", "Portable, one file", "German / English"],
                    "de": ["Windows 7–11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
