@@ -560,7 +560,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ MBusConfBox (ohne Bildschirmfotos)
     {
-        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.6.2 (Build 23)",
+        "slug": "mbusconfbox", "name": "MBusConfBox", "repo": "MBusConfBox", "version": "1.6.3 (Build 24)",
         "accent": "#0f766e", "icon": "MBusConfBox/src/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 7–11 x64", "Portable, one file", "German / English"],
                    "de": ["Windows 7–11 x64", "Portabel, eine Datei", "Deutsch / Englisch"]},
@@ -577,12 +577,12 @@ TOOLS = [
             "intro": "MBusConfBox talks to M-Bus meters through a level converter (M-Bus master), a network gateway or an optical probe, and receives wireless M-Bus meters "
                      "through a USB radio stick. It reads all records in plain text, finds the devices on the bus and changes their settings – one small portable program, no installation.",
             "features": [
-                "<strong>Read</strong> all records: quantity, value, unit, function, storage, tariff and subunit, plus the raw bytes; multi-telegram replies; copy or save as CSV.",
+                "<strong>Read</strong> all records: quantity, value, unit, function, storage, tariff and subunit, plus the raw bytes; multi-telegram replies; variable and fixed data structure (older meters); copy or save as CSV.",
                 "<strong>Scan the bus</strong> for primary addresses 0–250 or secondary addresses with wildcards, optionally one manufacturer only; find the baud rate of a meter (300 to 38400 baud).",
                 "<strong>Meter list</strong> for due-date readings: name, location, address and baud rate of your meters; <strong>Read all</strong> collects meter reading, due-date value, due date and status of every meter in one table, saved as CSV for Excel.",
                 "<strong>Read cyclically</strong> every 1 minute to 24 hours, on the full minute, quarter hour or hour: every reading is appended to a history file for Excel – e.g. to watch consumption or flow temperature over days. Rows wait while the file is open in Excel; if the port fails, the history shows time and reason.",
                 "<strong>Change</strong> primary address, ID, manufacturer, version, medium and baud rate; before each change it checks which meter answers at the address. SND_NKE, application reset, deselect.",
-                "<strong>Write records</strong>, e.g. counter values of pulse adapters, with a preview of the telegram bytes; send your own telegrams.",
+                "<strong>Write records</strong>, e.g. counter values of pulse adapters, with a preview of the telegram bytes; send your own telegrams – if one can change a meter, the same check comes first.",
                 "<strong>Network gateways</strong>: M-Bus level converters with a network port appear in the port list like a COM port – transparent TCP or RFC 2217 (then MBusConfBox sets baud rate and parity itself), with a connection test.",
                 "<strong>Relay pulse adapters</strong>: read and configure PadPuls M1, M2 and M4 – pulse value as a fraction, counter reading, unit, tariff, pulse sampling, device clock and due date; freeze, short/long telegram, erase monthly values, write protection.",
                 "<strong>Radio meters (wireless M-Bus)</strong> via an IMST iM871A, Amber AMB8465 or CUL stick in mode C1, T1 or S1: meter reading, signal strength and all records; AES-128 decryption (OMS modes 5 and 7, ELL) with one key per meter, compact telegrams, decode a pasted telegram, save the list as CSV.",
@@ -613,12 +613,12 @@ TOOLS = [
             "intro": "MBusConfBox spricht mit M-Bus-Zählern über einen Pegelwandler (M-Bus-Master), ein Netzwerk-Gateway oder einen optischen Auslesekopf und empfängt Funkzähler "
                      "über einen USB-Funkstick. Es liest alle Datensätze im Klartext, findet die Geräte am Bus und ändert ihre Einstellungen – ein kleines portables Programm, keine Installation.",
             "features": [
-                "<strong>Auslesen</strong>: alle Datensätze mit Größe, Wert, Einheit, Funktion, Speicher, Tarif und Untereinheit, dazu die Rohbytes; mehrteilige Antworten; kopieren oder als CSV speichern.",
+                "<strong>Auslesen</strong>: alle Datensätze mit Größe, Wert, Einheit, Funktion, Speicher, Tarif und Untereinheit, dazu die Rohbytes; mehrteilige Antworten; variable und feste Datenstruktur (ältere Zähler); kopieren oder als CSV speichern.",
                 "<strong>Bus durchsuchen</strong> über Primäradressen 0–250 oder Sekundäradressen mit Platzhaltern, wahlweise nur ein Hersteller; die Baudrate eines Zählers finden (300 bis 38400 Baud).",
                 "<strong>Zählerliste</strong> für die Stichtagsablesung: Name, Ort, Adresse und Baudrate der eigenen Zähler; <strong>Alle auslesen</strong> sammelt Zählerstand, Stichtagswert, Stichtag und Status aller Zähler in einer Tabelle, als CSV für Excel.",
                 "<strong>Zyklisch auslesen</strong> alle 1 Minute bis 24 Stunden, zur vollen Minute, Viertelstunde oder Stunde: jede Ablesung kommt in eine Verlaufsdatei für Excel – z. B. um Verbrauch oder Vorlauftemperatur über Tage zu beobachten. Ist die Datei in Excel geöffnet, warten die Zeilen; fällt der Anschluss aus, stehen Zeit und Grund im Verlauf.",
                 "<strong>Ändern</strong>: Primäradresse, Kennnummer, Hersteller, Version, Medium und Baudrate; vor jeder Änderung prüft es, welcher Zähler unter der Adresse antwortet. SND_NKE, Application Reset, Auswahl aufheben.",
-                "<strong>Datensätze schreiben</strong>, z. B. Zählerstände von Impulsadaptern, mit Vorschau der Telegrammbytes; eigene Telegramme senden.",
+                "<strong>Datensätze schreiben</strong>, z. B. Zählerstände von Impulsadaptern, mit Vorschau der Telegrammbytes; eigene Telegramme senden – kann eines einen Zähler ändern, kommt vorher dieselbe Prüfung.",
                 "<strong>Netzwerk-Gateways</strong>: M-Bus-Pegelwandler mit Netzwerkanschluss stehen in der Anschlussliste wie ein COM-Anschluss – transparent (TCP) oder RFC 2217 (dann stellt MBusConfBox Baudrate und Parität selbst ein), mit Verbindungstest.",
                 "<strong>Relay-Impulsadapter</strong>: PadPuls M1, M2 und M4 lesen und einstellen – Impulswert als Bruch, Zählerstand, Einheit, Tarif, Pulsabtastung, Uhrzeit und Stichtag; Einfrieren, kurzes/langes Telegramm, Monatswerte löschen, Schreibschutz.",
                 "<strong>Funkzähler (wM-Bus)</strong> über einen Stick IMST iM871A, Amber AMB8465 oder CUL im Modus C1, T1 oder S1: Zählerstand, Empfangsstärke und alle Datensätze; AES-128-Entschlüsselung (OMS-Modus 5 und 7, ELL) mit einem Schlüssel je Zähler, Kompakttelegramme, eingefügtes Telegramm auswerten, Liste als CSV.",
