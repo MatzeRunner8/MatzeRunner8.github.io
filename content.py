@@ -185,7 +185,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ RamDiskBox
     {
-        "slug": "ramdiskbox", "name": "RamDiskBox", "repo": "RamDiskBox", "version": "1.7.4",
+        "slug": "ramdiskbox", "name": "RamDiskBox", "repo": "RamDiskBox", "version": "1.7.5",
         "accent": "#30a46c", "icon": "RAMDiskBox/src/gui/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows 10/11 x64", "Installer or portable", "German / English"],
                    "de": ["Windows 10/11 x64", "Installer oder portabel", "Deutsch / Englisch"]},
