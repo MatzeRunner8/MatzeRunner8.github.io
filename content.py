@@ -498,7 +498,7 @@ TOOLS = [
     },
     # ------------------------------------------------------------------ Total Kopierer (ohne Bildschirmfotos!)
     {
-        "slug": "totalkopierer", "name": "Total Kopierer", "repo": "TotalKopierer", "version": "2.10",
+        "slug": "totalkopierer", "name": "Total Kopierer", "repo": "TotalKopierer", "version": "2.11",
         "accent": "#d97706", "icon": "TotalKopierer/src/app.ico", "category": "UtilitiesApplication",
         "badges": {"en": ["Windows x64", "Installer or portable", "12 languages"],
                    "de": ["Windows x64", "Installer oder portabel", "12 Sprachen"]},
@@ -513,16 +513,17 @@ TOOLS = [
                      "If you know Total Commander, you will feel at home right away. One EXE written in C++/Win32, no dependencies.",
             "features": [
                 "<strong>Classic operation</strong>: function keys, selection with the right mouse button or Insert/Space/Num +-*/, tabs, hotlist, history and command line.",
-                "<strong>Archives as folders</strong>: read ZIP, 7z, RAR, TAR, TGZ, CAB, ISO and more; ZIP can also be written.",
+                "<strong>Archives as folders</strong>: read ZIP, 7z, RAR, TAR, TGZ, CAB, ISO and more; ZIP can also be written. Files opened for editing can be written back.",
                 "<strong>FTP</strong> with saved connections (passwords protected by Windows DPAPI).",
                 "<strong>Plugins</strong> in the established 64-bit format: packer (WCX), lister (WLX) and file system (WFX).",
-                "Directory tree, quick view, thumbnails, synchronize folders, compare directories, multi-rename.",
+                "<strong>Careful with your data</strong>: archives are changed in a checked copy, transfers replace a file only when complete, and moving deletes only what has arrived.",
+                "Directory tree, quick view, thumbnails, synchronize folders, compare directories, multi-rename (also inside archives and on FTP).",
                 "Checksums (CRC32, MD5, SHA1, SHA256, SHA512), split and combine files, Base64/MIME.",
                 "Built-in lister for text, hex and images; adjustable fonts, colours (light and dark) and data formats.",
                 "<strong>12 languages</strong>: German, English, French, Spanish, Italian, Portuguese (Brazil), Dutch, Polish, Russian, Turkish, Chinese and Japanese.",
             ],
             "install": [
-                "<strong><code>TotalKopierer-2.10-Setup.exe</code></strong> – installs for you or for all users, with Start menu entry and uninstaller. "
+                "<strong><code>TotalKopierer-2.11-Setup.exe</code></strong> – installs for you or for all users, with Start menu entry and uninstaller. "
                 "Unattended: <code>/S</code>, for all users <code>/S /allusers</code>.",
                 "<strong><code>TotalKopierer.exe</code></strong> – portable: put it in any folder and start it. With a <code>TotalKopierer.ini</code> next to it, settings stay there too.",
             ],
@@ -542,16 +543,17 @@ TOOLS = [
                      "Wer Total Commander kennt, fühlt sich sofort zu Hause. Eine EXE in C++/Win32, keine Abhängigkeiten.",
             "features": [
                 "<strong>Klassische Bedienung</strong>: Funktionstasten, Markieren mit der rechten Maustaste oder Einfg/Leertaste/Num +-*/, Tabs, Hotlist, Verlauf und Kommandozeile.",
-                "<strong>Archive als Ordner</strong>: ZIP, 7z, RAR, TAR, TGZ, CAB, ISO u. a. lesen; ZIP auch schreiben.",
+                "<strong>Archive als Ordner</strong>: ZIP, 7z, RAR, TAR, TGZ, CAB, ISO u. a. lesen; ZIP auch schreiben. Zum Bearbeiten geöffnete Dateien lassen sich zurückschreiben.",
                 "<strong>FTP</strong> mit gespeicherten Verbindungen (Passwörter per Windows-DPAPI geschützt).",
                 "<strong>Plugins</strong> im bewährten 64-Bit-Format: Packer (WCX), Lister (WLX) und Dateisystem (WFX).",
-                "Verzeichnisbaum, Schnellansicht, Miniaturansicht, Verzeichnisse synchronisieren und vergleichen, Mehrfach-Umbenennen.",
+                "<strong>Vorsichtig mit deinen Daten</strong>: Archive werden in einer geprüften Kopie geändert, Übertragungen ersetzen eine Datei erst, wenn sie vollständig sind, und Verschieben löscht nur, was angekommen ist.",
+                "Verzeichnisbaum, Schnellansicht, Miniaturansicht, Verzeichnisse synchronisieren und vergleichen, Mehrfach-Umbenennen (auch in Archiven und auf FTP).",
                 "Prüfsummen (CRC32, MD5, SHA1, SHA256, SHA512), Dateien aufspalten und zusammenfügen, Base64/MIME.",
                 "Eingebauter Lister für Text, Hex und Bilder; einstellbare Schriften, Farben (hell und dunkel) und Datenformate.",
                 "<strong>12 Sprachen</strong>: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch (Brasilien), Niederländisch, Polnisch, Russisch, Türkisch, Chinesisch und Japanisch.",
             ],
             "install": [
-                "<strong><code>TotalKopierer-2.10-Setup.exe</code></strong> – installiert für dich oder für alle Benutzer, mit Startmenü-Eintrag und Deinstallation. "
+                "<strong><code>TotalKopierer-2.11-Setup.exe</code></strong> – installiert für dich oder für alle Benutzer, mit Startmenü-Eintrag und Deinstallation. "
                 "Ohne Fenster: <code>/S</code>, für alle Benutzer <code>/S /allusers</code>.",
                 "<strong><code>TotalKopierer.exe</code></strong> – portabel: in einen beliebigen Ordner legen und starten. Mit einer <code>TotalKopierer.ini</code> daneben bleiben auch die Einstellungen dort.",
             ],
