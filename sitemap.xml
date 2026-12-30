@@ -71,6 +71,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matzerunner8.github.io/timebackupbox/"/>
   </url>
   <url>
+    <loc>https://matzerunner8.github.io/screenshotbox/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/screenshotbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/screenshotbox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matzerunner8.github.io/screenshotbox/"/>
+  </url>
+  <url>
+    <loc>https://matzerunner8.github.io/de/screenshotbox/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/screenshotbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/screenshotbox/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matzerunner8.github.io/screenshotbox/"/>
+  </url>
+  <url>
     <loc>https://matzerunner8.github.io/gpufanbox/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/gpufanbox/"/>

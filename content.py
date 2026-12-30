@@ -11,9 +11,9 @@ SITE = {
         "lang_name": "English",
         "site_title": "justbox – free, open-source Windows tools",
         "site_meta": "Free, open-source Windows tools without telemetry: application firewall, RAM disk, disk benchmark, backup with "
-                     "time travel, NVIDIA fan control, two-pane file manager and M-Bus reader.",
+                     "time travel, screenshots, NVIDIA fan control, two-pane file manager and M-Bus reader.",
         "hero_h1": "Small programs for Windows. Free, open source, no telemetry.",
-        "hero_p": "A firewall, a RAM disk, backups, a file manager and more, all in English and German. "
+        "hero_p": "A firewall, a RAM disk, backups, screenshots, a file manager and more, all in English and German. "
                   "Most of them need no installation: download, start, done.",
         "tools_h2": "All tools",
         "shared_h2": "What all of them have in common",
@@ -55,9 +55,9 @@ SITE = {
         "lang_name": "Deutsch",
         "site_title": "justbox – kostenlose, quelloffene Windows-Tools",
         "site_meta": "Kostenlose, quelloffene Windows-Tools ohne Telemetrie: Anwendungs-Firewall, RAM-Disk, Laufwerks-Benchmark, Backup "
-                     "mit Zeitreise, NVIDIA-Lüftersteuerung, Zweifenster-Dateimanager und M-Bus-Ausleser.",
+                     "mit Zeitreise, Bildschirmfotos, NVIDIA-Lüftersteuerung, Zweifenster-Dateimanager und M-Bus-Ausleser.",
         "hero_h1": "Kleine Programme für Windows. Kostenlos, quelloffen, ohne Telemetrie.",
-        "hero_p": "Eine Firewall, eine RAM-Disk, Backups, ein Dateimanager und mehr, alle auf Deutsch und Englisch. "
+        "hero_p": "Eine Firewall, eine RAM-Disk, Backups, Bildschirmfotos, ein Dateimanager und mehr, alle auf Deutsch und Englisch. "
                   "Die meisten brauchen keine Installation: herunterladen, starten, fertig.",
         "tools_h2": "Alle Tools",
         "shared_h2": "Was für alle gilt",
@@ -427,6 +427,86 @@ TOOLS = [
                 "Auf exFAT- und FAT32-Laufwerken ist jedes Backup eine volle Kopie, weil diese Dateisysteme keine Hardlinks kennen.",
             ],
             "disclaimer": "Time Machine ist eine Marke von Apple Inc. TimeBackupBox ist ein unabhängiges Projekt und enthält keinen Apple-Code.",
+        },
+    },
+    # ------------------------------------------------------------------ ScreenshotBox
+    {
+        "slug": "screenshotbox", "name": "ScreenshotBox", "repo": "ScreenshotBox", "version": "1.1.0 (Build 9)", "tag": "v1.1.0",
+        "icon": "ScreenshotBoxWin/src/ScreenshotBox/app.ico", "category": "MultimediaApplication",
+        "system": WIN, "langs": DE_EN,
+        "files": [
+            {"file": "ScreenshotBox.exe", "size": 37699779,
+             "en": "Portable: one file for pictures and video.",
+             "de": "Portabel: eine Datei für Bilder und Video."},
+            {"file": "ScreenshotBox-NET.exe", "size": 563859,
+             "en": "The same, but small. Needs the .NET Desktop Runtime 10.",
+             "de": "Dasselbe in klein. Braucht die .NET Desktop Runtime 10."},
+            {"file": "ScreenShotBoxPIC.exe", "size": 37713411,
+             "en": "Pictures only, without screen recording.",
+             "de": "Nur Bilder, ohne Bildschirmvideo."},
+            {"file": "ScreenShotBoxPIC-NET.exe", "size": 576165,
+             "en": "Pictures only and small. Needs the .NET Desktop Runtime 10.",
+             "de": "Nur Bilder und klein. Braucht die .NET Desktop Runtime 10."},
+        ],
+        "images": [
+            {"en": "ScreenshotBoxWin/docs/screenshots/en/capture.png", "de": "ScreenshotBoxWin/docs/screenshots/de/capture.png",
+             "alt": {"en": "A dashed frame is being dragged across the screen, its size 900 × 440 next to it, the floating toolbar below",
+                     "de": "Ein gestrichelter Rahmen wird über den Bildschirm gezogen, daneben seine Größe 900 × 440, darunter die schwebende Leiste"},
+             "cap": {"en": "Drag a frame and let go: the picture is taken.", "de": "Rahmen ziehen und loslassen: Das Bild ist aufgenommen."}},
+            {"en": "ScreenshotBoxWin/docs/screenshots/en/shortcuts.png", "de": "ScreenshotBoxWin/docs/screenshots/de/shortcuts.png",
+             "alt": {"en": "Keyboard Shortcuts window with five actions, each with its shortcut and a button to remove it",
+                     "de": "Fenster „Tastenkürzel“ mit fünf Funktionen, jeweils mit Kürzel und einem Knopf zum Entfernen"},
+             "cap": {"en": "Every shortcut can be changed or removed.", "de": "Jedes Kürzel lässt sich ändern oder entfernen."}},
+        ],
+        "en": {
+            "title": "ScreenshotBox – free screenshot tool for Windows, like on the Mac",
+            "short": "Screenshots and screen video, like on the Mac",
+            "tagline": "Drag a frame, let go, picture taken.",
+            "meta": "Free, open-source screenshot tool for Windows 10/11 modelled on the macOS toolbar: screen, window or a dragged frame, changeable "
+                    "shortcuts, markup, screen recording. Portable.",
+            "intro": "ScreenshotBox brings the Mac’s screenshot toolbar to Windows. Press a shortcut and take the whole screen, one window or the frame you drag with the mouse. "
+                     "The picture then waits in the corner as a small thumbnail, ready to be marked up or dragged into another program.",
+            "points": ["Whole screen, window or a dragged frame", "Shortcuts you can change", "Mark up pictures right away"],
+            "features": [
+                ("Three ways to take a picture", "The whole screen, a single window with rounded corners and shadow, or a frame you drag. The size is shown while you drag."),
+                ("Your own shortcuts", "Ctrl+Shift+3 takes the screen, 4 a frame, 5 opens the toolbar. Each one can be changed, and those already taken by another program are shown in red."),
+                ("Thumbnail in the corner", "Click it to mark up the picture, drag it into an e-mail or a folder, or swipe it away."),
+                ("Mark up", "Pen, highlighter, shapes and text, plus crop and rotate."),
+                ("Saves where you want", "Desktop, documents, any folder, the clipboard, Paint or Photos. With a timer of 5 or 10 seconds if you like."),
+                ("Screen recording", "A screen or a part of it as MP4, with microphone, mouse pointer and visible clicks if you want them."),
+            ],
+            "req": ["Windows 10 or 11, x64", "FFmpeg for screen recordings. ScreenshotBox uses an installed copy or offers to download one (about 90 MB)"],
+            "notes": [
+                "The FFmpeg download is the only time the program goes online, and only after you agree. The version for pictures only never does.",
+                "Recordings can include a microphone, but not the sound of the PC.",
+                "Print Screen on its own opens the Snipping Tool on Windows 11. You can turn that off in the Windows settings or use Ctrl+Print Screen.",
+            ],
+            "disclaimer": "macOS and Mac are trademarks of Apple Inc. ScreenshotBox is an independent project and contains no Apple code.",
+        },
+        "de": {
+            "title": "ScreenshotBox – kostenlose Bildschirmfotos für Windows wie am Mac",
+            "short": "Bildschirmfotos und -videos wie am Mac",
+            "tagline": "Rahmen ziehen, loslassen, Bild fertig.",
+            "meta": "Kostenloses, quelloffenes Screenshot-Programm für Windows 10/11 nach dem Vorbild von macOS: Bildschirm, Fenster oder gezogener Rahmen, "
+                    "änderbare Tastenkürzel, Markieren, Bildschirmvideo. Portabel.",
+            "intro": "ScreenshotBox bringt die Bildschirmfoto-Leiste des Mac auf Windows. Ein Tastenkürzel, und du nimmst den ganzen Bildschirm auf, ein Fenster oder den Rahmen, den du mit der Maus ziehst. "
+                     "Danach wartet das Bild als kleine Miniatur in der Ecke, bereit zum Markieren oder zum Ziehen in ein anderes Programm.",
+            "points": ["Ganzer Bildschirm, Fenster oder gezogener Rahmen", "Tastenkürzel, die du ändern kannst", "Bilder gleich markieren"],
+            "features": [
+                ("Drei Arten von Bildern", "Der ganze Bildschirm, ein einzelnes Fenster mit runden Ecken und Schatten oder ein Rahmen, den du ziehst. Die Größe steht beim Ziehen daneben."),
+                ("Eigene Tastenkürzel", "Strg+Umschalt+3 nimmt den Bildschirm auf, 4 einen Rahmen, 5 öffnet die Leiste. Jedes lässt sich ändern, und was schon ein anderes Programm belegt, erscheint rot."),
+                ("Miniatur in der Ecke", "Anklicken zum Markieren, in eine E-Mail oder einen Ordner ziehen oder wegwischen."),
+                ("Markieren", "Stift, Marker, Formen und Text, dazu Zuschneiden und Drehen."),
+                ("Sichert, wohin du willst", "Schreibtisch, Dokumente, ein beliebiger Ordner, Zwischenablage, Paint oder Fotos. Auf Wunsch mit 5 oder 10 Sekunden Timer."),
+                ("Bildschirmvideo", "Ein Bildschirm oder ein Teil davon als MP4, auf Wunsch mit Mikrofon, Mauszeiger und sichtbaren Klicks."),
+            ],
+            "req": ["Windows 10 oder 11, x64", "FFmpeg für Bildschirmvideos. ScreenshotBox nimmt ein vorhandenes oder bietet an, es zu laden (etwa 90 MB)"],
+            "notes": [
+                "Nur für den Download von FFmpeg geht das Programm ins Internet, und erst nach deiner Zustimmung. Die Fassung nur für Bilder geht nie ins Internet.",
+                "Videos können ein Mikrofon aufnehmen, aber nicht den Ton des PCs.",
+                "Die Druck-Taste allein öffnet unter Windows 11 das Snipping Tool. Das lässt sich in den Windows-Einstellungen abschalten, oder du nimmst Strg+Druck.",
+            ],
+            "disclaimer": "macOS und Mac sind Marken der Apple Inc. ScreenshotBox ist ein unabhängiges Projekt und enthält keinen Apple-Code.",
         },
     },
     # ------------------------------------------------------------------ GPUfanBox
