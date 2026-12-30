@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RamDiskBox – kostenlose RAM-Disk für Windows 10/11</title>
-<meta name="description" content="Kostenlose, quelloffene RAM-Disk für Windows 10/11: belegt nur so viel Speicher wie nötig, LZ4/zstd-Komprimierung, sichert den Inhalt in eine Abbilddatei, verlagert TEMP und Browser-Caches.">
+<meta name="description" content="Kostenlose, quelloffene RAM-Disk für Windows 10/11: belegt nur so viel Speicher wie nötig, LZ4/zstd-Komprimierung, sichert den Inhalt in eine Image-Datei, verlagert TEMP und Browser-Caches.">
 <link rel="canonical" href="https://matzerunner8.github.io/de/ramdiskbox/">
 <link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/ramdiskbox/">
 <link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/ramdiskbox/">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="justbox">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="RamDiskBox – kostenlose RAM-Disk für Windows 10/11">
-<meta property="og:description" content="Kostenlose, quelloffene RAM-Disk für Windows 10/11: belegt nur so viel Speicher wie nötig, LZ4/zstd-Komprimierung, sichert den Inhalt in eine Abbilddatei, verlagert TEMP und Browser-Caches.">
+<meta property="og:description" content="Kostenlose, quelloffene RAM-Disk für Windows 10/11: belegt nur so viel Speicher wie nötig, LZ4/zstd-Komprimierung, sichert den Inhalt in eine Image-Datei, verlagert TEMP und Browser-Caches.">
 <meta property="og:url" content="https://matzerunner8.github.io/de/ramdiskbox/">
 <meta property="og:image" content="https://matzerunner8.github.io/og/ramdiskbox-de.png">
 <meta property="og:image:width" content="1280">
@@ -24,7 +24,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css?v=7f15a702">
 <meta name="google-site-verification" content="sbmxDUuM2YSMY9GSMemOwO8BOWI8_eb0ViVI65ENNms">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RamDiskBox", "description": "Kostenlose, quelloffene RAM-Disk für Windows 10/11: belegt nur so viel Speicher wie nötig, LZ4/zstd-Komprimierung, sichert den Inhalt in eine Abbilddatei, verlagert TEMP und Browser-Caches.", "url": "https://matzerunner8.github.io/de/ramdiskbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.7.5", "fileSize": "2.3 MB", "downloadUrl": "https://github.com/MatzeRunner8/RamDiskBox/releases/download/v1.7.5/RamDiskBox-1.7.5-Setup.exe", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/ramdiskbox-de.png", "inLanguage": "de", "codeRepository": "https://github.com/MatzeRunner8/RamDiskBox", "screenshot": "https://matzerunner8.github.io/img/ramdiskbox/main-dark-de.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RamDiskBox", "description": "Kostenlose, quelloffene RAM-Disk für Windows 10/11: belegt nur so viel Speicher wie nötig, LZ4/zstd-Komprimierung, sichert den Inhalt in eine Image-Datei, verlagert TEMP und Browser-Caches.", "url": "https://matzerunner8.github.io/de/ramdiskbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.7.5", "fileSize": "2.3 MB", "downloadUrl": "https://github.com/MatzeRunner8/RamDiskBox/releases/download/v1.7.5/RamDiskBox-1.7.5-Setup.exe", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/ramdiskbox-de.png", "inLanguage": "de", "codeRepository": "https://github.com/MatzeRunner8/RamDiskBox", "screenshot": "https://matzerunner8.github.io/img/ramdiskbox/main-dark-de.webp"}</script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -44,7 +44,7 @@
   <div>
     <h1><img src="/img/ramdiskbox/icon.png" alt="" width="64" height="64">RamDiskBox</h1>
     <p class="tagline">Macht aus freiem Arbeitsspeicher ein sehr schnelles Laufwerk.</p>
-    <p class="intro">RamDiskBox macht aus einem Teil des Arbeitsspeichers ein Laufwerk. Es eignet sich für alles, was oft geschrieben wird und nicht wichtig ist: TEMP-Ordner, Browser-Caches, Build-Ausgaben. Soll der Inhalt bleiben, holt ihn eine Abbilddatei beim nächsten Start zurück.</p>
+    <p class="intro">RamDiskBox macht aus einem Teil des Arbeitsspeichers ein Laufwerk. Es eignet sich für alles, was oft geschrieben wird und nicht wichtig ist: TEMP-Ordner, Browser-Caches, Build-Ausgaben. Soll der Inhalt bleiben, holt ihn eine Image-Datei beim nächsten Start zurück.</p>
   </div>
   <aside class="label">
     <a class="label-btn" href="https://github.com/MatzeRunner8/RamDiskBox/releases/download/v1.7.5/RamDiskBox-1.7.5-Setup.exe">Herunterladen<small>RamDiskBox-1.7.5-Setup.exe, 2,3 MB</small></a>
@@ -55,11 +55,11 @@
 <section class="wrap shot"><figure><a class="stage" href="/img/ramdiskbox/main-dark-de.webp" title="Bild in voller Größe öffnen"><img src="/img/ramdiskbox/main-dark-de.webp" alt="RamDiskBox-Hauptfenster: drei RAM-Laufwerke, zwei davon komprimiert, und ein Balken mit dem freien Speicher" width="1600" height="783"></a><figcaption>Zwei komprimierte Laufwerke: 180 MB an Dateien auf X: belegen nur 13,9 MB im Arbeitsspeicher.</figcaption></figure></section>
 <section class="wrap">
   <h2>Was es kann</h2>
-  <div class="facts two"><div><h3>So viele Laufwerke, wie du willst</h3><p>Buchstabe, Größe und Bezeichnung bestimmst du. Die Größe lässt sich ändern, während das Laufwerk benutzt wird.</p></div><div><h3>Belegt nur, was es braucht</h3><p>Speicher wird erst genommen, wenn Daten ankommen, und beim Löschen sofort zurückgegeben.</p></div><div><h3>Komprimierung im Speicher</h3><p>LZ4, LZ4 HC oder zstd, jederzeit umschaltbar. Text braucht 86 bis 95 % weniger RAM.</p></div><div><h3>Inhalt, der wiederkommt</h3><p>Eine Abbilddatei wird beim Einbinden geladen und beim Trennen, beim Herunterfahren und auf Wunsch alle paar Minuten gespeichert. Mit Prüfsummen, und die alte Datei bleibt, bis die neue vollständig ist.</p></div><div><h3>Caches verlagern</h3><p>Legt die Caches von Chrome, Edge, Firefox, Brave, Opera, Vivaldi und von Programmen wie VS Code, Discord oder Steam auf das RAM-Laufwerk. TEMP und TMP können auch dorthin.</p></div><div><h3>Schon vor der Anmeldung da</h3><p>Mit dem Windows-Dienst gibt es die Laufwerke für alle Benutzer schon vor der Anmeldung, und Netzwerkfreigaben darauf sind nach einem Neustart wieder da.</p></div><div><h3>Verhält sich wie NTFS</h3><p>Berechtigungen, alternative Datenströme, Junctions und symbolische Links funktionieren.</p></div><div><h3>Infobereich und Befehlszeile</h3><p>Warnung bei fast vollem Laufwerk, Statistik, Autostart und das Befehlszeilenwerkzeug <code>rdbctl</code>.</p></div><div><h3>Bleibt offline</h3><p>Keine Update-Prüfung und kein Netzwerkzugriff.</p></div></div>
+  <div class="facts two"><div><h3>So viele Laufwerke, wie du willst</h3><p>Buchstabe, Größe und Bezeichnung bestimmst du. Die Größe lässt sich ändern, während das Laufwerk benutzt wird.</p></div><div><h3>Belegt nur, was es braucht</h3><p>Speicher wird erst genommen, wenn Daten ankommen, und beim Löschen sofort zurückgegeben.</p></div><div><h3>Komprimierung im Speicher</h3><p>LZ4, LZ4 HC oder zstd, jederzeit umschaltbar. Text braucht 86 bis 95 % weniger RAM.</p></div><div><h3>Inhalt, der wiederkommt</h3><p>Eine Image-Datei wird beim Einhängen geladen und beim Aushängen, beim Herunterfahren und auf Wunsch alle paar Minuten gespeichert. Mit Prüfsummen, und die alte Datei bleibt, bis die neue vollständig ist.</p></div><div><h3>Caches verlagern</h3><p>Legt die Caches von Chrome, Edge, Firefox, Brave, Opera, Vivaldi und von Programmen wie VS Code, Discord oder Steam auf das RAM-Laufwerk. TEMP und TMP können auch dorthin.</p></div><div><h3>Schon vor der Anmeldung da</h3><p>Mit dem Windows-Dienst gibt es die Laufwerke für alle Benutzer schon vor der Anmeldung, und Netzwerkfreigaben darauf sind nach einem Neustart wieder da.</p></div><div><h3>Verhält sich wie NTFS</h3><p>Berechtigungen, alternative Datenströme, Junctions und symbolische Links funktionieren.</p></div><div><h3>Infobereich und Befehlszeile</h3><p>Warnung bei fast vollem Laufwerk, Statistik, Autostart und das Befehlszeilenwerkzeug <code>rdbctl</code>.</p></div><div><h3>Bleibt offline</h3><p>Keine Update-Prüfung und kein Netzwerkzugriff.</p></div></div>
 </section>
 <section class="wrap">
   <h2>Noch ein Bild</h2>
-  <div class="gallery n1"><figure><a class="stage" href="/img/ramdiskbox/drive-dark-de.webp" title="Bild in voller Größe öffnen"><img src="/img/ramdiskbox/drive-dark-de.webp" alt="Laufwerkseinstellungen: Größe, Bezeichnung, Abbilddatei, Optionen und Komprimierung" width="904" height="1329" loading="lazy"></a><figcaption>Jedes Laufwerk hat eigene Größe, Abbilddatei und Komprimierung.</figcaption></figure></div>
+  <div class="gallery n1"><figure><a class="stage" href="/img/ramdiskbox/drive-dark-de.webp" title="Bild in voller Größe öffnen"><img src="/img/ramdiskbox/drive-dark-de.webp" alt="Laufwerkseinstellungen: Größe, Bezeichnung, Image-Datei, Optionen und Komprimierung" width="904" height="1329" loading="lazy"></a><figcaption>Jedes Laufwerk hat eigene Größe, Image-Datei und Komprimierung.</figcaption></figure></div>
 </section>
 <section class="wrap" id="files">
   <h2>Dateien</h2>
@@ -71,7 +71,7 @@
 </section>
 <section class="wrap twocol">
   <div><h2>Was du brauchst</h2><ul><li>Windows 10 oder 11, x64</li><li><a href="https://winfsp.dev">WinFsp</a> 2.x, ein kostenloser, quelloffener Treiber</li></ul></div>
-  <div><h2>Gut zu wissen</h2><ul><li>Ohne Abbilddatei ist der Inhalt nach dem Trennen, Abmelden oder Herunterfahren weg. So ist das bei einer RAM-Disk.</li><li>Eine 256-MB-Datei wird mit etwa 1,2 GB/s geschrieben und mit 2,5 bis 3 GB/s gelesen, gleichauf mit der Referenz-RAM-Disk von WinFsp.</li></ul></div>
+  <div><h2>Gut zu wissen</h2><ul><li>Ohne Image-Datei ist der Inhalt nach dem Aushängen, Abmelden oder Herunterfahren weg. So ist das bei einer RAM-Disk.</li><li>Eine 256-MB-Datei wird mit etwa 1,2 GB/s geschrieben und mit 2,5 bis 3 GB/s gelesen, gleichauf mit der Referenz-RAM-Disk von WinFsp.</li></ul></div>
 </section>
 <section class="wrap">
   <h2>Weitere Tools</h2>

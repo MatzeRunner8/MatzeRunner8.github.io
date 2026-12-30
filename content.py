@@ -215,15 +215,15 @@ TOOLS = [
              "de": "Portabel: entpacken und starten, alles bleibt im Ordner."},
         ],
         "images": [
-            {"en": "RAMDiskBox/docs/screenshots/main-dark-en.png", "de": "RAMDiskBox/docs/screenshots/main-dark-de.png",
+            {"en": "MatzeRunner8.github.io/shots/ramdiskbox/main-dark-en.png", "de": "MatzeRunner8.github.io/shots/ramdiskbox/main-dark-de.png",
              "alt": {"en": "RamDiskBox main window: three RAM drives, two of them compressed, and a bar with the free memory",
                      "de": "RamDiskBox-Hauptfenster: drei RAM-Laufwerke, zwei davon komprimiert, und ein Balken mit dem freien Speicher"},
              "cap": {"en": "Two compressed drives: 180 MB of files on X: take up only 13.9 MB of memory.",
                      "de": "Zwei komprimierte Laufwerke: 180 MB an Dateien auf X: belegen nur 13,9 MB im Arbeitsspeicher."}},
-            {"en": "RAMDiskBox/docs/screenshots/drive-dark-en.png", "de": "RAMDiskBox/docs/screenshots/drive-dark-de.png",
+            {"en": "MatzeRunner8.github.io/shots/ramdiskbox/drive-dark-en.png", "de": "MatzeRunner8.github.io/shots/ramdiskbox/drive-dark-de.png",
              "alt": {"en": "Drive settings: size, label, image file, options and compression",
-                     "de": "Laufwerkseinstellungen: Größe, Bezeichnung, Abbilddatei, Optionen und Komprimierung"},
-             "cap": {"en": "Each drive has its own size, image file and compression.", "de": "Jedes Laufwerk hat eigene Größe, Abbilddatei und Komprimierung."}},
+                     "de": "Laufwerkseinstellungen: Größe, Bezeichnung, Image-Datei, Optionen und Komprimierung"},
+             "cap": {"en": "Each drive has its own size, image file and compression.", "de": "Jedes Laufwerk hat eigene Größe, Image-Datei und Komprimierung."}},
         ],
         "en": {
             "title": "RamDiskBox – free RAM disk for Windows 10/11",
@@ -257,15 +257,15 @@ TOOLS = [
             "short": "RAM-Disk mit Komprimierung",
             "tagline": "Macht aus freiem Arbeitsspeicher ein sehr schnelles Laufwerk.",
             "meta": "Kostenlose, quelloffene RAM-Disk für Windows 10/11: belegt nur so viel Speicher wie nötig, LZ4/zstd-Komprimierung, sichert den Inhalt "
-                    "in eine Abbilddatei, verlagert TEMP und Browser-Caches.",
+                    "in eine Image-Datei, verlagert TEMP und Browser-Caches.",
             "intro": "RamDiskBox macht aus einem Teil des Arbeitsspeichers ein Laufwerk. Es eignet sich für alles, was oft geschrieben wird und nicht wichtig ist: "
-                     "TEMP-Ordner, Browser-Caches, Build-Ausgaben. Soll der Inhalt bleiben, holt ihn eine Abbilddatei beim nächsten Start zurück.",
+                     "TEMP-Ordner, Browser-Caches, Build-Ausgaben. Soll der Inhalt bleiben, holt ihn eine Image-Datei beim nächsten Start zurück.",
             "points": ["Belegt nur so viel RAM, wie du speicherst", "Komprimiert im Speicher mit LZ4 oder zstd", "Verlagert Browser-Caches und TEMP"],
             "features": [
                 ("So viele Laufwerke, wie du willst", "Buchstabe, Größe und Bezeichnung bestimmst du. Die Größe lässt sich ändern, während das Laufwerk benutzt wird."),
                 ("Belegt nur, was es braucht", "Speicher wird erst genommen, wenn Daten ankommen, und beim Löschen sofort zurückgegeben."),
                 ("Komprimierung im Speicher", "LZ4, LZ4 HC oder zstd, jederzeit umschaltbar. Text braucht 86 bis 95 % weniger RAM."),
-                ("Inhalt, der wiederkommt", "Eine Abbilddatei wird beim Einbinden geladen und beim Trennen, beim Herunterfahren und auf Wunsch alle paar Minuten gespeichert. Mit Prüfsummen, und die alte Datei bleibt, bis die neue vollständig ist."),
+                ("Inhalt, der wiederkommt", "Eine Image-Datei wird beim Einhängen geladen und beim Aushängen, beim Herunterfahren und auf Wunsch alle paar Minuten gespeichert. Mit Prüfsummen, und die alte Datei bleibt, bis die neue vollständig ist."),
                 ("Caches verlagern", "Legt die Caches von Chrome, Edge, Firefox, Brave, Opera, Vivaldi und von Programmen wie VS Code, Discord oder Steam auf das RAM-Laufwerk. TEMP und TMP können auch dorthin."),
                 ("Schon vor der Anmeldung da", "Mit dem Windows-Dienst gibt es die Laufwerke für alle Benutzer schon vor der Anmeldung, und Netzwerkfreigaben darauf sind nach einem Neustart wieder da."),
                 ("Verhält sich wie NTFS", "Berechtigungen, alternative Datenströme, Junctions und symbolische Links funktionieren."),
@@ -274,7 +274,7 @@ TOOLS = [
             ],
             "req": ["Windows 10 oder 11, x64", "<a href=\"https://winfsp.dev\">WinFsp</a> 2.x, ein kostenloser, quelloffener Treiber"],
             "notes": [
-                "Ohne Abbilddatei ist der Inhalt nach dem Trennen, Abmelden oder Herunterfahren weg. So ist das bei einer RAM-Disk.",
+                "Ohne Image-Datei ist der Inhalt nach dem Aushängen, Abmelden oder Herunterfahren weg. So ist das bei einer RAM-Disk.",
                 "Eine 256-MB-Datei wird mit etwa 1,2 GB/s geschrieben und mit 2,5 bis 3 GB/s gelesen, gleichauf mit der Referenz-RAM-Disk von WinFsp.",
             ],
             "disclaimer": "",

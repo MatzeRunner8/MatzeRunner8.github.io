@@ -2,7 +2,8 @@
   Dunkle Bildschirmfotos für die Webseite, in Deutsch und Englisch, nach ..\..\shots\<tool>\.
   Aufruf:  tools\shots\shots.ps1 [-Only diskbenchbox,gpufanbox,timebackupbox]
   Nur Beispieldaten: keine eigenen Ordner, Namen oder Pfade des Rechners.
-  RamDiskBox hat ein eigenes Skript: ..\..\..\RAMDiskBox\tools\screenshots.ps1 -Out <Ordner>
+  RamDiskBox hat ein eigenes Skript: ..\..\..\RAMDiskBox\tools\screenshots.ps1 -Out <Ordner>. Es bindet kurz die
+  RAM-Laufwerke X:, Y: und Z: ein; danach die vier dunklen Bilder nach shots\ramdiskbox kopieren.
 #>
 param([string[]]$Only = @('diskbenchbox', 'gpufanbox', 'timebackupbox'), [string]$Temp = $env:TEMP)
 $ErrorActionPreference = 'Stop'
