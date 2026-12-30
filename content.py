@@ -138,7 +138,7 @@ TOOLS = [
             {"en": "SnitchBoxWin/docs/screenshots/en/trace-route.png", "de": "SnitchBoxWin/docs/screenshots/de/trace-route.png",
              "alt": {"en": "All destinations of a program with country, hops and data volume, routes on the world map",
                      "de": "Alle Ziele eines Programms mit Land, Stationen und Datenmenge, Routen auf der Weltkarte"},
-             "cap": {"en": "“Where does this program send to?” answered for Chrome.", "de": "„Wohin sendet dieses Programm?“, beantwortet für Chrome."}},
+             "cap": {"en": "“Where does this program send to?” answered for Microsoft Edge.", "de": "„Wohin sendet dieses Programm?“, beantwortet für Microsoft Edge."}},
         ],
         "en": {
             "title": "SnitchBox – free application firewall for Windows",
