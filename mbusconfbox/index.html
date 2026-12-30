@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MBusConfBox – read and configure M-Bus meters on Windows</title>
-<meta name="description" content="Free, open-source M-Bus tool for Windows 7 to 11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, scan the bus, read a whole meter list on the due date or cyclically into a history file for Excel, change primary address, ID and baud rate, find out why a meter is not found; M-Bus gateways over TCP/IP (RFC 2217), Relay PadPuls pulse adapters and wireless M-Bus meters with AES keys. Portable, German/English.">
+<meta name="description" content="Free, open-source M-Bus software for Windows 7 to 11 (EN 13757): read meters in plain text, scan the bus, change address and baud rate, meter lists for Excel, wireless M-Bus. Portable.">
 <link rel="canonical" href="https://matzerunner8.github.io/mbusconfbox/">
 <link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/mbusconfbox/">
 <link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/mbusconfbox/">
@@ -13,19 +13,20 @@
 <meta property="og:site_name" content="justbox">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="MBusConfBox – read and configure M-Bus meters on Windows">
-<meta property="og:description" content="Free, open-source M-Bus tool for Windows 7 to 11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, scan the bus, read a whole meter list on the due date or cyclically into a history file for Excel, change primary address, ID and baud rate, find out why a meter is not found; M-Bus gateways over TCP/IP (RFC 2217), Relay PadPuls pulse adapters and wireless M-Bus meters with AES keys. Portable, German/English.">
+<meta property="og:description" content="Free, open-source M-Bus software for Windows 7 to 11 (EN 13757): read meters in plain text, scan the bus, change address and baud rate, meter lists for Excel, wireless M-Bus. Portable.">
 <meta property="og:url" content="https://matzerunner8.github.io/mbusconfbox/">
 <meta property="og:image" content="https://matzerunner8.github.io/og/mbusconfbox-en.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=0fa8361c">
+<link rel="stylesheet" href="/assets/style.css?v=7f15a702">
 <meta name="google-site-verification" content="sbmxDUuM2YSMY9GSMemOwO8BOWI8_eb0ViVI65ENNms">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MBusConfBox", "description": "Free, open-source M-Bus tool for Windows 7 to 11 (EN 13757): read all records of heat, water, gas and electricity meters in plain text, scan the bus, read a whole meter list on the due date or cyclically into a history file for Excel, change primary address, ID and baud rate, find out why a meter is not found; M-Bus gateways over TCP/IP (RFC 2217), Relay PadPuls pulse adapters and wireless M-Bus meters with AES keys. Portable, German/English.", "url": "https://matzerunner8.github.io/mbusconfbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.6.3", "downloadUrl": "https://github.com/MatzeRunner8/MBusConfBox/releases/latest", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/mbusconfbox-en.png", "inLanguage": "en", "codeRepository": "https://github.com/MatzeRunner8/MBusConfBox"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MBusConfBox", "description": "Free, open-source M-Bus software for Windows 7 to 11 (EN 13757): read meters in plain text, scan the bus, change address and baud rate, meter lists for Excel, wireless M-Bus. Portable.", "url": "https://matzerunner8.github.io/mbusconfbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 7, Windows 8.1, Windows 10, Windows 11", "softwareVersion": "1.6.3", "fileSize": "634 KB", "downloadUrl": "https://github.com/MatzeRunner8/MBusConfBox/releases/download/v1.6.3/MBusConfBox-1.6.3-portable.zip", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/mbusconfbox-en.png", "inLanguage": "en", "codeRepository": "https://github.com/MatzeRunner8/MBusConfBox"}</script>
 </head>
-<body style="--accent:#0f766e">
+<body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
@@ -38,50 +39,46 @@
   </div>
 </header>
 <main id="main">
-<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/">justbox</a> <span aria-hidden="true">›</span> MBusConfBox</nav>
-<section class="tool-hero wrap">
-  <div class="tool-title">
-    <img class="icon" src="/img/mbusconfbox/icon.png" alt="" width="72" height="72">
-    <div><h1>MBusConfBox</h1><p class="tagline">Heat, water, gas and electricity meters on the M-Bus – read, scan, configure.</p></div>
-  </div>
-  <p class="intro">MBusConfBox talks to M-Bus meters through a level converter (M-Bus master), a network gateway or an optical probe, and receives wireless M-Bus meters through a USB radio stick. It reads all records in plain text, finds the devices on the bus and changes their settings – one small portable program, no installation.</p>
-  <ul class="badges"><li>Free</li><li>MIT license</li><li>Windows 7–11 x64</li><li>Portable, one file</li><li>German / English</li><li>Latest version 1.6.3 (Build 24)</li></ul>
-  <div class="actions">
-    <a class="btn primary" href="https://github.com/MatzeRunner8/MBusConfBox/releases/latest">⬇ Download</a>
-    <a class="btn" href="https://github.com/MatzeRunner8/MBusConfBox">Source code</a>
-  </div>
-</section>
-<div class="wrap"><div class="keys big" aria-hidden="true"><span class="key"><b>F5</b>Read</span><span class="key"><b>0–250</b>Address</span><span class="key"><b>254</b>One meter</span><span class="key"><b>2400</b>Baud</span><span class="key"><b>SIM</b>Simulator</span><span class="key"><b>CSV</b>Excel</span></div></div>
-<section class="wrap split">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/">justbox</a> <span aria-hidden="true">›</span> <span>MBusConfBox</span></nav>
+<section class="wrap tool-hero">
   <div>
-    <h2>Features</h2>
-    <ul class="features"><li><strong>Read</strong> all records: quantity, value, unit, function, storage, tariff and subunit, plus the raw bytes; multi-telegram replies; variable and fixed data structure (older meters); copy or save as CSV.</li><li><strong>Scan the bus</strong> for primary addresses 0–250 or secondary addresses with wildcards, optionally one manufacturer only; find the baud rate of a meter (300 to 38400 baud).</li><li><strong>Meter list</strong> for due-date readings: name, location, address and baud rate of your meters; <strong>Read all</strong> collects meter reading, due-date value, due date and status of every meter in one table, saved as CSV for Excel.</li><li><strong>Read cyclically</strong> every 1 minute to 24 hours, on the full minute, quarter hour or hour: every reading is appended to a history file for Excel – e.g. to watch consumption or flow temperature over days. Rows wait while the file is open in Excel; if the port fails, the history shows time and reason.</li><li><strong>Change</strong> primary address, ID, manufacturer, version, medium and baud rate; before each change it checks which meter answers at the address. SND_NKE, application reset, deselect.</li><li><strong>Write records</strong>, e.g. counter values of pulse adapters, with a preview of the telegram bytes; send your own telegrams – if one can change a meter, the same check comes first.</li><li><strong>Network gateways</strong>: M-Bus level converters with a network port appear in the port list like a COM port – transparent TCP or RFC 2217 (then MBusConfBox sets baud rate and parity itself), with a connection test.</li><li><strong>Relay pulse adapters</strong>: read and configure PadPuls M1, M2 and M4 – pulse value as a fraction, counter reading, unit, tariff, pulse sampling, device clock and due date; freeze, short/long telegram, erase monthly values, write protection.</li><li><strong>Radio meters (wireless M-Bus)</strong> via an IMST iM871A, Amber AMB8465 or CUL stick in mode C1, T1 or S1: meter reading, signal strength and all records; AES-128 decryption (OMS modes 5 and 7, ELL) with one key per meter, compact telegrams, decode a pasted telegram, save the list as CSV.</li><li><strong>USB level converters</strong>: the port stays open, so Windows power saving does not switch off the bus voltage; one click (with administrator rights) turns off the adapter’s power saving for good.</li><li><strong>Adapters and drivers</strong>: shows COM ports and USB serial adapters (CP210x, FTDI, CH340, PL2303); a missing driver is installed via Windows Update after asking.</li><li><strong>Troubleshooting</strong> when the central unit does not find a meter: an assistant asks like the central unit and narrows the cause down step by step – wrong baud rate, wrong or duplicate address, wrong manufacturer or medium in the secondary address, slow replies. Plus a line test without sending (telegrams of another master, interference, level 0), a connection test with error types and reply times, the baud rates on the bus, a remedy button and a diagnosis report. Results state what was measured; where that is not enough, they name the test that decides.</li><li>Built-in <strong>simulators</strong> – M-Bus with switchable faults, Relay pulse adapters and radio meters – to try everything without hardware; log of all bytes sent and received.</li><li><strong>Portable</strong>: one <code>MBusConfBox.exe</code>, settings, gateways, meter list, history and radio keys in files next to it; no update check, no statistics.</li></ul>
+    <h1><img src="/img/mbusconfbox/icon.png" alt="" width="64" height="64">MBusConfBox</h1>
+    <p class="tagline">Read, find and configure heat, water, gas and electricity meters on the M-Bus.</p>
+    <p class="intro">MBusConfBox reaches your meters through a level converter (M-Bus master), a network gateway or an optical probe, and wireless meters through a USB radio stick. It shows all readings in plain text, finds the devices on the bus and changes their settings.</p>
   </div>
-  <aside class="box">
-    <h2>Requirements</h2>
-    <ul><li>Windows 7 SP1, 8.1, 10 or 11, x64 (dark mode from Windows 10 1809)</li><li>An M-Bus level converter (e.g. USB M-Bus master), an M-Bus gateway in the network or an optical probe</li><li>For radio meters: a wireless M-Bus USB stick (iM871A, AMB8465 or CUL with culfw)</li></ul>
-    <a class="btn primary wide" href="https://github.com/MatzeRunner8/MBusConfBox/releases/latest">⬇ Download</a>
+  <aside class="label">
+    <a class="label-btn" href="https://github.com/MatzeRunner8/MBusConfBox/releases/download/v1.6.3/MBusConfBox-1.6.3-portable.zip">Download<small>MBusConfBox-1.6.3-portable.zip, 634 KB</small></a>
+    <dl><div><dt>Version</dt><dd>1.6.3 (Build 24)</dd></div><div><dt>System</dt><dd>Windows 7 to 11, x64</dd></div><div><dt>Languages</dt><dd>English, German</dd></div><div><dt>License</dt><dd>MIT, open source</dd></div></dl>
+    <p><a href="#files">Files</a> <a href="https://github.com/MatzeRunner8/MBusConfBox">Source code on GitHub</a></p>
   </aside>
 </section>
+<section class="wrap shot"><figure><div class="stage"><div class="keys n5" aria-hidden="true"><span class="key"><b>10</b><span>Start</span></span><span class="key"><b>5B</b><span>Read</span></span><span class="key"><b>01</b><span>Address 1</span></span><span class="key"><b>5C</b><span>Checksum</span></span><span class="key"><b>16</b><span>End</span></span></div></div><figcaption>Five bytes ask the meter at address 1 for its readings. MBusConfBox sends them and translates the reply.</figcaption></figure></section>
 <section class="wrap">
-  <h2>Download and installation</h2>
-  <ul class="plain"><li><strong><code>MBusConfBox.exe</code></strong> – start it, choose the COM port of your level converter, done. The ZIP contains the same file plus readme and license.</li><li>The files are not signed, so Windows SmartScreen warns on first start (“More info” → “Run anyway”).</li></ul>
-  <p><a class="btn primary" href="https://github.com/MatzeRunner8/MBusConfBox/releases/latest">⬇ Download</a></p>
+  <h2>What it does</h2>
+  <div class="facts two"><div><h3>Read</h3><p>Every record with quantity, value, unit, storage and tariff, plus the raw bytes. Also for older meters with fixed data structure. Copy it or save it as CSV.</p></div><div><h3>Scan the bus</h3><p>By primary address 0 to 250 or by secondary address with wildcards. Finds the baud rate of a meter too, from 300 to 38400.</p></div><div><h3>Meter list</h3><p>Put in name, location and address once, then read all meters in one go. Reading, due-date value and status land in one table for Excel.</p></div><div><h3>Read cyclically</h3><p>Every minute up to once a day, appended to a history file. If the connection drops, time and reason are in there.</p></div><div><h3>Change settings</h3><p>Primary address, ID, manufacturer, medium and baud rate. Before each change MBusConfBox checks which meter answers at the address.</p></div><div><h3>Write records and telegrams</h3><p>For example the counter value of a pulse adapter, with a preview of the bytes. The same check protects your own telegrams.</p></div><div><h3>Troubleshooting</h3><p>If the central unit does not find a meter, an assistant narrows it down step by step: baud rate, duplicate address, secondary address, slow replies. It names what it measured, not what it guesses.</p></div><div><h3>Line and connection test</h3><p>Listens for other masters and interference without sending, measures reply times and writes a diagnosis report.</p></div><div><h3>Network gateways</h3><p>Level converters with a network port appear like a COM port, over plain TCP or RFC 2217.</p></div><div><h3>Wireless M-Bus</h3><p>With an IMST iM871A, Amber AMB8465 or CUL stick in mode C1, T1 or S1. Decrypts AES-128 with one key per meter (OMS modes 5 and 7).</p></div><div><h3>Relay pulse adapters</h3><p>Reads and configures PadPuls M1, M2 and M4: pulse value, counter reading, unit, tariff, clock and due date.</p></div><div><h3>USB adapters</h3><p>Keeps the bus voltage on when Windows wants to save power, and installs a missing driver through Windows Update after asking.</p></div></div>
 </section>
-<section class="wrap">
-  <h2>Good to know</h2>
-  <ul class="plain"><li>Not yet tested with real meters – so far only against the built-in simulators; this also applies to gateways, PadPuls and radio sticks. Read first and compare before writing to important meters.</li><li>The AES keys of radio meters are stored in plain text next to the EXE – keep the file safe.</li><li>Network connections go only to the gateways you enter; the driver search goes online (via Windows Update) only when you click it.</li></ul>
+<section class="wrap" id="files">
+  <h2>Files</h2>
+  <table class="files">
+    <thead><tr><th scope="col">File</th><th scope="col">Size</th><th scope="col">What it is</th></tr></thead>
+    <tbody><tr><th scope="row"><a href="https://github.com/MatzeRunner8/MBusConfBox/releases/download/v1.6.3/MBusConfBox-1.6.3-portable.zip">MBusConfBox-1.6.3-portable.zip</a></th><td>634 KB</td><td>Portable: unzip, start <code>MBusConfBox.exe</code>, choose the COM port of your level converter.</td></tr></tbody>
+  </table>
+  <p>The files are not signed, so Windows SmartScreen warns on the first start: choose “More info”, then “Run anyway”. <a href="https://github.com/MatzeRunner8/MBusConfBox/releases">All versions on GitHub</a></p>
+</section>
+<section class="wrap twocol">
+  <div><h2>What you need</h2><ul><li>Windows 7 SP1, 8.1, 10 or 11, x64</li><li>An M-Bus level converter, for example a USB M-Bus master, or a gateway in the network or an optical probe</li><li>For wireless meters a wireless M-Bus USB stick (iM871A, AMB8465 or CUL with culfw)</li></ul></div>
+  <div><h2>Good to know</h2><ul><li>Not tested with real meters yet, only with the built-in simulators. That includes gateways, PadPuls and radio sticks. With important meters, read and compare first before you write.</li><li>The AES keys of wireless meters are stored in plain text next to the program. Keep that file safe.</li><li>Network connections go only to the gateways you enter. The driver search uses the internet, and only when you click it.</li></ul></div>
   <p class="disclaimer">MBConf, Micro-Master and PadPuls are products of Relay GmbH. MBusConfBox is an independent project and not affiliated with Relay GmbH.</p>
 </section>
 <section class="wrap">
   <h2>More tools</h2>
-  <ul class="others"><li><a href="/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="28" height="28"><span><strong>SnitchBox</strong><small>Application firewall in the spirit of Little Snitch</small></span></a></li><li><a href="/ramdiskbox/"><img src="/img/ramdiskbox/icon.png" alt="" width="28" height="28"><span><strong>RamDiskBox</strong><small>RAM disk with compression and image backup</small></span></a></li><li><a href="/diskbenchbox/"><img src="/img/diskbenchbox/icon.png" alt="" width="28" height="28"><span><strong>DiskBenchBox</strong><small>Disk benchmark for SSDs, NVMe, hard disks and USB</small></span></a></li><li><a href="/timebackupbox/"><img src="/img/timebackupbox/icon.png" alt="" width="28" height="28"><span><strong>TimeBackupBox</strong><small>Automatic backups with time travel, like Time Machine</small></span></a></li><li><a href="/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="28" height="28"><span><strong>GPUfanBox</strong><small>Fan control for NVIDIA GeForce cards</small></span></a></li><li><a href="/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="28" height="28"><span><strong>Total Kopierer</strong><small>Two-pane file manager, keyboard first</small></span></a></li></ul>
+  <ul class="index"><li><a href="/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="36" height="36"><span><strong>SnitchBox</strong><small>Application firewall, like Little Snitch</small></span></a></li><li><a href="/ramdiskbox/"><img src="/img/ramdiskbox/icon.png" alt="" width="36" height="36"><span><strong>RamDiskBox</strong><small>RAM disk with compression</small></span></a></li><li><a href="/diskbenchbox/"><img src="/img/diskbenchbox/icon.png" alt="" width="36" height="36"><span><strong>DiskBenchBox</strong><small>Benchmark for SSDs, hard disks and USB</small></span></a></li><li><a href="/timebackupbox/"><img src="/img/timebackupbox/icon.png" alt="" width="36" height="36"><span><strong>TimeBackupBox</strong><small>Backup with time travel, like Time Machine</small></span></a></li><li><a href="/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="36" height="36"><span><strong>GPUfanBox</strong><small>Fan control for NVIDIA graphics cards</small></span></a></li><li><a href="/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="36" height="36"><span><strong>Total Kopierer</strong><small>Two-pane file manager for the keyboard</small></span></a></li></ul>
 </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p><strong>justbox</strong> · <a href="https://github.com/MatzeRunner8">GitHub</a> · <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> · <a href="/de/" hreflang="de">Deutsch</a></p>
-    <p class="small">All tools are free and open source (MIT). This site uses no cookies, no tracking and no external fonts.</p>
+    <p class="foot-links"><a href="/">justbox</a> <a href="https://github.com/MatzeRunner8">GitHub</a> <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a></p>
+    <p>This site uses no cookies, no tracking and no external fonts.</p>
   </div>
 </footer>
 </body>

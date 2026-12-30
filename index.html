@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>justbox – free portable Windows tools</title>
-<meta name="description" content="Small, free and open-source Windows tools: application firewall, RAM disk, disk benchmark, Time Machine-style backup, NVIDIA fan control and a two-pane file manager.">
+<title>justbox – free, open-source Windows tools</title>
+<meta name="description" content="Free, open-source Windows tools without telemetry: application firewall, RAM disk, disk benchmark, backup with time travel, NVIDIA fan control, two-pane file manager and M-Bus reader.">
 <link rel="canonical" href="https://matzerunner8.github.io/">
 <link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/">
 <link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/">
@@ -12,18 +12,19 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="justbox">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="justbox – free portable Windows tools">
-<meta property="og:description" content="Small, free and open-source Windows tools: application firewall, RAM disk, disk benchmark, Time Machine-style backup, NVIDIA fan control and a two-pane file manager.">
+<meta property="og:title" content="justbox – free, open-source Windows tools">
+<meta property="og:description" content="Free, open-source Windows tools without telemetry: application firewall, RAM disk, disk benchmark, backup with time travel, NVIDIA fan control, two-pane file manager and M-Bus reader.">
 <meta property="og:url" content="https://matzerunner8.github.io/">
 <meta property="og:image" content="https://matzerunner8.github.io/og/home-en.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=0fa8361c">
+<link rel="stylesheet" href="/assets/style.css?v=7f15a702">
 <meta name="google-site-verification" content="sbmxDUuM2YSMY9GSMemOwO8BOWI8_eb0ViVI65ENNms">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "justbox", "url": "https://matzerunner8.github.io/", "inLanguage": "en", "description": "Small, free and open-source Windows tools: application firewall, RAM disk, disk benchmark, Time Machine-style backup, NVIDIA fan control and a two-pane file manager.", "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "justbox", "url": "https://matzerunner8.github.io/", "inLanguage": "en", "description": "Free, open-source Windows tools without telemetry: application firewall, RAM disk, disk benchmark, backup with time travel, NVIDIA fan control, two-pane file manager and M-Bus reader.", "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,94 +39,100 @@
   </div>
 </header>
 <main id="main">
-<section class="hero wrap">
-  <h1>Small Windows tools that do one job well.</h1>
-  <p class="lead">Free and open source under the MIT license. No telemetry, no ads, no account. Most of them run portable – one file, settings right next to it. German and English.</p>
-  <ul class="chips"><li>Free and open source</li><li>No telemetry</li><li>Portable</li><li>Windows 10/11</li></ul>
-</section>
-<section id="tools" class="wrap">
-  <h2>The tools</h2>
-  <div class="grid">
-      <a class="card" href="/snitchbox/" style="--accent:#e5484d">
-        <div class="card-shot"><img src="/img/snitchbox/en-network-monitor-thumb.webp" alt="" width="760" height="476" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/snitchbox/icon.png" alt="" width="40" height="40"><h3>SnitchBox</h3></div>
-          <p class="card-short">Application firewall in the spirit of Little Snitch</p>
-          <p>See which program connects where – and decide with one click.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/ramdiskbox/" style="--accent:#30a46c">
-        <div class="card-shot"><img src="/img/ramdiskbox/main-dark-en-thumb.webp" alt="" width="760" height="372" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/ramdiskbox/icon.png" alt="" width="40" height="40"><h3>RamDiskBox</h3></div>
-          <p class="card-short">RAM disk with compression and image backup</p>
-          <p>Turn part of your memory into a very fast drive.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/diskbenchbox/" style="--accent:#3e63dd">
-        <div class="card-shot"><img src="/img/diskbenchbox/main-light-en-thumb.webp" alt="" width="760" height="520" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/diskbenchbox/icon.png" alt="" width="40" height="40"><h3>DiskBenchBox</h3></div>
-          <p class="card-short">Disk benchmark for SSDs, NVMe, hard disks and USB</p>
-          <p>How fast is your drive really? Sequential and random, read and write.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/timebackupbox/" style="--accent:#8e4ec6">
-        <div class="card-shot"><img src="/img/timebackupbox/main-light-en-thumb.webp" alt="" width="760" height="1017" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/timebackupbox/icon.png" alt="" width="40" height="40"><h3>TimeBackupBox</h3></div>
-          <p class="card-short">Automatic backups with time travel, like Time Machine</p>
-          <p>Automatic backups you can travel back in time through.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/gpufanbox/" style="--accent:#5a9e0f">
-        <div class="card-shot"><img src="/img/gpufanbox/screenshot-dark-thumb.webp" alt="" width="760" height="874" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/gpufanbox/icon.png" alt="" width="40" height="40"><h3>GPUfanBox</h3></div>
-          <p class="card-short">Fan control for NVIDIA GeForce cards</p>
-          <p>Fan curve, fixed speed or driver automatic – right from the tray.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/totalkopierer/" style="--accent:#d97706">
-        <div class="card-shot"><div class="keys" aria-hidden="true"><span class="key"><b>F3</b>View</span><span class="key"><b>F4</b>Edit</span><span class="key"><b>F5</b>Copy</span><span class="key"><b>F6</b>Move</span><span class="key"><b>F7</b>New folder</span><span class="key"><b>F8</b>Delete</span></div></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/totalkopierer/icon.png" alt="" width="40" height="40"><h3>Total Kopierer</h3></div>
-          <p class="card-short">Two-pane file manager, keyboard first</p>
-          <p>Two panels, function keys, keyboard first – the classic way to manage files.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/mbusconfbox/" style="--accent:#0f766e">
-        <div class="card-shot"><div class="keys" aria-hidden="true"><span class="key"><b>F5</b>Read</span><span class="key"><b>0–250</b>Address</span><span class="key"><b>254</b>One meter</span><span class="key"><b>2400</b>Baud</span><span class="key"><b>SIM</b>Simulator</span><span class="key"><b>CSV</b>Excel</span></div></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/mbusconfbox/icon.png" alt="" width="40" height="40"><h3>MBusConfBox</h3></div>
-          <p class="card-short">Read and configure M-Bus meters</p>
-          <p>Heat, water, gas and electricity meters on the M-Bus – read, scan, configure.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
+<section class="wrap hero">
+  <div>
+    <h1>Small programs for Windows. <span>Free, open source, no telemetry.</span></h1>
+    <p class="lead">A firewall, a RAM disk, backups, a file manager and more, all in English and German. Most of them need no installation: download, start, done.</p>
   </div>
+  <ul class="index"><li><a href="/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="36" height="36"><span><strong>SnitchBox</strong><small>Application firewall, like Little Snitch</small></span></a></li><li><a href="/ramdiskbox/"><img src="/img/ramdiskbox/icon.png" alt="" width="36" height="36"><span><strong>RamDiskBox</strong><small>RAM disk with compression</small></span></a></li><li><a href="/diskbenchbox/"><img src="/img/diskbenchbox/icon.png" alt="" width="36" height="36"><span><strong>DiskBenchBox</strong><small>Benchmark for SSDs, hard disks and USB</small></span></a></li><li><a href="/timebackupbox/"><img src="/img/timebackupbox/icon.png" alt="" width="36" height="36"><span><strong>TimeBackupBox</strong><small>Backup with time travel, like Time Machine</small></span></a></li><li><a href="/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="36" height="36"><span><strong>GPUfanBox</strong><small>Fan control for NVIDIA graphics cards</small></span></a></li><li><a href="/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="36" height="36"><span><strong>Total Kopierer</strong><small>Two-pane file manager for the keyboard</small></span></a></li><li><a href="/mbusconfbox/"><img src="/img/mbusconfbox/icon.png" alt="" width="36" height="36"><span><strong>MBusConfBox</strong><small>Read and configure M-Bus meters</small></span></a></li></ul>
+</section>
+<section id="tools" class="wrap rows">
+  <h2>All tools</h2>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/snitchbox/icon.png" alt="" width="44" height="44"><a href="/snitchbox/">SnitchBox</a></h3>
+      <p class="row-tag">See which program connects where, and stop it with one click.</p>
+      <ul class="points"><li>Asks before a program goes online</li><li>Shows all connections on a world map</li><li>Blocks Windows telemetry with one switch</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/SnitchBox/releases/download/v1.0.1-build.53/SnitchBox-Setup.exe">Download<small>2.4 MB</small></a>
+      <a class="btn" href="/snitchbox/" aria-label="More about SnitchBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/snitchbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/snitchbox/en-network-monitor.webp" alt="SnitchBox Network Monitor: connections per program with state, server, port and data volume" width="1266" height="793"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/ramdiskbox/icon.png" alt="" width="44" height="44"><a href="/ramdiskbox/">RamDiskBox</a></h3>
+      <p class="row-tag">Turn spare memory into a very fast drive.</p>
+      <ul class="points"><li>Takes only as much RAM as you store</li><li>Compresses in memory with LZ4 or zstd</li><li>Moves browser caches and TEMP</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/RamDiskBox/releases/download/v1.7.5/RamDiskBox-1.7.5-Setup.exe">Download<small>2.3 MB</small></a>
+      <a class="btn" href="/ramdiskbox/" aria-label="More about RamDiskBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/ramdiskbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/ramdiskbox/main-dark-en.webp" alt="RamDiskBox main window: three RAM drives, two of them compressed, and a bar with the free memory" width="1600" height="783" loading="lazy"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/diskbenchbox/icon.png" alt="" width="44" height="44"><a href="/diskbenchbox/">DiskBenchBox</a></h3>
+      <p class="row-tag">Measures how fast your drive really is.</p>
+      <ul class="points"><li>Four tests, reading and writing</li><li>Any drive, folder or network share</li><li>One file, no administrator rights</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/DiskBenchBox/releases/download/v1.1.1/DiskBenchBox.exe">Download<small>266 KB</small></a>
+      <a class="btn" href="/diskbenchbox/" aria-label="More about DiskBenchBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/diskbenchbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/diskbenchbox/main-en.webp" alt="DiskBenchBox main window with results for four tests, read in blue and write in orange" width="980" height="670" loading="lazy"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/timebackupbox/icon.png" alt="" width="44" height="44"><a href="/timebackupbox/">TimeBackupBox</a></h3>
+      <p class="row-tag">Backs up by itself and takes you back to any earlier version.</p>
+      <ul class="points"><li>Hourly, daily, weekly or by hand</li><li>Browse earlier versions and bring them back</li><li>Plain folders, readable without the program</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/TimeBackupBox/releases/download/v1.5.0-build.25/TimeBackupBox-Setup.exe">Download<small>95 MB</small></a>
+      <a class="btn" href="/timebackupbox/" aria-label="More about TimeBackupBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/timebackupbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/timebackupbox/timetravel-dark-en.webp" alt="Time travel: a folder in today’s backup, earlier backups stacked behind it, a timeline on the right" width="1600" height="900" loading="lazy"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/gpufanbox/icon.png" alt="" width="44" height="44"><a href="/gpufanbox/">GPUfanBox</a></h3>
+      <p class="row-tag">Your graphics card’s fans, on your own curve.</p>
+      <ul class="points"><li>Draw the fan curve with the mouse</li><li>GPU temperature in the tray</li><li>Always 100% from 85 °C</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/GPUfanBox/releases/download/v1.2.2/GPUfanBox-Setup.exe">Download<small>224 KB</small></a>
+      <a class="btn" href="/gpufanbox/" aria-label="More about GPUfanBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/gpufanbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/gpufanbox/main-en.webp" alt="GPUfanBox: temperature, fan level and speed, mode switch and fan curve editor" width="1050" height="1208" loading="lazy"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/totalkopierer/icon.png" alt="" width="44" height="44"><a href="/totalkopierer/">Total Kopierer</a></h3>
+      <p class="row-tag">Manage files with two panels and your keyboard.</p>
+      <ul class="points"><li>Opens ZIP, 7z, RAR and more like folders</li><li>FTP and plugins built in</li><li>Replaces a file only when the copy is complete</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/TotalKopierer/releases/download/v2.11/TotalKopierer-2.11-Setup.exe">Download<small>2.0 MB</small></a>
+      <a class="btn" href="/totalkopierer/" aria-label="More about Total Kopierer">Details</a></p>
+    </div>
+    <a class="row-pic" href="/totalkopierer/" tabindex="-1" aria-hidden="true"><div class="stage"><div class="keys n6" aria-hidden="true"><span class="key"><b>F3</b><span>View</span></span><span class="key"><b>F4</b><span>Edit</span></span><span class="key"><b>F5</b><span>Copy</span></span><span class="key"><b>F6</b><span>Move</span></span><span class="key"><b>F7</b><span>New folder</span></span><span class="key"><b>F8</b><span>Delete</span></span></div></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/mbusconfbox/icon.png" alt="" width="44" height="44"><a href="/mbusconfbox/">MBusConfBox</a></h3>
+      <p class="row-tag">Read, find and configure heat, water, gas and electricity meters on the M-Bus.</p>
+      <ul class="points"><li>All readings in plain text, as CSV for Excel</li><li>Finds out why a meter does not answer</li><li>Simulators for trying it without hardware</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/MBusConfBox/releases/download/v1.6.3/MBusConfBox-1.6.3-portable.zip">Download<small>634 KB</small></a>
+      <a class="btn" href="/mbusconfbox/" aria-label="More about MBusConfBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/mbusconfbox/" tabindex="-1" aria-hidden="true"><div class="stage"><div class="keys n5" aria-hidden="true"><span class="key"><b>10</b><span>Start</span></span><span class="key"><b>5B</b><span>Read</span></span><span class="key"><b>01</b><span>Address 1</span></span><span class="key"><b>5C</b><span>Checksum</span></span><span class="key"><b>16</b><span>End</span></span></div></div></a>
+  </article>
+</section>
+<section class="wrap">
+  <h2>What all of them have in common</h2>
+  <div class="facts"><div><h3>Nothing phones home</h3><p>No telemetry, no ads, no account.</p></div><div><h3>The source is open</h3><p>MIT license. The code of every tool is on <a href="https://github.com/MatzeRunner8">GitHub</a>, bug reports and ideas are welcome there.</p></div><div><h3>Free, without a catch</h3><p>There is no paid version and no locked feature.</p></div><div><h3>Not signed</h3><p>Windows SmartScreen therefore warns on the first start. “More info” and then “Run anyway” gets you past it.</p></div></div>
 </section>
 <section class="wrap about">
-  <div>
-    <h2>About</h2>
-    <p>justbox is a one-person hobby project. Every tool started because I wanted it on my own PC – small, fast and without anything phoning home. The source code of each tool is on <a href="https://github.com/MatzeRunner8">GitHub</a>; bug reports and ideas are welcome as issues there.</p>
-  </div>
-  <div class="kofi">
-    <p>If a tool saves you time, you can buy me a coffee.</p>
-    <a class="btn" href="https://ko-fi.com/C5H12AP4UV">☕ Buy me a coffee</a>
-  </div>
+  <div><h2>Who makes this</h2>
+  <p>justbox is a one-person hobby project. Every tool started because I wanted it on my own PC. If one of them saves you time, you can buy me a coffee.</p></div>
+  <a class="btn" href="https://ko-fi.com/C5H12AP4UV">Buy me a coffee</a>
 </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p><strong>justbox</strong> · <a href="https://github.com/MatzeRunner8">GitHub</a> · <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> · <a href="/de/" hreflang="de">Deutsch</a></p>
-    <p class="small">All tools are free and open source (MIT). This site uses no cookies, no tracking and no external fonts.</p>
+    <p class="foot-links"><a href="/">justbox</a> <a href="https://github.com/MatzeRunner8">GitHub</a> <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a></p>
+    <p>This site uses no cookies, no tracking and no external fonts.</p>
   </div>
 </footer>
 </body>

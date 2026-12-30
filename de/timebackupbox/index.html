@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TimeBackupBox – Backup wie Time Machine für Windows</title>
-<meta name="description" content="Kostenloses, quelloffenes Backup für Windows 10/11 nach dem Vorbild von Time Machine: stündliche Backups als normale Ordner mit NTFS-Hardlinks, Zeitreise-Ansicht, automatisches Ausdünnen, externes Laufwerk oder Netzwerkfreigabe.">
+<meta name="description" content="Kostenloses, quelloffenes Backup für Windows 10/11 nach dem Vorbild von Time Machine: stündliche Backups als normale Ordner, Zeitreise-Ansicht, automatisches Ausdünnen, externes Laufwerk oder Netzwerkfreigabe.">
 <link rel="canonical" href="https://matzerunner8.github.io/de/timebackupbox/">
 <link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/timebackupbox/">
 <link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/timebackupbox/">
@@ -13,24 +13,25 @@
 <meta property="og:site_name" content="justbox">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="TimeBackupBox – Backup wie Time Machine für Windows">
-<meta property="og:description" content="Kostenloses, quelloffenes Backup für Windows 10/11 nach dem Vorbild von Time Machine: stündliche Backups als normale Ordner mit NTFS-Hardlinks, Zeitreise-Ansicht, automatisches Ausdünnen, externes Laufwerk oder Netzwerkfreigabe.">
+<meta property="og:description" content="Kostenloses, quelloffenes Backup für Windows 10/11 nach dem Vorbild von Time Machine: stündliche Backups als normale Ordner, Zeitreise-Ansicht, automatisches Ausdünnen, externes Laufwerk oder Netzwerkfreigabe.">
 <meta property="og:url" content="https://matzerunner8.github.io/de/timebackupbox/">
 <meta property="og:image" content="https://matzerunner8.github.io/og/timebackupbox-de.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=0fa8361c">
+<link rel="stylesheet" href="/assets/style.css?v=7f15a702">
 <meta name="google-site-verification" content="sbmxDUuM2YSMY9GSMemOwO8BOWI8_eb0ViVI65ENNms">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TimeBackupBox", "description": "Kostenloses, quelloffenes Backup für Windows 10/11 nach dem Vorbild von Time Machine: stündliche Backups als normale Ordner mit NTFS-Hardlinks, Zeitreise-Ansicht, automatisches Ausdünnen, externes Laufwerk oder Netzwerkfreigabe.", "url": "https://matzerunner8.github.io/de/timebackupbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.5.0", "downloadUrl": "https://github.com/MatzeRunner8/TimeBackupBox/releases/latest", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/timebackupbox-de.png", "inLanguage": "de", "codeRepository": "https://github.com/MatzeRunner8/TimeBackupBox", "screenshot": "https://matzerunner8.github.io/img/timebackupbox/timetravel-dark-de.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TimeBackupBox", "description": "Kostenloses, quelloffenes Backup für Windows 10/11 nach dem Vorbild von Time Machine: stündliche Backups als normale Ordner, Zeitreise-Ansicht, automatisches Ausdünnen, externes Laufwerk oder Netzwerkfreigabe.", "url": "https://matzerunner8.github.io/de/timebackupbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.5.0", "fileSize": "95 MB", "downloadUrl": "https://github.com/MatzeRunner8/TimeBackupBox/releases/download/v1.5.0-build.25/TimeBackupBox-Setup.exe", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/timebackupbox-de.png", "inLanguage": "de", "codeRepository": "https://github.com/MatzeRunner8/TimeBackupBox", "screenshot": "https://matzerunner8.github.io/img/timebackupbox/timetravel-dark-de.webp"}</script>
 </head>
-<body style="--accent:#8e4ec6">
+<body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="/de/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 28 9.5v13L16 29 4 22.5v-13Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M4 9.5 16 16l12-6.5M16 16v13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><span>justbox</span></a>
-    <nav aria-label="Main">
+    <nav aria-label="Hauptmenü">
       <a href="/de/#tools">Tools</a>
       <a href="https://github.com/MatzeRunner8">GitHub</a>
       <a class="lang" href="/timebackupbox/" hreflang="en" lang="en">English</a>
@@ -38,54 +39,50 @@
   </div>
 </header>
 <main id="main">
-<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/de/">justbox</a> <span aria-hidden="true">›</span> TimeBackupBox</nav>
-<section class="tool-hero wrap">
-  <div class="tool-title">
-    <img class="icon" src="/img/timebackupbox/icon.png" alt="" width="72" height="72">
-    <div><h1>TimeBackupBox</h1><p class="tagline">Automatische Backups, durch die du in der Zeit zurückreisen kannst.</p></div>
-  </div>
-  <p class="intro">TimeBackupBox sichert deine Ordner stündlich, täglich oder wöchentlich auf ein externes Laufwerk oder eine Netzwerkfreigabe. Jedes Backup ist ein vollständiger Ordnerbaum, den du im Explorer öffnen kannst – unveränderte Dateien sind NTFS-Hardlinks und kosten keinen zusätzlichen Platz.</p>
-  <ul class="badges"><li>Kostenlos</li><li>MIT-Lizenz</li><li>Windows 10/11 x64</li><li>Installer oder portabel</li><li>Deutsch / Englisch</li><li>Aktuelle Version 1.5.0 (Build 25)</li></ul>
-  <div class="actions">
-    <a class="btn primary" href="https://github.com/MatzeRunner8/TimeBackupBox/releases/latest">⬇ Herunterladen</a>
-    <a class="btn" href="https://github.com/MatzeRunner8/TimeBackupBox">Quellcode</a>
-  </div>
-</section>
-<div class="wrap"><figure class="hero-shot"><a href="/img/timebackupbox/timetravel-dark-de.webp"><img src="/img/timebackupbox/timetravel-dark-de.webp" alt="Zeitreise: ein Ordner im heutigen Backup, frühere Backups dahinter gestapelt, rechts eine Zeitleiste" width="1600" height="900" loading="eager"></a><figcaption>Zeitreise durch alle Backups</figcaption></figure></div>
-<section class="wrap split">
+<nav class="crumbs wrap" aria-label="Brotkrumen"><a href="/de/">justbox</a> <span aria-hidden="true">›</span> <span>TimeBackupBox</span></nav>
+<section class="wrap tool-hero">
   <div>
-    <h2>Funktionen</h2>
-    <ul class="features"><li><strong>Stündlich, täglich, wöchentlich oder von Hand</strong>, aus dem Infobereich; auf Wunsch auch im Akkubetrieb.</li><li><strong>Zeitreise</strong>: jedes Backup wie einen Ordner durchblättern und Dateien oder Ordner zurückholen – ersetzen, beide behalten oder Original behalten.</li><li><strong>Ausdünnen wie bei Time Machine</strong>: stündliche Backups für 24 Stunden, tägliche für einen Monat, danach wöchentliche; ist das Laufwerk voll, fällt das älteste weg.</li><li><strong>Platzsparend</strong>: unveränderte Dateien sind Hardlinks, neue Dateien werden mit der Windows-eigenen Komprimierung gespeichert und bleiben überall lesbar.</li><li>Prüft vorher den Platzbedarf, findet ein USB-Laufwerk unter neuem Buchstaben wieder, setzt unterbrochene Backups fort.</li><li>Sinnvolle Standard-Ausnahmen (Temp-Dateien, Caches, Papierkorb) plus eigene Ordner, Dateien oder Muster.</li><li>Auf Wunsch BitLocker-Verschlüsselung des Backup-Laufwerks.</li><li><strong>Alpha:</strong> Sicherung des ganzen Laufwerks C: aus einer Schattenkopie und ein Rettungsstick, der sie auf eine leere Platte zurückspielt.</li></ul>
+    <h1><img src="/img/timebackupbox/icon.png" alt="" width="64" height="64">TimeBackupBox</h1>
+    <p class="tagline">Sichert von selbst und bringt dich zu jeder früheren Fassung zurück.</p>
+    <p class="intro">TimeBackupBox kopiert deine Ordner jede Stunde, jeden Tag oder jede Woche auf ein externes Laufwerk oder eine Netzwerkfreigabe. Jedes Backup ist ein vollständiger Ordner, der sich im Explorer öffnen lässt, auch ohne TimeBackupBox. Dateien, die sich nicht geändert haben, kosten keinen zusätzlichen Platz.</p>
   </div>
-  <aside class="box">
-    <h2>Voraussetzungen</h2>
-    <ul><li>Windows 10 oder 11, x64</li><li>Ein NTFS-Laufwerk oder eine Netzwerkfreigabe für die Backups</li></ul>
-    <a class="btn primary wide" href="https://github.com/MatzeRunner8/TimeBackupBox/releases/latest">⬇ Herunterladen</a>
+  <aside class="label">
+    <a class="label-btn" href="https://github.com/MatzeRunner8/TimeBackupBox/releases/download/v1.5.0-build.25/TimeBackupBox-Setup.exe">Herunterladen<small>TimeBackupBox-Setup.exe, 95 MB</small></a>
+    <dl><div><dt>Version</dt><dd>1.5.0 (Build 25)</dd></div><div><dt>System</dt><dd>Windows 10/11, x64</dd></div><div><dt>Sprachen</dt><dd>Deutsch, Englisch</dd></div><div><dt>Lizenz</dt><dd>MIT, quelloffen</dd></div></dl>
+    <p><a href="#files">Dateien</a> <a href="https://github.com/MatzeRunner8/TimeBackupBox">Quellcode auf GitHub</a></p>
   </aside>
 </section>
+<section class="wrap shot"><figure><a class="stage" href="/img/timebackupbox/timetravel-dark-de.webp" title="Bild in voller Größe öffnen"><img src="/img/timebackupbox/timetravel-dark-de.webp" alt="Zeitreise: ein Ordner im heutigen Backup, frühere Backups dahinter gestapelt, rechts eine Zeitleiste" width="1600" height="900"></a><figcaption>Zeitreise: Jedes Backup ist ein Ordner, die älteren stehen dahinter.</figcaption></figure></section>
 <section class="wrap">
-  <h2>Bildschirmfotos</h2>
-  <div class="gallery"><figure class=""><a href="/img/timebackupbox/main-light-de.webp"><img src="/img/timebackupbox/main-light-de.webp" alt="Hauptfenster: Backup-Laufwerk mit ältestem, letztem und nächstem Backup sowie den gesicherten Ordnern" width="1061" height="1480" loading="lazy"></a><figcaption>Backup-Laufwerk, Zeitplan und Ordner auf einen Blick</figcaption></figure></div>
+  <h2>Was es kann</h2>
+  <div class="facts two"><div><h3>Läuft von selbst</h3><p>Stündlich, täglich, wöchentlich oder nur auf Knopfdruck. Auf Wunsch auch im Akkubetrieb.</p></div><div><h3>Zeitreise</h3><p>Blättere durch jedes Backup wie durch einen Ordner und hol Dateien oder ganze Ordner zurück. Gibt es sie schon, entscheidest du: ersetzen, beide behalten oder das Original behalten.</p></div><div><h3>Räumt auf wie Time Machine</h3><p>Stündliche Backups bleiben 24 Stunden, tägliche einen Monat, danach wöchentliche. Ist das Laufwerk voll, fällt das älteste weg.</p></div><div><h3>Spart Platz</h3><p>Unveränderte Dateien sind NTFS-Hardlinks und liegen nur einmal da. Neue Dateien komprimiert Windows selbst, sie bleiben überall lesbar.</p></div><div><h3>Kommt mit dem Alltag klar</h3><p>Prüft vorher, ob der Platz reicht, findet das USB-Laufwerk unter neuem Buchstaben wieder und setzt unterbrochene Backups fort.</p></div><div><h3>Lässt Unnötiges weg</h3><p>Temp-Dateien, Caches und der Papierkorb sind von Anfang an ausgenommen. Eigene Ordner, Dateien oder Muster kommen dazu.</p></div><div><h3>Auf Wunsch verschlüsselt</h3><p>Schaltet BitLocker für das Backup-Laufwerk ein.</p></div><div><h3>Alpha: das ganze System</h3><p>Sichert Laufwerk C: aus einer Schattenkopie. Ein Rettungsstick spielt es auf eine leere Platte zurück.</p></div></div>
 </section>
 <section class="wrap">
-  <h2>Download und Installation</h2>
-  <ul class="plain"><li><strong><code>TimeBackupBox-Setup.exe</code></strong> – installiert für alle Benutzer nach <code>C:\Program Files\TimeBackupBox</code> und fragt einmal nach Administratorrechten (für den Dienst der Systemsicherung). Ohne Fenster: <code>/quiet</code>.</li><li><strong><code>TimeBackupBox.exe</code></strong> – läuft portabel, dann ohne Systemsicherung.</li><li>Die Dateien sind nicht signiert, darum warnt Windows SmartScreen beim ersten Start („Weitere Informationen“ → „Trotzdem ausführen“).</li></ul>
-  <p><a class="btn primary" href="https://github.com/MatzeRunner8/TimeBackupBox/releases/latest">⬇ Herunterladen</a></p>
+  <h2>Noch ein Bild</h2>
+  <div class="gallery n1"><figure><a class="stage" href="/img/timebackupbox/main-de.webp" title="Bild in voller Größe öffnen"><img src="/img/timebackupbox/main-de.webp" alt="Hauptfenster: Backup-Laufwerk mit ältestem, letztem und nächstem Backup sowie den gesicherten Ordnern" width="1096" height="1552" loading="lazy"></a><figcaption>Backup-Laufwerk, Zeitplan und Ordner in einem Fenster.</figcaption></figure></div>
 </section>
-<section class="wrap">
-  <h2>Gut zu wissen</h2>
-  <ul class="plain"><li>Systemsicherung und Rettungsstick sind Alpha: Ein voller Durchlauf in einer virtuellen Maschine hat geklappt, echte PCs werden noch getestet. Behalte zusätzlich eine bewährte Sicherung deines Systems. Die Sicherung deiner Ordner betrifft das nicht.</li><li>Auf exFAT- oder FAT32-Laufwerken ist jedes Backup eine volle Kopie, weil diese Dateisysteme keine Hardlinks kennen.</li></ul>
+<section class="wrap" id="files">
+  <h2>Dateien</h2>
+  <table class="files">
+    <thead><tr><th scope="col">Datei</th><th scope="col">Größe</th><th scope="col">Was es ist</th></tr></thead>
+    <tbody><tr><th scope="row"><a href="https://github.com/MatzeRunner8/TimeBackupBox/releases/download/v1.5.0-build.25/TimeBackupBox-Setup.exe">TimeBackupBox-Setup.exe</a></th><td>95 MB</td><td>Installer für alle Benutzer. Fragt einmal nach Administratorrechten, für den Dienst der Systemsicherung. Ohne Fenster: <code>/quiet</code>.</td></tr><tr><th scope="row"><a href="https://github.com/MatzeRunner8/TimeBackupBox/releases/download/v1.5.0-build.25/TimeBackupBox.exe">TimeBackupBox.exe</a></th><td>59 MB</td><td>Portabel, ohne Systemsicherung.</td></tr><tr><th scope="row"><a href="https://github.com/MatzeRunner8/TimeBackupBox/releases/download/v1.5.0-build.25/TimeBackupBox-NET.exe">TimeBackupBox-NET.exe</a></th><td>713 KB</td><td>Portabel und klein. Braucht die .NET Desktop Runtime 10.</td></tr></tbody>
+  </table>
+  <p>Die Dateien sind nicht signiert, darum warnt Windows SmartScreen beim ersten Start: „Weitere Informationen“, dann „Trotzdem ausführen“. <a href="https://github.com/MatzeRunner8/TimeBackupBox/releases">Alle Versionen auf GitHub</a></p>
+</section>
+<section class="wrap twocol">
+  <div><h2>Was du brauchst</h2><ul><li>Windows 10 oder 11, x64</li><li>Ein NTFS-Laufwerk oder eine Netzwerkfreigabe für die Backups</li></ul></div>
+  <div><h2>Gut zu wissen</h2><ul><li>Systemsicherung und Rettungsstick sind Alpha. In einer virtuellen Maschine hat ein voller Durchlauf geklappt, echte PCs werden noch getestet. Behalte also zusätzlich eine bewährte Systemsicherung. Die Sicherung deiner Ordner betrifft das nicht.</li><li>Auf exFAT- und FAT32-Laufwerken ist jedes Backup eine volle Kopie, weil diese Dateisysteme keine Hardlinks kennen.</li></ul></div>
   <p class="disclaimer">Time Machine ist eine Marke von Apple Inc. TimeBackupBox ist ein unabhängiges Projekt und enthält keinen Apple-Code.</p>
 </section>
 <section class="wrap">
   <h2>Weitere Tools</h2>
-  <ul class="others"><li><a href="/de/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="28" height="28"><span><strong>SnitchBox</strong><small>Anwendungs-Firewall nach dem Vorbild von Little Snitch</small></span></a></li><li><a href="/de/ramdiskbox/"><img src="/img/ramdiskbox/icon.png" alt="" width="28" height="28"><span><strong>RamDiskBox</strong><small>RAM-Disk mit Komprimierung und Abbild-Sicherung</small></span></a></li><li><a href="/de/diskbenchbox/"><img src="/img/diskbenchbox/icon.png" alt="" width="28" height="28"><span><strong>DiskBenchBox</strong><small>Benchmark für SSDs, NVMe, Festplatten und USB</small></span></a></li><li><a href="/de/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="28" height="28"><span><strong>GPUfanBox</strong><small>Lüftersteuerung für NVIDIA-GeForce-Karten</small></span></a></li><li><a href="/de/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="28" height="28"><span><strong>Total Kopierer</strong><small>Zweifenster-Dateimanager für die Tastatur</small></span></a></li><li><a href="/de/mbusconfbox/"><img src="/img/mbusconfbox/icon.png" alt="" width="28" height="28"><span><strong>MBusConfBox</strong><small>M-Bus-Zähler auslesen und einstellen</small></span></a></li></ul>
+  <ul class="index"><li><a href="/de/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="36" height="36"><span><strong>SnitchBox</strong><small>Anwendungs-Firewall, wie Little Snitch</small></span></a></li><li><a href="/de/ramdiskbox/"><img src="/img/ramdiskbox/icon.png" alt="" width="36" height="36"><span><strong>RamDiskBox</strong><small>RAM-Disk mit Komprimierung</small></span></a></li><li><a href="/de/diskbenchbox/"><img src="/img/diskbenchbox/icon.png" alt="" width="36" height="36"><span><strong>DiskBenchBox</strong><small>Benchmark für SSDs, Festplatten und USB</small></span></a></li><li><a href="/de/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="36" height="36"><span><strong>GPUfanBox</strong><small>Lüftersteuerung für NVIDIA-Grafikkarten</small></span></a></li><li><a href="/de/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="36" height="36"><span><strong>Total Kopierer</strong><small>Zweifenster-Dateimanager für die Tastatur</small></span></a></li><li><a href="/de/mbusconfbox/"><img src="/img/mbusconfbox/icon.png" alt="" width="36" height="36"><span><strong>MBusConfBox</strong><small>M-Bus-Zähler auslesen und einstellen</small></span></a></li></ul>
 </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p><strong>justbox</strong> · <a href="https://github.com/MatzeRunner8">GitHub</a> · <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> · <a href="/" hreflang="en">English</a></p>
-    <p class="small">Alle Tools sind kostenlos und quelloffen (MIT). Diese Seite verwendet keine Cookies, kein Tracking und keine fremden Schriften.</p>
+    <p class="foot-links"><a href="/de/">justbox</a> <a href="https://github.com/MatzeRunner8">GitHub</a> <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> <a href="/" hreflang="en" lang="en">English</a></p>
+    <p>Diese Seite verwendet keine Cookies, kein Tracking und keine fremden Schriften.</p>
   </div>
 </footer>
 </body>

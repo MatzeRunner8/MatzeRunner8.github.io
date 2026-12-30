@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>justbox – kostenlose portable Windows-Tools</title>
-<meta name="description" content="Kleine, kostenlose und quelloffene Windows-Tools: Anwendungs-Firewall, RAM-Disk, Laufwerks-Benchmark, Backup wie Time Machine, NVIDIA-Lüftersteuerung und ein Zweifenster-Dateimanager.">
+<title>justbox – kostenlose, quelloffene Windows-Tools</title>
+<meta name="description" content="Kostenlose, quelloffene Windows-Tools ohne Telemetrie: Anwendungs-Firewall, RAM-Disk, Laufwerks-Benchmark, Backup mit Zeitreise, NVIDIA-Lüftersteuerung, Zweifenster-Dateimanager und M-Bus-Ausleser.">
 <link rel="canonical" href="https://matzerunner8.github.io/de/">
 <link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/">
 <link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/">
@@ -12,25 +12,26 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="justbox">
 <meta property="og:locale" content="de_DE">
-<meta property="og:title" content="justbox – kostenlose portable Windows-Tools">
-<meta property="og:description" content="Kleine, kostenlose und quelloffene Windows-Tools: Anwendungs-Firewall, RAM-Disk, Laufwerks-Benchmark, Backup wie Time Machine, NVIDIA-Lüftersteuerung und ein Zweifenster-Dateimanager.">
+<meta property="og:title" content="justbox – kostenlose, quelloffene Windows-Tools">
+<meta property="og:description" content="Kostenlose, quelloffene Windows-Tools ohne Telemetrie: Anwendungs-Firewall, RAM-Disk, Laufwerks-Benchmark, Backup mit Zeitreise, NVIDIA-Lüftersteuerung, Zweifenster-Dateimanager und M-Bus-Ausleser.">
 <meta property="og:url" content="https://matzerunner8.github.io/de/">
 <meta property="og:image" content="https://matzerunner8.github.io/og/home-de.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=0fa8361c">
+<link rel="stylesheet" href="/assets/style.css?v=7f15a702">
 <meta name="google-site-verification" content="sbmxDUuM2YSMY9GSMemOwO8BOWI8_eb0ViVI65ENNms">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "justbox", "url": "https://matzerunner8.github.io/de/", "inLanguage": "de", "description": "Kleine, kostenlose und quelloffene Windows-Tools: Anwendungs-Firewall, RAM-Disk, Laufwerks-Benchmark, Backup wie Time Machine, NVIDIA-Lüftersteuerung und ein Zweifenster-Dateimanager.", "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "justbox", "url": "https://matzerunner8.github.io/de/", "inLanguage": "de", "description": "Kostenlose, quelloffene Windows-Tools ohne Telemetrie: Anwendungs-Firewall, RAM-Disk, Laufwerks-Benchmark, Backup mit Zeitreise, NVIDIA-Lüftersteuerung, Zweifenster-Dateimanager und M-Bus-Ausleser.", "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="/de/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 28 9.5v13L16 29 4 22.5v-13Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M4 9.5 16 16l12-6.5M16 16v13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><span>justbox</span></a>
-    <nav aria-label="Main">
+    <nav aria-label="Hauptmenü">
       <a href="/de/#tools">Tools</a>
       <a href="https://github.com/MatzeRunner8">GitHub</a>
       <a class="lang" href="/" hreflang="en" lang="en">English</a>
@@ -38,94 +39,100 @@
   </div>
 </header>
 <main id="main">
-<section class="hero wrap">
-  <h1>Kleine Windows-Tools, die eine Sache gut machen.</h1>
-  <p class="lead">Kostenlos und quelloffen unter MIT-Lizenz. Keine Telemetrie, keine Werbung, kein Konto. Die meisten laufen portabel – eine Datei, die Einstellungen gleich daneben. Deutsch und Englisch.</p>
-  <ul class="chips"><li>Kostenlos und quelloffen</li><li>Keine Telemetrie</li><li>Portabel</li><li>Windows 10/11</li></ul>
-</section>
-<section id="tools" class="wrap">
-  <h2>Die Tools</h2>
-  <div class="grid">
-      <a class="card" href="/de/snitchbox/" style="--accent:#e5484d">
-        <div class="card-shot"><img src="/img/snitchbox/de-network-monitor-thumb.webp" alt="" width="760" height="476" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/snitchbox/icon.png" alt="" width="40" height="40"><h3>SnitchBox</h3></div>
-          <p class="card-short">Anwendungs-Firewall nach dem Vorbild von Little Snitch</p>
-          <p>Sehen, welches Programm wohin verbindet – und mit einem Klick entscheiden.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/de/ramdiskbox/" style="--accent:#30a46c">
-        <div class="card-shot"><img src="/img/ramdiskbox/main-dark-de-thumb.webp" alt="" width="760" height="372" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/ramdiskbox/icon.png" alt="" width="40" height="40"><h3>RamDiskBox</h3></div>
-          <p class="card-short">RAM-Disk mit Komprimierung und Abbild-Sicherung</p>
-          <p>Ein Teil des Arbeitsspeichers wird zum sehr schnellen Laufwerk.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/de/diskbenchbox/" style="--accent:#3e63dd">
-        <div class="card-shot"><img src="/img/diskbenchbox/main-dark-de-thumb.webp" alt="" width="760" height="520" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/diskbenchbox/icon.png" alt="" width="40" height="40"><h3>DiskBenchBox</h3></div>
-          <p class="card-short">Benchmark für SSDs, NVMe, Festplatten und USB</p>
-          <p>Wie schnell ist dein Laufwerk wirklich? Sequenziell und zufällig, lesen und schreiben.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/de/timebackupbox/" style="--accent:#8e4ec6">
-        <div class="card-shot"><img src="/img/timebackupbox/main-light-de-thumb.webp" alt="" width="760" height="1060" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/timebackupbox/icon.png" alt="" width="40" height="40"><h3>TimeBackupBox</h3></div>
-          <p class="card-short">Automatische Backups mit Zeitreise, wie Time Machine</p>
-          <p>Automatische Backups, durch die du in der Zeit zurückreisen kannst.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/de/gpufanbox/" style="--accent:#5a9e0f">
-        <div class="card-shot"><img src="/img/gpufanbox/screenshot-light-thumb.webp" alt="" width="760" height="874" loading="lazy"></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/gpufanbox/icon.png" alt="" width="40" height="40"><h3>GPUfanBox</h3></div>
-          <p class="card-short">Lüftersteuerung für NVIDIA-GeForce-Karten</p>
-          <p>Lüfterkurve, feste Drehzahl oder Treiber-Automatik – direkt aus dem Infobereich.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/de/totalkopierer/" style="--accent:#d97706">
-        <div class="card-shot"><div class="keys" aria-hidden="true"><span class="key"><b>F3</b>Ansicht</span><span class="key"><b>F4</b>Bearbeiten</span><span class="key"><b>F5</b>Kopieren</span><span class="key"><b>F6</b>Verschieben</span><span class="key"><b>F7</b>Neuer Ordner</span><span class="key"><b>F8</b>Löschen</span></div></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/totalkopierer/icon.png" alt="" width="40" height="40"><h3>Total Kopierer</h3></div>
-          <p class="card-short">Zweifenster-Dateimanager für die Tastatur</p>
-          <p>Zwei Fenster, Funktionstasten, Tastatur zuerst – Dateien verwalten wie gewohnt.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
-      <a class="card" href="/de/mbusconfbox/" style="--accent:#0f766e">
-        <div class="card-shot"><div class="keys" aria-hidden="true"><span class="key"><b>F5</b>Lesen</span><span class="key"><b>0–250</b>Adresse</span><span class="key"><b>254</b>Ein Zähler</span><span class="key"><b>2400</b>Baud</span><span class="key"><b>SIM</b>Simulator</span><span class="key"><b>CSV</b>Excel</span></div></div>
-        <div class="card-body">
-          <div class="card-head"><img class="icon" src="/img/mbusconfbox/icon.png" alt="" width="40" height="40"><h3>MBusConfBox</h3></div>
-          <p class="card-short">M-Bus-Zähler auslesen und einstellen</p>
-          <p>Wärme-, Wasser-, Gas- und Stromzähler am M-Bus – auslesen, suchen, einstellen.</p>
-          <span class="more">Details <span aria-hidden="true">→</span></span>
-        </div>
-      </a>
+<section class="wrap hero">
+  <div>
+    <h1>Kleine Programme für Windows. <span>Kostenlos, quelloffen, ohne Telemetrie.</span></h1>
+    <p class="lead">Eine Firewall, eine RAM-Disk, Backups, ein Dateimanager und mehr, alle auf Deutsch und Englisch. Die meisten brauchen keine Installation: herunterladen, starten, fertig.</p>
   </div>
+  <ul class="index"><li><a href="/de/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="36" height="36"><span><strong>SnitchBox</strong><small>Anwendungs-Firewall, wie Little Snitch</small></span></a></li><li><a href="/de/ramdiskbox/"><img src="/img/ramdiskbox/icon.png" alt="" width="36" height="36"><span><strong>RamDiskBox</strong><small>RAM-Disk mit Komprimierung</small></span></a></li><li><a href="/de/diskbenchbox/"><img src="/img/diskbenchbox/icon.png" alt="" width="36" height="36"><span><strong>DiskBenchBox</strong><small>Benchmark für SSDs, Festplatten und USB</small></span></a></li><li><a href="/de/timebackupbox/"><img src="/img/timebackupbox/icon.png" alt="" width="36" height="36"><span><strong>TimeBackupBox</strong><small>Backup mit Zeitreise, wie Time Machine</small></span></a></li><li><a href="/de/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="36" height="36"><span><strong>GPUfanBox</strong><small>Lüftersteuerung für NVIDIA-Grafikkarten</small></span></a></li><li><a href="/de/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="36" height="36"><span><strong>Total Kopierer</strong><small>Zweifenster-Dateimanager für die Tastatur</small></span></a></li><li><a href="/de/mbusconfbox/"><img src="/img/mbusconfbox/icon.png" alt="" width="36" height="36"><span><strong>MBusConfBox</strong><small>M-Bus-Zähler auslesen und einstellen</small></span></a></li></ul>
+</section>
+<section id="tools" class="wrap rows">
+  <h2>Alle Tools</h2>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/snitchbox/icon.png" alt="" width="44" height="44"><a href="/de/snitchbox/">SnitchBox</a></h3>
+      <p class="row-tag">Sehen, welches Programm wohin verbindet, und es mit einem Klick stoppen.</p>
+      <ul class="points"><li>Fragt, bevor ein Programm ins Netz geht</li><li>Zeigt alle Verbindungen auf der Weltkarte</li><li>Sperrt Windows-Telemetrie mit einem Schalter</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/SnitchBox/releases/download/v1.0.1-build.53/SnitchBox-Setup.exe">Herunterladen<small>2,4 MB</small></a>
+      <a class="btn" href="/de/snitchbox/" aria-label="Mehr über SnitchBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/de/snitchbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/snitchbox/de-network-monitor.webp" alt="SnitchBox-Netzwerkmonitor: Verbindungen je Programm mit Zustand, Gegenstelle, Port und Datenmenge" width="1266" height="793"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/ramdiskbox/icon.png" alt="" width="44" height="44"><a href="/de/ramdiskbox/">RamDiskBox</a></h3>
+      <p class="row-tag">Macht aus freiem Arbeitsspeicher ein sehr schnelles Laufwerk.</p>
+      <ul class="points"><li>Belegt nur so viel RAM, wie du speicherst</li><li>Komprimiert im Speicher mit LZ4 oder zstd</li><li>Verlagert Browser-Caches und TEMP</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/RamDiskBox/releases/download/v1.7.5/RamDiskBox-1.7.5-Setup.exe">Herunterladen<small>2,3 MB</small></a>
+      <a class="btn" href="/de/ramdiskbox/" aria-label="Mehr über RamDiskBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/de/ramdiskbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/ramdiskbox/main-dark-de.webp" alt="RamDiskBox-Hauptfenster: drei RAM-Laufwerke, zwei davon komprimiert, und ein Balken mit dem freien Speicher" width="1600" height="783" loading="lazy"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/diskbenchbox/icon.png" alt="" width="44" height="44"><a href="/de/diskbenchbox/">DiskBenchBox</a></h3>
+      <p class="row-tag">Misst, wie schnell dein Laufwerk wirklich ist.</p>
+      <ul class="points"><li>Vier Tests, lesend und schreibend</li><li>Jedes Laufwerk, jeder Ordner, jede Freigabe</li><li>Eine Datei, keine Administratorrechte</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/DiskBenchBox/releases/download/v1.1.1/DiskBenchBox.exe">Herunterladen<small>266 KB</small></a>
+      <a class="btn" href="/de/diskbenchbox/" aria-label="Mehr über DiskBenchBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/de/diskbenchbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/diskbenchbox/main-de.webp" alt="DiskBenchBox-Hauptfenster mit Ergebnissen für vier Tests, Lesen in Blau und Schreiben in Orange" width="980" height="670" loading="lazy"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/timebackupbox/icon.png" alt="" width="44" height="44"><a href="/de/timebackupbox/">TimeBackupBox</a></h3>
+      <p class="row-tag">Sichert von selbst und bringt dich zu jeder früheren Fassung zurück.</p>
+      <ul class="points"><li>Stündlich, täglich, wöchentlich oder von Hand</li><li>Frühere Fassungen ansehen und zurückholen</li><li>Normale Ordner, auch ohne das Programm lesbar</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/TimeBackupBox/releases/download/v1.5.0-build.25/TimeBackupBox-Setup.exe">Herunterladen<small>95 MB</small></a>
+      <a class="btn" href="/de/timebackupbox/" aria-label="Mehr über TimeBackupBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/de/timebackupbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/timebackupbox/timetravel-dark-de.webp" alt="Zeitreise: ein Ordner im heutigen Backup, frühere Backups dahinter gestapelt, rechts eine Zeitleiste" width="1600" height="900" loading="lazy"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/gpufanbox/icon.png" alt="" width="44" height="44"><a href="/de/gpufanbox/">GPUfanBox</a></h3>
+      <p class="row-tag">Die Lüfter deiner Grafikkarte, nach deiner eigenen Kurve.</p>
+      <ul class="points"><li>Lüfterkurve mit der Maus zeichnen</li><li>GPU-Temperatur im Infobereich</li><li>Ab 85 °C immer 100 %</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/GPUfanBox/releases/download/v1.2.2/GPUfanBox-Setup.exe">Herunterladen<small>224 KB</small></a>
+      <a class="btn" href="/de/gpufanbox/" aria-label="Mehr über GPUfanBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/de/gpufanbox/" tabindex="-1" aria-hidden="true"><div class="stage"><img src="/img/gpufanbox/main-de.webp" alt="GPUfanBox: Temperatur, Lüfterstufe und Drehzahl, Moduswahl und Lüfterkurve" width="1050" height="1208" loading="lazy"></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/totalkopierer/icon.png" alt="" width="44" height="44"><a href="/de/totalkopierer/">Total Kopierer</a></h3>
+      <p class="row-tag">Dateien verwalten mit zwei Fenstern und der Tastatur.</p>
+      <ul class="points"><li>Öffnet ZIP, 7z, RAR und mehr wie Ordner</li><li>FTP und Plugins eingebaut</li><li>Ersetzt eine Datei erst, wenn die Kopie vollständig ist</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/TotalKopierer/releases/download/v2.11/TotalKopierer-2.11-Setup.exe">Herunterladen<small>2,0 MB</small></a>
+      <a class="btn" href="/de/totalkopierer/" aria-label="Mehr über Total Kopierer">Details</a></p>
+    </div>
+    <a class="row-pic" href="/de/totalkopierer/" tabindex="-1" aria-hidden="true"><div class="stage"><div class="keys n6" aria-hidden="true"><span class="key"><b>F3</b><span>Ansicht</span></span><span class="key"><b>F4</b><span>Bearbeiten</span></span><span class="key"><b>F5</b><span>Kopieren</span></span><span class="key"><b>F6</b><span>Verschieben</span></span><span class="key"><b>F7</b><span>Neuer Ordner</span></span><span class="key"><b>F8</b><span>Löschen</span></span></div></div></a>
+  </article>
+  <article class="row">
+    <div class="row-text">
+      <h3><img src="/img/mbusconfbox/icon.png" alt="" width="44" height="44"><a href="/de/mbusconfbox/">MBusConfBox</a></h3>
+      <p class="row-tag">Wärme-, Wasser-, Gas- und Stromzähler am M-Bus auslesen, finden und einstellen.</p>
+      <ul class="points"><li>Alle Werte im Klartext, als CSV für Excel</li><li>Findet heraus, warum ein Zähler nicht antwortet</li><li>Simulatoren zum Ausprobieren ohne Hardware</li></ul>
+      <p class="actions"><a class="btn primary" href="https://github.com/MatzeRunner8/MBusConfBox/releases/download/v1.6.3/MBusConfBox-1.6.3-portable.zip">Herunterladen<small>634 KB</small></a>
+      <a class="btn" href="/de/mbusconfbox/" aria-label="Mehr über MBusConfBox">Details</a></p>
+    </div>
+    <a class="row-pic" href="/de/mbusconfbox/" tabindex="-1" aria-hidden="true"><div class="stage"><div class="keys n5" aria-hidden="true"><span class="key"><b>10</b><span>Start</span></span><span class="key"><b>5B</b><span>Auslesen</span></span><span class="key"><b>01</b><span>Adresse 1</span></span><span class="key"><b>5C</b><span>Prüfsumme</span></span><span class="key"><b>16</b><span>Ende</span></span></div></div></a>
+  </article>
+</section>
+<section class="wrap">
+  <h2>Was für alle gilt</h2>
+  <div class="facts"><div><h3>Nichts telefoniert nach Hause</h3><p>Keine Telemetrie, keine Werbung, kein Konto.</p></div><div><h3>Der Quellcode ist offen</h3><p>MIT-Lizenz. Der Code jedes Tools liegt auf <a href="https://github.com/MatzeRunner8">GitHub</a>, Fehlerberichte und Ideen sind dort willkommen.</p></div><div><h3>Kostenlos, ohne Haken</h3><p>Es gibt keine Bezahlversion und keine gesperrten Funktionen.</p></div><div><h3>Nicht signiert</h3><p>Windows SmartScreen warnt deshalb beim ersten Start. „Weitere Informationen“ und dann „Trotzdem ausführen“ hilft weiter.</p></div></div>
 </section>
 <section class="wrap about">
-  <div>
-    <h2>Über justbox</h2>
-    <p>justbox ist ein Ein-Personen-Hobbyprojekt. Jedes Tool ist entstanden, weil ich es auf meinem eigenen PC haben wollte – klein, schnell und ohne heimliches Nach-Hause-Telefonieren. Den Quellcode jedes Tools gibt es auf <a href="https://github.com/MatzeRunner8">GitHub</a>; Fehlerberichte und Ideen gern als Issue dort.</p>
-  </div>
-  <div class="kofi">
-    <p>Wenn dir ein Tool Zeit spart, kannst du mir einen Kaffee spendieren.</p>
-    <a class="btn" href="https://ko-fi.com/C5H12AP4UV">☕ Kaffee spendieren</a>
-  </div>
+  <div><h2>Wer dahintersteckt</h2>
+  <p>justbox ist ein Ein-Personen-Hobbyprojekt. Jedes Tool ist entstanden, weil ich es auf meinem eigenen PC haben wollte. Wenn dir eines davon Zeit spart, kannst du mir einen Kaffee spendieren.</p></div>
+  <a class="btn" href="https://ko-fi.com/C5H12AP4UV">Kaffee spendieren</a>
 </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p><strong>justbox</strong> · <a href="https://github.com/MatzeRunner8">GitHub</a> · <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> · <a href="/" hreflang="en">English</a></p>
-    <p class="small">Alle Tools sind kostenlos und quelloffen (MIT). Diese Seite verwendet keine Cookies, kein Tracking und keine fremden Schriften.</p>
+    <p class="foot-links"><a href="/de/">justbox</a> <a href="https://github.com/MatzeRunner8">GitHub</a> <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> <a href="/" hreflang="en" lang="en">English</a></p>
+    <p>Diese Seite verwendet keine Cookies, kein Tracking und keine fremden Schriften.</p>
   </div>
 </footer>
 </body>

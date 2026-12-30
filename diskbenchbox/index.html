@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DiskBenchBox – free portable disk benchmark for Windows</title>
-<meta name="description" content="Free, open-source disk benchmark for Windows 10/11: sequential and random read/write speed of SSDs, NVMe, hard disks, USB drives and RAM disks. One portable file, no internet access.">
+<meta name="description" content="Free, open-source disk benchmark for Windows 10/11: sequential and random read/write speed of SSDs, NVMe, hard disks, USB drives and RAM disks. One portable file.">
 <link rel="canonical" href="https://matzerunner8.github.io/diskbenchbox/">
 <link rel="alternate" hreflang="en" href="https://matzerunner8.github.io/diskbenchbox/">
 <link rel="alternate" hreflang="de" href="https://matzerunner8.github.io/de/diskbenchbox/">
@@ -13,19 +13,20 @@
 <meta property="og:site_name" content="justbox">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="DiskBenchBox – free portable disk benchmark for Windows">
-<meta property="og:description" content="Free, open-source disk benchmark for Windows 10/11: sequential and random read/write speed of SSDs, NVMe, hard disks, USB drives and RAM disks. One portable file, no internet access.">
+<meta property="og:description" content="Free, open-source disk benchmark for Windows 10/11: sequential and random read/write speed of SSDs, NVMe, hard disks, USB drives and RAM disks. One portable file.">
 <meta property="og:url" content="https://matzerunner8.github.io/diskbenchbox/">
 <meta property="og:image" content="https://matzerunner8.github.io/og/diskbenchbox-en.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css?v=0fa8361c">
+<link rel="stylesheet" href="/assets/style.css?v=7f15a702">
 <meta name="google-site-verification" content="sbmxDUuM2YSMY9GSMemOwO8BOWI8_eb0ViVI65ENNms">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DiskBenchBox", "description": "Free, open-source disk benchmark for Windows 10/11: sequential and random read/write speed of SSDs, NVMe, hard disks, USB drives and RAM disks. One portable file, no internet access.", "url": "https://matzerunner8.github.io/diskbenchbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.1.1", "downloadUrl": "https://github.com/MatzeRunner8/DiskBenchBox/releases/latest", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/diskbenchbox-en.png", "inLanguage": "en", "codeRepository": "https://github.com/MatzeRunner8/DiskBenchBox", "screenshot": "https://matzerunner8.github.io/img/diskbenchbox/main-light-en.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DiskBenchBox", "description": "Free, open-source disk benchmark for Windows 10/11: sequential and random read/write speed of SSDs, NVMe, hard disks, USB drives and RAM disks. One portable file.", "url": "https://matzerunner8.github.io/diskbenchbox/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.1.1", "fileSize": "266 KB", "downloadUrl": "https://github.com/MatzeRunner8/DiskBenchBox/releases/download/v1.1.1/DiskBenchBox.exe", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "justbox", "url": "https://github.com/MatzeRunner8"}, "image": "https://matzerunner8.github.io/og/diskbenchbox-en.png", "inLanguage": "en", "codeRepository": "https://github.com/MatzeRunner8/DiskBenchBox", "screenshot": "https://matzerunner8.github.io/img/diskbenchbox/main-en.webp"}</script>
 </head>
-<body style="--accent:#3e63dd">
+<body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
@@ -38,54 +39,45 @@
   </div>
 </header>
 <main id="main">
-<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/">justbox</a> <span aria-hidden="true">›</span> DiskBenchBox</nav>
-<section class="tool-hero wrap">
-  <div class="tool-title">
-    <img class="icon" src="/img/diskbenchbox/icon.png" alt="" width="72" height="72">
-    <div><h1>DiskBenchBox</h1><p class="tagline">How fast is your drive really? Sequential and random, read and write.</p></div>
-  </div>
-  <p class="intro">DiskBenchBox measures how fast a drive reads and writes – sequentially and with small random blocks, with one or many requests at the same time. It uses the well-known test names, so the results can be compared with other benchmarks.</p>
-  <ul class="badges"><li>Free</li><li>MIT license</li><li>Windows 10/11 x64</li><li>Portable, one file</li><li>German / English</li><li>Latest version 1.1.1</li></ul>
-  <div class="actions">
-    <a class="btn primary" href="https://github.com/MatzeRunner8/DiskBenchBox/releases/latest">⬇ Download</a>
-    <a class="btn" href="https://github.com/MatzeRunner8/DiskBenchBox">Source code</a>
-  </div>
-</section>
-<div class="wrap"><figure class="hero-shot"><a href="/img/diskbenchbox/main-light-en.webp"><img src="/img/diskbenchbox/main-light-en.webp" alt="DiskBenchBox main window with results for four tests, read in blue and write in orange" width="980" height="670" loading="eager"></a><figcaption>Four tests, read and write, in MB/s, IOPS and response time</figcaption></figure></div>
-<section class="wrap split">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/">justbox</a> <span aria-hidden="true">›</span> <span>DiskBenchBox</span></nav>
+<section class="wrap tool-hero">
   <div>
-    <h2>Features</h2>
-    <ul class="features"><li><strong>Four tests per run</strong>, each for reading and writing; every tile shows MB/s, IOPS and the average response time.</li><li><strong>Two profiles</strong>: default (SEQ1M Q8T1, SEQ1M Q1T1, RND4K Q32T1, RND4K Q1T1) and NVMe SSD (SEQ128K Q32T1, RND4K Q32T16).</li><li>Test file from 64 MiB to 64 GiB, 1 to 9 runs, adjustable measuring time and pause, random data or zeros.</li><li><strong>Any drive or folder</strong> as target – SSD, NVMe, hard disk, USB stick, network drive, RAM disk.</li><li>Measures the drive, not the memory: all access bypasses the Windows cache.</li><li>Result as text (clipboard or file) or as a PNG image.</li><li><strong>Portable</strong>: a single <code>DiskBenchBox.exe</code>, settings in an INI file next to it.</li><li>No internet connection, no update check, no statistics, no administrator rights.</li></ul>
+    <h1><img src="/img/diskbenchbox/icon.png" alt="" width="64" height="64">DiskBenchBox</h1>
+    <p class="tagline">Measures how fast your drive really is.</p>
+    <p class="intro">DiskBenchBox reads and writes a test file, first in large pieces, then in small random blocks, with one request or many at a time. The tests carry the usual names, so you can compare your numbers with other benchmarks.</p>
   </div>
-  <aside class="box">
-    <h2>Requirements</h2>
-    <ul><li>Windows 10 or 11, x64</li></ul>
-    <a class="btn primary wide" href="https://github.com/MatzeRunner8/DiskBenchBox/releases/latest">⬇ Download</a>
+  <aside class="label">
+    <a class="label-btn" href="https://github.com/MatzeRunner8/DiskBenchBox/releases/download/v1.1.1/DiskBenchBox.exe">Download<small>DiskBenchBox.exe, 266 KB</small></a>
+    <dl><div><dt>Version</dt><dd>1.1.1</dd></div><div><dt>System</dt><dd>Windows 10/11, x64</dd></div><div><dt>Languages</dt><dd>English, German</dd></div><div><dt>License</dt><dd>MIT, open source</dd></div></dl>
+    <p><a href="#files">Files</a> <a href="https://github.com/MatzeRunner8/DiskBenchBox">Source code on GitHub</a></p>
   </aside>
 </section>
+<section class="wrap shot"><figure><a class="stage" href="/img/diskbenchbox/main-en.webp" title="Open picture in full size"><img src="/img/diskbenchbox/main-en.webp" alt="DiskBenchBox main window with results for four tests, read in blue and write in orange" width="980" height="670"></a><figcaption>A run on an NVMe SSD: speed, IOPS and response time for each test.</figcaption></figure></section>
 <section class="wrap">
-  <h2>Screenshots</h2>
-  <div class="gallery"><figure class=""><a href="/img/diskbenchbox/main-dark-de.webp"><img src="/img/diskbenchbox/main-dark-de.webp" alt="DiskBenchBox in dark mode with German user interface" width="980" height="670" loading="lazy"></a><figcaption>Dark mode (German user interface)</figcaption></figure></div>
+  <h2>What it does</h2>
+  <div class="facts two"><div><h3>Four tests per run</h3><p>Each one reads and writes. Every tile shows MB/s, IOPS and the average response time.</p></div><div><h3>Two profiles</h3><p>Default with SEQ1M Q8T1, SEQ1M Q1T1, RND4K Q32T1 and RND4K Q1T1. The NVMe profile swaps two of them for SEQ128K Q32T1 and RND4K Q32T16.</p></div><div><h3>Any target</h3><p>SSD, NVMe, hard disk, USB stick, network drive or RAM disk. A single folder works as well.</p></div><div><h3>Measures the drive, not the memory</h3><p>All access bypasses the Windows cache.</p></div><div><h3>Adjustable</h3><p>Test file from 64 MiB to 64 GiB, 1 to 9 runs, measuring time, pause, random data or zeros.</p></div><div><h3>Take the result with you</h3><p>As text to the clipboard or a file, or as a PNG picture.</p></div><div><h3>Leaves no traces</h3><p>The settings sit in an INI file next to the program. No update check, no internet connection.</p></div></div>
 </section>
-<section class="wrap">
-  <h2>Download and installation</h2>
-  <ul class="plain"><li><strong><code>DiskBenchBox.exe</code></strong> – start it, done. The ZIP contains the same file plus the license.</li><li>The files are not signed, so Windows SmartScreen warns on first start (“More info” → “Run anyway”).</li></ul>
-  <p><a class="btn primary" href="https://github.com/MatzeRunner8/DiskBenchBox/releases/latest">⬇ Download</a></p>
+<section class="wrap" id="files">
+  <h2>Files</h2>
+  <table class="files">
+    <thead><tr><th scope="col">File</th><th scope="col">Size</th><th scope="col">What it is</th></tr></thead>
+    <tbody><tr><th scope="row"><a href="https://github.com/MatzeRunner8/DiskBenchBox/releases/download/v1.1.1/DiskBenchBox.exe">DiskBenchBox.exe</a></th><td>266 KB</td><td>Portable: one file, start it and you are ready.</td></tr><tr><th scope="row"><a href="https://github.com/MatzeRunner8/DiskBenchBox/releases/download/v1.1.1/DiskBenchBox-1.1.1-portable.zip">DiskBenchBox-1.1.1-portable.zip</a></th><td>145 KB</td><td>The same file plus the license.</td></tr></tbody>
+  </table>
+  <p>The files are not signed, so Windows SmartScreen warns on the first start: choose “More info”, then “Run anyway”. <a href="https://github.com/MatzeRunner8/DiskBenchBox/releases">All versions on GitHub</a></p>
 </section>
-<section class="wrap">
-  <h2>Good to know</h2>
-  <ul class="plain"><li>Write tests put load on the drive: a full run with 1 GiB, 3 runs and 5 seconds writes about 100 GB on a fast NVMe SSD.</li><li>DiskBenchBox is an independent program with its own measuring engine; it contains no code from CrystalDiskMark or Microsoft DiskSpd. In a comparison on an NVMe SSD the throughput was within a few percent of DiskSpd.</li></ul>
-  
+<section class="wrap twocol">
+  <div><h2>What you need</h2><ul><li>Windows 10 or 11, x64</li></ul></div>
+  <div><h2>Good to know</h2><ul><li>Write tests use up write endurance. A full run with 1 GiB, 3 passes and 5 seconds writes about 100 GB on a fast NVMe SSD.</li><li>The measuring engine is my own and contains no code from CrystalDiskMark or Microsoft DiskSpd. On an NVMe SSD the throughput was within a few percent of DiskSpd.</li></ul></div>
 </section>
 <section class="wrap">
   <h2>More tools</h2>
-  <ul class="others"><li><a href="/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="28" height="28"><span><strong>SnitchBox</strong><small>Application firewall in the spirit of Little Snitch</small></span></a></li><li><a href="/ramdiskbox/"><img src="/img/ramdiskbox/icon.png" alt="" width="28" height="28"><span><strong>RamDiskBox</strong><small>RAM disk with compression and image backup</small></span></a></li><li><a href="/timebackupbox/"><img src="/img/timebackupbox/icon.png" alt="" width="28" height="28"><span><strong>TimeBackupBox</strong><small>Automatic backups with time travel, like Time Machine</small></span></a></li><li><a href="/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="28" height="28"><span><strong>GPUfanBox</strong><small>Fan control for NVIDIA GeForce cards</small></span></a></li><li><a href="/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="28" height="28"><span><strong>Total Kopierer</strong><small>Two-pane file manager, keyboard first</small></span></a></li><li><a href="/mbusconfbox/"><img src="/img/mbusconfbox/icon.png" alt="" width="28" height="28"><span><strong>MBusConfBox</strong><small>Read and configure M-Bus meters</small></span></a></li></ul>
+  <ul class="index"><li><a href="/snitchbox/"><img src="/img/snitchbox/icon.png" alt="" width="36" height="36"><span><strong>SnitchBox</strong><small>Application firewall, like Little Snitch</small></span></a></li><li><a href="/ramdiskbox/"><img src="/img/ramdiskbox/icon.png" alt="" width="36" height="36"><span><strong>RamDiskBox</strong><small>RAM disk with compression</small></span></a></li><li><a href="/timebackupbox/"><img src="/img/timebackupbox/icon.png" alt="" width="36" height="36"><span><strong>TimeBackupBox</strong><small>Backup with time travel, like Time Machine</small></span></a></li><li><a href="/gpufanbox/"><img src="/img/gpufanbox/icon.png" alt="" width="36" height="36"><span><strong>GPUfanBox</strong><small>Fan control for NVIDIA graphics cards</small></span></a></li><li><a href="/totalkopierer/"><img src="/img/totalkopierer/icon.png" alt="" width="36" height="36"><span><strong>Total Kopierer</strong><small>Two-pane file manager for the keyboard</small></span></a></li><li><a href="/mbusconfbox/"><img src="/img/mbusconfbox/icon.png" alt="" width="36" height="36"><span><strong>MBusConfBox</strong><small>Read and configure M-Bus meters</small></span></a></li></ul>
 </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p><strong>justbox</strong> · <a href="https://github.com/MatzeRunner8">GitHub</a> · <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> · <a href="/de/" hreflang="de">Deutsch</a></p>
-    <p class="small">All tools are free and open source (MIT). This site uses no cookies, no tracking and no external fonts.</p>
+    <p class="foot-links"><a href="/">justbox</a> <a href="https://github.com/MatzeRunner8">GitHub</a> <a href="https://ko-fi.com/C5H12AP4UV">Ko-fi</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a></p>
+    <p>This site uses no cookies, no tracking and no external fonts.</p>
   </div>
 </footer>
 </body>
